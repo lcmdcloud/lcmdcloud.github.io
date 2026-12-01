@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.441",
-  "appUpdatedAt": "2026-12-01 01:28:19",
-  "syncedAt": "2026-12-01 01:29:06",
-  "syncedTs": 1796059746,
+  "appVersion": "2.3.442",
+  "appUpdatedAt": "2026-12-01 11:43:06",
+  "syncedAt": "2026-12-01 11:44:07",
+  "syncedTs": 1796096647,
   "stats": {
-    "visibleCount": 63,
-    "totalCount": 63,
+    "visibleCount": 64,
+    "totalCount": 64,
     "categoryCount": 19,
-    "thorCount": 62,
-    "orinCount": 51,
+    "thorCount": 63,
+    "orinCount": 52,
     "multiNodeCount": 9
   },
   "categories": [
@@ -97,7 +97,7 @@
       "zh": "文字识别",
       "en": "Text Recognition (OCR)",
       "shortEn": "OCR",
-      "visibleCount": 3
+      "visibleCount": 4
     },
     {
       "key": "decision",
@@ -233,8 +233,8 @@
     {
       "id": "m-e37087be",
       "order": 3,
-      "title": "DeepSeek V4.1 Flash 1017 TP4",
-      "titleEn": "DeepSeek V4.1 Flash 1017 TP4",
+      "title": "DeepSeek V4.1 Flash 1017 未审查版 TP4",
+      "titleEn": "DeepSeek V4.1 Flash 1017 Uncensored TP4",
       "category": "llm",
       "categoryZh": "大语言模型",
       "categoryEn": "Large Language Models",
@@ -2580,8 +2580,57 @@
       "isNew": false
     },
     {
-      "id": "m-da8061dc",
+      "id": "m-08da84f7",
       "order": 53,
+      "title": "MinerU2.5",
+      "titleEn": "MinerU2.5",
+      "category": "ocr",
+      "categoryZh": "文字识别",
+      "categoryEn": "Text Recognition (OCR)",
+      "categoryShortEn": "OCR",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "Thor：单页 1.79s（1.75x），10 页 PDF 4.93s（2.26x），8 并发 2.25 页/s（+50%）；AWQ W4A16 + FP8\n\nOrin：单页 3.17s，10 页 PDF 9.21s，8 并发 1.50 页/s（+46%）；支持 PDF/表格/公式转 Markdown；MXFP4-H32",
+      "descriptionEn": "Thor: 1.79s/page (1.75x), 10-page PDF 4.93s (2.26x), C=8 2.25 pages/s (+50%); AWQ W4A16 + FP8\n\nOrin: 3.17s/page, 10-page PDF 9.21s, C=8 1.50 pages/s (+46%); PDF/table/formula to Markdown; MXFP4-H32",
+      "precision": {
+        "thor": "AWQ W4A16 + FP8",
+        "orin": "MXFP4-H32",
+        "zh": "AWQ W4A16 + FP8 / MXFP4-H32",
+        "en": "AWQ W4A16 + FP8 / MXFP4-H32"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/mineru25-BGCYPeO5.png",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 8,
+          "diskGiB": 17.7171,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 8,
+          "diskGiB": 12.0248,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-01 11:44:01",
+      "isNew": true
+    },
+    {
+      "id": "m-da8061dc",
+      "order": 54,
       "title": "Unlimited-OCR",
       "titleEn": "Unlimited-OCR",
       "category": "ocr",
@@ -2630,7 +2679,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 54,
+      "order": 55,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -2679,7 +2728,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 55,
+      "order": 56,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -2728,7 +2777,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 56,
+      "order": 57,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -2777,7 +2826,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 57,
+      "order": 58,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -2826,7 +2875,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 58,
+      "order": 59,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -2875,7 +2924,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 59,
+      "order": 60,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -2924,7 +2973,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 60,
+      "order": 61,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -2973,7 +3022,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 61,
+      "order": 62,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -3022,7 +3071,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 62,
+      "order": 63,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -3071,7 +3120,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 63,
+      "order": 64,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -3120,6 +3169,25 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-01 11:44:01",
+      "appVersion": "2.3.442",
+      "prevAppVersion": "2.3.441",
+      "totalVisible": 64,
+      "added": [
+        {
+          "title": "MinerU2.5",
+          "categoryZh": "文字识别"
+        }
+      ],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1017 未审查版 TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-01 01:29:01",
       "appVersion": "2.3.441",
