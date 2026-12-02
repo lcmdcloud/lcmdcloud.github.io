@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.452",
-  "appUpdatedAt": "2026-12-02 12:47:04",
-  "syncedAt": "2026-12-02 12:48:06",
-  "syncedTs": 1796186886,
+  "appVersion": "2.3.455",
+  "appUpdatedAt": "2026-12-03 01:43:24",
+  "syncedAt": "2026-12-03 01:44:06",
+  "syncedTs": 1796233446,
   "stats": {
     "visibleCount": 68,
     "totalCount": 68,
@@ -1112,13 +1112,13 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：1s 640×384 15.85s（1.12x），5s 640×384/832×480 52.95s/85.57s（1.23x/1.26x），显存降 6.8 GB；MXFP8 + FP8\n\nOrin：5s 640×384/832×480 393.7s/446.8s，10s 640×384 531.2s；INT8",
-      "descriptionEn": "Thor: 1s 640x384 15.85s (1.12x), 5s 640x384/832x480 52.95s/85.57s (1.23x/1.26x), -6.8 GB peak VRAM; MXFP8 + FP8\n\nOrin: 5s 640x384/832x480 393.7s/446.8s, 10s 640x384 531.2s; INT8",
+      "description": "Thor：1s 640×384 15.85s（1.12x），5s 640×384/832×480 52.95s/85.57s（1.23x/1.26x），显存降 6.8 GB；多模态参考支持最高 9 图/12 素材（1344×768 5s 8 步 2.79x 提速、峰值显存降至 44.3 GB）；MXFP8 + FP8 + INT8 AdaLN\n\nOrin：5s 640×384/832×480 393.7s/446.8s，10s 640×384 531.2s；INT8",
+      "descriptionEn": "Thor: 1s 640x384 15.85s (1.12x), 5s 640x384/832x480 52.95s/85.57s (1.23x/1.26x), -6.8 GB peak VRAM; multimodal Ref2VA up to 9 images / 12 refs (1344x768 5s 8 steps 2.79x faster, 44.3 GB peak VRAM); MXFP8 + FP8 + INT8 AdaLN\n\nOrin: 5s 640x384/832x480 393.7s/446.8s, 10s 640x384 531.2s; INT8",
       "precision": {
-        "thor": "MXFP8 + FP8",
+        "thor": "MXFP8 + FP8 + INT8 AdaLN",
         "orin": "INT8",
-        "zh": "MXFP8 + FP8 / INT8",
-        "en": "MXFP8 + FP8 / INT8"
+        "zh": "MXFP8 + FP8 + INT8 AdaLN / INT8",
+        "en": "MXFP8 + FP8 + INT8 AdaLN / INT8"
       },
       "badge": "",
       "imageFit": "cover",
@@ -3372,6 +3372,20 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-03 01:44:01",
+      "appVersion": "2.3.455",
+      "prevAppVersion": "2.3.452",
+      "totalVisible": 68,
+      "added": [],
+      "updated": [
+        {
+          "title": "MiniMax H3",
+          "categoryZh": "视频生成"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-02 12:48:01",
       "appVersion": "2.3.452",
