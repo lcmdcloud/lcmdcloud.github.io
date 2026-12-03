@@ -1,15 +1,15 @@
 {
   "schemaVersion": 5,
-  "buildVer": "04f84855",
-  "updatedAt": "2026-12-03 22:33:08",
+  "buildVer": "f5111725",
+  "updatedAt": "2026-12-04 00:23:08",
   "presaleRepo": {
     "commitSha": "fc6e0a9089ac9e05f3b133fe678e6c8c4a7597cd",
     "commitShort": "fc6e0a9",
     "commitDate": "2026-11-23 19:38:50 +0800"
   },
   "modelStoreSummary": {
-    "appVersion": "2.3.460",
-    "appUpdatedAt": "2026-12-03 22:32:31",
+    "appVersion": "2.3.461",
+    "appUpdatedAt": "2026-12-04 00:22:47",
     "visibleCount": 70,
     "categoryCount": 20,
     "thorCount": 69,

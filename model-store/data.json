@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.460",
-  "appUpdatedAt": "2026-12-03 22:32:31",
-  "syncedAt": "2026-12-03 22:33:08",
-  "syncedTs": 1796308388,
+  "appVersion": "2.3.461",
+  "appUpdatedAt": "2026-12-04 00:22:47",
+  "syncedAt": "2026-12-04 00:23:08",
+  "syncedTs": 1796314988,
   "stats": {
     "visibleCount": 70,
     "totalCount": 70,
@@ -278,57 +278,8 @@
       "isNew": false
     },
     {
-      "id": "m-198f049f",
-      "order": 4,
-      "title": "LingSante 3.1 Air VL",
-      "titleEn": "LingSante 3.1 Air VL",
-      "category": "llm",
-      "categoryZh": "大语言模型",
-      "categoryEn": "Large Language Models",
-      "categoryShortEn": "LLM",
-      "meta": "AGX Thor / AGX Orin",
-      "deviceCount": 1,
-      "devices": [
-        "thor",
-        "orin"
-      ],
-      "isMultiNode": false,
-      "description": "单机 75.5 TPS（8 并发 219.2 TPS），双机 TP=2 108.4 TPS（峰值 115.1 / 16 并发 515.2 TPS），4K Prefill 3228 TPS；支持视觉理解、思维链与工具调用，128K–256K 上下文；64GB Thor/Orin 自动切分 IQ2_M；MXFP4 + NVFP4 + MTP",
-      "descriptionEn": "Single Thor 75.5 TPS (8-way 219.2 TPS), dual Thor TP=2 108.4 TPS (peak 115.1 / 16-way 515.2 TPS), 4K Prefill 3,228 TPS; vision, thinking & tool calling, 128K–256K context; 64GB Thor/Orin auto-tier IQ2_M; MXFP4 + NVFP4 + MTP",
-      "precision": {
-        "thor": "MXFP4 + NVFP4 + MTP",
-        "orin": "",
-        "zh": "MXFP4 + NVFP4 + MTP",
-        "en": "MXFP4 + NVFP4 + MTP"
-      },
-      "badge": "",
-      "imageFit": "cover",
-      "image": "./covers/lingsante-31-air-vl-DzWUMwDv.png",
-      "imageType": "file",
-      "hardware": [
-        {
-          "device": "thor",
-          "memoryGiB": 100,
-          "diskGiB": 75.5,
-          "diskLowerBound": true,
-          "perDevice": false,
-          "cpuOnly": false
-        },
-        {
-          "device": "orin",
-          "memoryGiB": 54,
-          "diskGiB": 48,
-          "diskLowerBound": true,
-          "perDevice": false,
-          "cpuOnly": false
-        }
-      ],
-      "firstSeenAt": "2026-12-03 14:06:01",
-      "isNew": true
-    },
-    {
       "id": "m-c41482fa",
-      "order": 5,
+      "order": 4,
       "title": "Hy4 Flash",
       "titleEn": "Hy4 Flash",
       "category": "llm",
@@ -368,7 +319,7 @@
     },
     {
       "id": "m-40102f25",
-      "order": 6,
+      "order": 5,
       "title": "GLM 5.3 Flash",
       "titleEn": "GLM 5.3 Flash",
       "category": "llm",
@@ -408,7 +359,7 @@
     },
     {
       "id": "m-2d1201e5",
-      "order": 7,
+      "order": 6,
       "title": "GLM 5.3 Flash TP4",
       "titleEn": "GLM 5.3 Flash TP4",
       "category": "llm",
@@ -448,7 +399,7 @@
     },
     {
       "id": "m-798e6e1d",
-      "order": 8,
+      "order": 7,
       "title": "GLM 5.3 Full",
       "titleEn": "GLM 5.3 Full",
       "category": "llm",
@@ -488,7 +439,7 @@
     },
     {
       "id": "m-2384424d",
-      "order": 9,
+      "order": 8,
       "title": "GLM 5.3 TP4",
       "titleEn": "GLM 5.3 TP4",
       "category": "llm",
@@ -528,7 +479,7 @@
     },
     {
       "id": "m-6714f621",
-      "order": 10,
+      "order": 9,
       "title": "Inkling 2 Mini 未审查版",
       "titleEn": "Inkling 2 Mini Uncensored",
       "category": "llm",
@@ -577,7 +528,7 @@
     },
     {
       "id": "m-f15b5a79",
-      "order": 11,
+      "order": 10,
       "title": "Qwen 3.8 27B 未审查版 DSpine",
       "titleEn": "Qwen 3.8 27B Uncensored DSpine",
       "category": "llm",
@@ -626,7 +577,7 @@
     },
     {
       "id": "m-3167b03a",
-      "order": 12,
+      "order": 11,
       "title": "Qwen 3.8 Flash Next",
       "titleEn": "Qwen 3.8 Flash Next",
       "category": "llm",
@@ -675,7 +626,7 @@
     },
     {
       "id": "m-3e412fb5",
-      "order": 13,
+      "order": 12,
       "title": "Qwen 3.8 Flash Next 未审查版",
       "titleEn": "Qwen 3.8 Flash Next Uncensored",
       "category": "llm",
@@ -715,7 +666,7 @@
     },
     {
       "id": "m-7f2ac9f7",
-      "order": 14,
+      "order": 13,
       "title": "Qwen 3.6 35B A3B",
       "titleEn": "Qwen 3.6 35B A3B",
       "category": "llm",
@@ -764,7 +715,7 @@
     },
     {
       "id": "m-7349ccb7",
-      "order": 15,
+      "order": 14,
       "title": "Qwen 3.5 9B 未审查版",
       "titleEn": "Qwen 3.5 9B Uncensored",
       "category": "llm",
@@ -813,7 +764,7 @@
     },
     {
       "id": "m-e9cf2067",
-      "order": 16,
+      "order": 15,
       "title": "Qwen 3.5 4B",
       "titleEn": "Qwen 3.5 4B",
       "category": "llm",
@@ -862,7 +813,7 @@
     },
     {
       "id": "m-962aeea6",
-      "order": 17,
+      "order": 16,
       "title": "Qwen3-VL",
       "titleEn": "Qwen3-VL",
       "category": "llm",
@@ -911,7 +862,7 @@
     },
     {
       "id": "m-71d58086",
-      "order": 18,
+      "order": 17,
       "title": "Flint",
       "titleEn": "Flint",
       "category": "llm",
@@ -957,6 +908,55 @@
       ],
       "firstSeenAt": "2026-11-23 13:47:43",
       "isNew": false
+    },
+    {
+      "id": "m-198f049f",
+      "order": 18,
+      "title": "LingSante 3.1 Air VL",
+      "titleEn": "LingSante 3.1 Air VL",
+      "category": "llm",
+      "categoryZh": "大语言模型",
+      "categoryEn": "Large Language Models",
+      "categoryShortEn": "LLM",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "单机 75.5 TPS（8 并发 219.2 TPS），双机 TP=2 108.4 TPS（峰值 115.1 / 16 并发 515.2 TPS），4K Prefill 3228 TPS；支持视觉理解、思维链与工具调用，128K–256K 上下文；64GB Thor/Orin 自动切分 IQ2_M；MXFP4 + NVFP4 + MTP",
+      "descriptionEn": "Single Thor 75.5 TPS (8-way 219.2 TPS), dual Thor TP=2 108.4 TPS (peak 115.1 / 16-way 515.2 TPS), 4K Prefill 3,228 TPS; vision, thinking & tool calling, 128K–256K context; 64GB Thor/Orin auto-tier IQ2_M; MXFP4 + NVFP4 + MTP",
+      "precision": {
+        "thor": "MXFP4 + NVFP4 + MTP",
+        "orin": "",
+        "zh": "MXFP4 + NVFP4 + MTP",
+        "en": "MXFP4 + NVFP4 + MTP"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/lingsante-31-air-vl-CRtb31Zv.png",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 100,
+          "diskGiB": 75.5,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 54,
+          "diskGiB": 48,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-03 14:06:01",
+      "isNew": true
     },
     {
       "id": "m-b6643866",
@@ -3470,6 +3470,15 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-04 00:23:01",
+      "appVersion": "2.3.461",
+      "prevAppVersion": "2.3.460",
+      "totalVisible": 70,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
     {
       "ts": "2026-12-03 22:33:01",
       "appVersion": "2.3.460",
