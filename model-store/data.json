@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.469",
-  "appUpdatedAt": "2026-12-06 12:57:51",
-  "syncedAt": "2026-12-06 12:58:08",
-  "syncedTs": 1796533088,
+  "appVersion": "2.3.473",
+  "appUpdatedAt": "2026-12-07 03:00:37",
+  "syncedAt": "2026-12-07 03:01:08",
+  "syncedTs": 1796583668,
   "stats": {
-    "visibleCount": 71,
-    "totalCount": 71,
+    "visibleCount": 72,
+    "totalCount": 72,
     "categoryCount": 20,
-    "thorCount": 70,
+    "thorCount": 71,
     "orinCount": 59,
-    "multiNodeCount": 9
+    "multiNodeCount": 10
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
       "zh": "大语言模型",
       "en": "Large Language Models",
       "shortEn": "LLM",
-      "visibleCount": 22
+      "visibleCount": 23
     },
     {
       "key": "video",
@@ -576,8 +576,48 @@
       "isNew": true
     },
     {
-      "id": "m-f15b5a79",
+      "id": "m-db58a9e1",
       "order": 11,
+      "title": "Qwen 4 35B A3B TP2",
+      "titleEn": "Qwen 4 35B A3B TP2",
+      "category": "llm",
+      "categoryZh": "大语言模型",
+      "categoryEn": "Large Language Models",
+      "categoryShortEn": "LLM",
+      "meta": "2 × AGX Thor",
+      "deviceCount": 2,
+      "devices": [
+        "thor"
+      ],
+      "isMultiNode": true,
+      "description": "单流 98.6 TPS（纯解码 104.1，峰值 119.3，4 并发 292.0），8 并发 250.8 TPS（单流 36.6），4K/16K Prefill 7989.6/8178.2 TPS，TTFT 132–145ms，支持图文多模态、思考与工具调用，3M 上下文；满血BF16零量化",
+      "descriptionEn": "Single-stream 98.6 TPS (decode 104.1, peak 119.3, 4-way 292.0), 8-way 250.8 TPS (36.6/stream), 4K/16K Prefill 7989.6/8178.2 TPS, TTFT 132–145ms; vision, thinking & tools, 3M context; full BF16 unquantized",
+      "precision": {
+        "thor": "满血BF16零量化",
+        "orin": "",
+        "zh": "满血BF16零量化",
+        "en": "满血BF16零量化"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/qwen4-35b-a3b-DEb6djzd.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 109,
+          "diskGiB": 116.56,
+          "diskLowerBound": true,
+          "perDevice": true,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-07 03:01:02",
+      "isNew": true
+    },
+    {
+      "id": "m-f15b5a79",
+      "order": 12,
       "title": "Qwen 3.8 27B 未审查版 DSpine",
       "titleEn": "Qwen 3.8 27B Uncensored DSpine",
       "category": "llm",
@@ -626,7 +666,7 @@
     },
     {
       "id": "m-3167b03a",
-      "order": 12,
+      "order": 13,
       "title": "Qwen 3.8 Flash Next",
       "titleEn": "Qwen 3.8 Flash Next",
       "category": "llm",
@@ -675,7 +715,7 @@
     },
     {
       "id": "m-3e412fb5",
-      "order": 13,
+      "order": 14,
       "title": "Qwen 3.8 Flash Next 未审查版",
       "titleEn": "Qwen 3.8 Flash Next Uncensored",
       "category": "llm",
@@ -715,7 +755,7 @@
     },
     {
       "id": "m-7f2ac9f7",
-      "order": 14,
+      "order": 15,
       "title": "Qwen 3.6 35B A3B",
       "titleEn": "Qwen 3.6 35B A3B",
       "category": "llm",
@@ -764,7 +804,7 @@
     },
     {
       "id": "m-7349ccb7",
-      "order": 15,
+      "order": 16,
       "title": "Qwen 3.5 9B 未审查版",
       "titleEn": "Qwen 3.5 9B Uncensored",
       "category": "llm",
@@ -813,7 +853,7 @@
     },
     {
       "id": "m-e9cf2067",
-      "order": 16,
+      "order": 17,
       "title": "Qwen 3.5 4B",
       "titleEn": "Qwen 3.5 4B",
       "category": "llm",
@@ -862,7 +902,7 @@
     },
     {
       "id": "m-962aeea6",
-      "order": 17,
+      "order": 18,
       "title": "Qwen3-VL",
       "titleEn": "Qwen3-VL",
       "category": "llm",
@@ -911,7 +951,7 @@
     },
     {
       "id": "m-71d58086",
-      "order": 18,
+      "order": 19,
       "title": "Flint",
       "titleEn": "Flint",
       "category": "llm",
@@ -960,7 +1000,7 @@
     },
     {
       "id": "m-198f049f",
-      "order": 19,
+      "order": 20,
       "title": "LingSante 3.1 Air VL",
       "titleEn": "LingSante 3.1 Air VL",
       "category": "llm",
@@ -1009,7 +1049,7 @@
     },
     {
       "id": "m-b6643866",
-      "order": 20,
+      "order": 21,
       "title": "Gemma 4 31B IT Heretic",
       "titleEn": "Gemma 4 31B IT Heretic",
       "category": "llm",
@@ -1058,7 +1098,7 @@
     },
     {
       "id": "m-6a78f49d",
-      "order": 21,
+      "order": 22,
       "title": "Nemotron 3.5 Bolt E4B",
       "titleEn": "Nemotron 3.5 Bolt E4B",
       "category": "llm",
@@ -1107,7 +1147,7 @@
     },
     {
       "id": "m-da2872f8",
-      "order": 22,
+      "order": 23,
       "title": "MiniCPM5-2B",
       "titleEn": "MiniCPM5-2B",
       "category": "llm",
@@ -1156,7 +1196,7 @@
     },
     {
       "id": "m-c5499b25",
-      "order": 23,
+      "order": 24,
       "title": "MiniMax H3 Duo",
       "titleEn": "MiniMax H3 Duo",
       "category": "video",
@@ -1196,7 +1236,7 @@
     },
     {
       "id": "m-5fb6cf06",
-      "order": 24,
+      "order": 25,
       "title": "MiniMax H3",
       "titleEn": "MiniMax H3",
       "category": "video",
@@ -1245,7 +1285,7 @@
     },
     {
       "id": "m-9ae28a8b",
-      "order": 25,
+      "order": 26,
       "title": "MiniMax H3 Sol",
       "titleEn": "MiniMax H3 Sol",
       "category": "video",
@@ -1285,7 +1325,7 @@
     },
     {
       "id": "m-36e90f66",
-      "order": 26,
+      "order": 27,
       "title": "Pika H3 Flex Turbo",
       "titleEn": "Pika H3 Flex Turbo",
       "category": "video",
@@ -1334,7 +1374,7 @@
     },
     {
       "id": "m-97014364",
-      "order": 27,
+      "order": 28,
       "title": "ComfyUI 2",
       "titleEn": "ComfyUI 2",
       "category": "image",
@@ -1363,7 +1403,7 @@
     },
     {
       "id": "m-2d7b0ec4",
-      "order": 28,
+      "order": 29,
       "title": "MiniMax-H3-Image",
       "titleEn": "MiniMax-H3-Image",
       "category": "image",
@@ -1412,7 +1452,7 @@
     },
     {
       "id": "m-131bc0c0",
-      "order": 29,
+      "order": 30,
       "title": "BEN3",
       "titleEn": "BEN3",
       "category": "image",
@@ -1461,7 +1501,7 @@
     },
     {
       "id": "m-40873021",
-      "order": 30,
+      "order": 31,
       "title": "Kandinsky ImageSR 2.0",
       "titleEn": "Kandinsky ImageSR 2.0",
       "category": "image",
@@ -1510,7 +1550,7 @@
     },
     {
       "id": "m-500a2f00",
-      "order": 31,
+      "order": 32,
       "title": "Nemotron-Labs-Image-30B-A3B",
       "titleEn": "Nemotron-Labs-Image-30B-A3B",
       "category": "image",
@@ -1559,7 +1599,7 @@
     },
     {
       "id": "m-8a5de8a1",
-      "order": 32,
+      "order": 33,
       "title": "Qwen Image 2.1 Turbo",
       "titleEn": "Qwen Image 2.1 Turbo",
       "category": "image",
@@ -1608,7 +1648,7 @@
     },
     {
       "id": "m-2435fce1",
-      "order": 33,
+      "order": 34,
       "title": "Qwen Image 2.1 Heretic",
       "titleEn": "Qwen Image 2.1 Heretic",
       "category": "image",
@@ -1657,7 +1697,7 @@
     },
     {
       "id": "m-97b09777",
-      "order": 34,
+      "order": 35,
       "title": "ERNIE Unlimited SVG",
       "titleEn": "ERNIE Unlimited SVG",
       "category": "image",
@@ -1706,7 +1746,7 @@
     },
     {
       "id": "m-f5f634ea",
-      "order": 35,
+      "order": 36,
       "title": "Firefox Translations 机器翻译",
       "titleEn": "Firefox Translations Neural MT",
       "category": "translation",
@@ -1755,7 +1795,7 @@
     },
     {
       "id": "m-db2e8f17",
-      "order": 36,
+      "order": 37,
       "title": "Confucius4-T3PO",
       "titleEn": "Confucius4-T3PO",
       "category": "translation",
@@ -1804,7 +1844,7 @@
     },
     {
       "id": "m-8b3eb687",
-      "order": 37,
+      "order": 38,
       "title": "Hy-MT3 翻译",
       "titleEn": "Hy-MT3 Translation",
       "category": "translation",
@@ -1853,7 +1893,7 @@
     },
     {
       "id": "m-d0dc1874",
-      "order": 38,
+      "order": 39,
       "title": "Hy-MT2 翻译",
       "titleEn": "Hy-MT2 Translation",
       "category": "translation",
@@ -1902,7 +1942,7 @@
     },
     {
       "id": "m-602eccf0",
-      "order": 39,
+      "order": 40,
       "title": "Index Translate 翻译",
       "titleEn": "Index Translate",
       "category": "translation",
@@ -1951,7 +1991,7 @@
     },
     {
       "id": "m-4bad2023",
-      "order": 40,
+      "order": 41,
       "title": "Hy-SimulMT 语音翻译",
       "titleEn": "Hy-SimulMT Speech Translation",
       "category": "speechTranslation",
@@ -2000,7 +2040,7 @@
     },
     {
       "id": "m-009832f2",
-      "order": 41,
+      "order": 42,
       "title": "SenseVoiceSmall Q4_K",
       "titleEn": "SenseVoiceSmall Q4_K",
       "category": "asr",
@@ -2049,7 +2089,7 @@
     },
     {
       "id": "m-433aa524",
-      "order": 42,
+      "order": 43,
       "title": "Nemotron 3.5 Transcribe",
       "titleEn": "Nemotron 3.5 Transcribe",
       "category": "asr",
@@ -2098,7 +2138,7 @@
     },
     {
       "id": "m-71857922",
-      "order": 43,
+      "order": 44,
       "title": "Qwen3-ASR",
       "titleEn": "Qwen3-ASR",
       "category": "asr",
@@ -2147,7 +2187,7 @@
     },
     {
       "id": "m-f7c51325",
-      "order": 44,
+      "order": 45,
       "title": "Whisper Large V3 Turbo",
       "titleEn": "Whisper Large V3 Turbo",
       "category": "asr",
@@ -2196,7 +2236,7 @@
     },
     {
       "id": "m-e80a0380",
-      "order": 45,
+      "order": 46,
       "title": "Confucius4-R2T2",
       "titleEn": "Confucius4-R2T2",
       "category": "asr",
@@ -2245,7 +2285,7 @@
     },
     {
       "id": "m-53a3b60d",
-      "order": 46,
+      "order": 47,
       "title": "Qwen3 ForcedAligner",
       "titleEn": "Qwen3 ForcedAligner",
       "category": "alignment",
@@ -2294,7 +2334,7 @@
     },
     {
       "id": "m-23f10645",
-      "order": 47,
+      "order": 48,
       "title": "Demucs",
       "titleEn": "Demucs",
       "category": "separation",
@@ -2343,7 +2383,7 @@
     },
     {
       "id": "m-59398dfc",
-      "order": 48,
+      "order": 49,
       "title": "Pyannote Segmentation 3.0",
       "titleEn": "Pyannote Segmentation 3.0",
       "category": "diarization",
@@ -2392,7 +2432,7 @@
     },
     {
       "id": "m-4724886a",
-      "order": 49,
+      "order": 50,
       "title": "CAM++",
       "titleEn": "CAM++",
       "category": "diarization",
@@ -2441,7 +2481,7 @@
     },
     {
       "id": "m-41c89cc5",
-      "order": 50,
+      "order": 51,
       "title": "Nemotron 3 Diarization",
       "titleEn": "Nemotron 3 Diarization",
       "category": "diarization",
@@ -2490,7 +2530,7 @@
     },
     {
       "id": "m-e1e9fd2b",
-      "order": 51,
+      "order": 52,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -2539,7 +2579,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 52,
+      "order": 53,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -2588,7 +2628,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 53,
+      "order": 54,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -2637,7 +2677,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 54,
+      "order": 55,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -2686,7 +2726,7 @@
     },
     {
       "id": "m-947e63da",
-      "order": 55,
+      "order": 56,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "tts",
@@ -2735,7 +2775,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 56,
+      "order": 57,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "tts",
@@ -2784,7 +2824,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 57,
+      "order": 58,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -2833,7 +2873,7 @@
     },
     {
       "id": "m-7ff856b7",
-      "order": 58,
+      "order": 59,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -2882,7 +2922,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 59,
+      "order": 60,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -2931,7 +2971,7 @@
     },
     {
       "id": "m-da8061dc",
-      "order": 60,
+      "order": 61,
       "title": "Unlimited-OCR",
       "titleEn": "Unlimited-OCR",
       "category": "ocr",
@@ -2980,7 +3020,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 61,
+      "order": 62,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -3029,7 +3069,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 62,
+      "order": 63,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -3078,7 +3118,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 63,
+      "order": 64,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -3127,7 +3167,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 64,
+      "order": 65,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -3176,7 +3216,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 65,
+      "order": 66,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -3225,7 +3265,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 66,
+      "order": 67,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -3274,7 +3314,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 67,
+      "order": 68,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -3323,7 +3363,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 68,
+      "order": 69,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -3372,7 +3412,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 69,
+      "order": 70,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -3421,7 +3461,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 70,
+      "order": 71,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -3470,7 +3510,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 71,
+      "order": 72,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -3519,6 +3559,20 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-07 03:01:02",
+      "appVersion": "2.3.473",
+      "prevAppVersion": "2.3.469",
+      "totalVisible": 72,
+      "added": [
+        {
+          "title": "Qwen 4 35B A3B TP2",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "updated": [],
+      "removed": []
+    },
     {
       "ts": "2026-12-06 12:58:01",
       "appVersion": "2.3.469",
