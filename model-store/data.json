@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.474",
-  "appUpdatedAt": "2026-12-07 09:15:37",
-  "syncedAt": "2026-12-07 09:16:08",
-  "syncedTs": 1796606168,
+  "appVersion": "2.3.477",
+  "appUpdatedAt": "2026-12-07 19:20:56",
+  "syncedAt": "2026-12-07 19:21:07",
+  "syncedTs": 1796642467,
   "stats": {
     "visibleCount": 72,
     "totalCount": 72,
@@ -3559,6 +3559,15 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-07 19:21:01",
+      "appVersion": "2.3.477",
+      "prevAppVersion": "2.3.474",
+      "totalVisible": 72,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
     {
       "ts": "2026-12-07 09:16:02",
       "appVersion": "2.3.474",
