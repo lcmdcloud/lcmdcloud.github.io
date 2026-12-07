@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.477",
-  "appUpdatedAt": "2026-12-07 19:20:56",
-  "syncedAt": "2026-12-07 19:21:07",
-  "syncedTs": 1796642467,
+  "appVersion": "2.3.478",
+  "appUpdatedAt": "2026-12-07 22:48:28",
+  "syncedAt": "2026-12-07 22:49:06",
+  "syncedTs": 1796654946,
   "stats": {
     "visibleCount": 72,
     "totalCount": 72,
@@ -542,8 +542,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 138.7–277.1 TPS（12 并发 502.5 TPS，8 并发 409.2 TPS，代码 4 并发 478.3 TPS），23K/64K Prefill 6299/6074 TPS，TTFT 78–91ms，支持 1M 上下文；NVFP4 + DFlash2\n\nOrin：单流 50.4–51.0 TPS（峰值 64.0 TPS），8 并发 111.0 TPS，4K Prefill 980–986 TPS，TTFT 330ms；图文多模态、思考与工具调用，256K 上下文；Q4_K_M + MTP",
-      "descriptionEn": "Thor: Single-stream 138.7–277.1 TPS (12-way 502.5 TPS, 8-way 409.2 TPS, code 4-way 478.3 TPS), 23K/64K Prefill 6299/6074 TPS, TTFT 78–91ms, 1M context; NVFP4 + DFlash2\n\nOrin: Single-stream 50.4–51.0 TPS (peak 64.0 TPS), 8-way 111.0 TPS, 4K Prefill 980–986 TPS, TTFT 330ms; vision, thinking & tools, 256K context; Q4_K_M + MTP",
+      "description": "Thor：单流 138.7–277.1 TPS（12 并发 502.5 TPS，8 并发 409.2 TPS，代码 4 并发 478.3 TPS），23K/64K Prefill 6299/6074 TPS，TTFT 78–91ms，支持 1M 上下文；NVFP4 + DFlash2\n\nOrin：单流 58.4–60.6 TPS，8 并发 114.0–117.4 TPS，4K Prefill 961–963 TPS，TTFT 286–301ms；图文多模态、思考与工具调用，支持 512K 上下文；Q4_K_M + MTP",
+      "descriptionEn": "Thor: Single-stream 138.7–277.1 TPS (12-way 502.5 TPS, 8-way 409.2 TPS, code 4-way 478.3 TPS), 23K/64K Prefill 6299/6074 TPS, TTFT 78–91ms, 1M context; NVFP4 + DFlash2\n\nOrin: Single-stream 58.4–60.6 TPS, 8-way 114.0–117.4 TPS, 4K Prefill 961–963 TPS, TTFT 286–301ms; vision, thinking & tools, 512K context; Q4_K_M + MTP",
       "precision": {
         "thor": "NVFP4 + DFlash2",
         "orin": "Q4_K_M + MTP",
@@ -565,8 +565,8 @@
         },
         {
           "device": "orin",
-          "memoryGiB": 31.1,
-          "diskGiB": 34.4182,
+          "memoryGiB": 31.3,
+          "diskGiB": 34.2692,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
@@ -3559,6 +3559,20 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-07 22:49:01",
+      "appVersion": "2.3.478",
+      "prevAppVersion": "2.3.477",
+      "totalVisible": 72,
+      "added": [],
+      "updated": [
+        {
+          "title": "Qwen 4 35B A3B",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-07 19:21:01",
       "appVersion": "2.3.477",
