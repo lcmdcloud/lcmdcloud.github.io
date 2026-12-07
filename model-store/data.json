@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.473",
-  "appUpdatedAt": "2026-12-07 03:00:37",
-  "syncedAt": "2026-12-07 03:01:08",
-  "syncedTs": 1796583668,
+  "appVersion": "2.3.474",
+  "appUpdatedAt": "2026-12-07 09:15:37",
+  "syncedAt": "2026-12-07 09:16:08",
+  "syncedTs": 1796606168,
   "stats": {
     "visibleCount": 72,
     "totalCount": 72,
@@ -252,8 +252,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 169.6 TPS（对话 103.2），8 并发 352.9 TPS，8K/32K Prefill 10930/12463 TPS，TTFT 19.5ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
-      "descriptionEn": "Single-stream 169.6 TPS (chat 103.2), 8-way 352.9 TPS, 8K/32K Prefill 10930/12463 TPS, TTFT 19.5ms; vision & video, 1M context; FP8 + MXFP4",
+      "description": "单流 194–202.5 TPS（代码 169 / Agentic 170），8 并发 220+ TPS，8K/32K Prefill 11125/11688 TPS，TTFT 23ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
+      "descriptionEn": "Single-stream 194–202.5 TPS (code 169 / agentic 170), 8-way 220+ TPS, 8K/32K Prefill 11125/11688 TPS, TTFT 23ms; vision & video, 1M context; FP8 + MXFP4",
       "precision": {
         "thor": "FP8 + MXFP4",
         "orin": "",
@@ -268,7 +268,7 @@
         {
           "device": "thor",
           "memoryGiB": 104,
-          "diskGiB": 123.16,
+          "diskGiB": 123.18,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
@@ -3559,6 +3559,20 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-07 09:16:02",
+      "appVersion": "2.3.474",
+      "prevAppVersion": "2.3.473",
+      "totalVisible": 72,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1017 未审查版 TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-07 03:01:02",
       "appVersion": "2.3.473",
