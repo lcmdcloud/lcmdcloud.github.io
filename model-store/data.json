@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.478",
-  "appUpdatedAt": "2026-12-07 22:48:28",
-  "syncedAt": "2026-12-08 02:23:16",
-  "syncedTs": 1796667796,
+  "appVersion": "2.3.481",
+  "appUpdatedAt": "2026-12-08 11:51:58",
+  "syncedAt": "2026-12-08 11:52:08",
+  "syncedTs": 1796701928,
   "stats": {
-    "visibleCount": 72,
-    "totalCount": 72,
+    "visibleCount": 73,
+    "totalCount": 73,
     "categoryCount": 20,
-    "thorCount": 71,
-    "orinCount": 59,
+    "thorCount": 72,
+    "orinCount": 60,
     "multiNodeCount": 10
   },
   "categories": [
@@ -55,7 +55,7 @@
       "zh": "语音识别",
       "en": "Speech Recognition (ASR)",
       "shortEn": "ASR",
-      "visibleCount": 5
+      "visibleCount": 6
     },
     {
       "key": "alignment",
@@ -542,8 +542,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 138.7–277.1 TPS（12 并发 502.5 TPS，8 并发 409.2 TPS，代码 4 并发 478.3 TPS），23K/64K Prefill 6299/6074 TPS，TTFT 78–91ms，支持 1M 上下文；NVFP4 + DFlash2\n\nOrin：单流 58.4–60.6 TPS，8 并发 114.0–117.4 TPS，4K Prefill 961–963 TPS，TTFT 286–301ms；图文多模态、思考与工具调用，支持 512K 上下文；Q4_K_M + MTP",
-      "descriptionEn": "Thor: Single-stream 138.7–277.1 TPS (12-way 502.5 TPS, 8-way 409.2 TPS, code 4-way 478.3 TPS), 23K/64K Prefill 6299/6074 TPS, TTFT 78–91ms, 1M context; NVFP4 + DFlash2\n\nOrin: Single-stream 58.4–60.6 TPS, 8-way 114.0–117.4 TPS, 4K Prefill 961–963 TPS, TTFT 286–301ms; vision, thinking & tools, 512K context; Q4_K_M + MTP",
+      "description": "Thor：单流 138.7–277.1 TPS（12 并发 502.5 TPS，8 并发 409.2 TPS，代码 4 并发 478.3 TPS），23K/64K Prefill 6299/6074 TPS，TTFT 78–91ms，硬件加速图文/视频理解（30s 4K 视频 TTFT 5.6–5.9s，最高 31.5×；4K JPEG 14.5ms），支持 1M 上下文；NVFP4 + DFlash2\n\nOrin：单流 58.4–60.6 TPS，8 并发 114.0–117.4 TPS，4K Prefill 961–963 TPS，TTFT 286–301ms；图文多模态、思考与工具调用，支持 512K 上下文；Q4_K_M + MTP",
+      "descriptionEn": "Thor: Single-stream 138.7–277.1 TPS (12-way 502.5 TPS, 8-way 409.2 TPS, code 4-way 478.3 TPS), 23K/64K Prefill 6299/6074 TPS, TTFT 78–91ms, HW-accelerated vision & video (30s 4K video TTFT 5.6–5.9s, up to 31.5×; 4K JPEG 14.5ms), 1M context; NVFP4 + DFlash2\n\nOrin: Single-stream 58.4–60.6 TPS, 8-way 114.0–117.4 TPS, 4K Prefill 961–963 TPS, TTFT 286–301ms; vision, thinking & tools, 512K context; Q4_K_M + MTP",
       "precision": {
         "thor": "NVFP4 + DFlash2",
         "orin": "Q4_K_M + MTP",
@@ -1721,7 +1721,7 @@
       },
       "badge": "",
       "imageFit": "cover",
-      "image": "./covers/ernie-unlimited-svg-GF3abKlQ.png",
+      "image": "./covers/ernie-unlimited-svg-B_JYv5_S.png",
       "imageType": "file",
       "hardware": [
         {
@@ -2235,8 +2235,57 @@
       "isNew": false
     },
     {
-      "id": "m-e80a0380",
+      "id": "m-f26e156b",
       "order": 46,
+      "title": "Cohere Transcribe 2",
+      "titleEn": "Cohere Transcribe 2",
+      "category": "asr",
+      "categoryZh": "语音识别",
+      "categoryEn": "Speech Recognition (ASR)",
+      "categoryShortEn": "ASR",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "Thor（默认 2.0 完整版 · 2B，48L+8L / 4.0GB，精度更高，亦可选 Nano）：10s 短音频 42.5/50.1ms，25s 长音频 89.5/125.4ms（230.0x 实时），8 并发 327.5x；FP8 编码器 + Marlin W4A16/W8A16\n\nOrin（轻量 2.0 Nano 版 · 450M，24L+4L / 0.85GB，体积小 4.7x、内存预算减半）：10s 短音频 43.4/49.5ms，25s 长音频 85.4/116.6ms（239.8x 实时），4 并发 320.5x；FP16 编码器 + 混合 Marlin W8A16/W4A16（14 语种/词级时间戳）",
+      "descriptionEn": "Thor (default full 2.0 · 2B, 48L+8L / 4.0GB, higher accuracy, Nano optional): 10s audio 42.5/50.1ms, 25s audio 89.5/125.4ms (230.0x RT), C8 327.5x RT; FP8 encoder + Marlin W4A16/W8A16\n\nOrin (lightweight 2.0 Nano · 450M, 24L+4L / 0.85GB, 4.7x smaller, half memory budget): 10s audio 43.4/49.5ms, 25s audio 85.4/116.6ms (239.8x RT), C4 320.5x RT; FP16 encoder + Hybrid Marlin W8A16/W4A16 (14 languages / word timestamps)",
+      "precision": {
+        "thor": "FP16 编码器 + 混合 Marlin W8A16 / W4A16（14 语种 / 词级时间戳）",
+        "orin": "",
+        "zh": "FP16 编码器 + 混合 Marlin W8A16 / W4A16（14 语种 / 词级时间戳）",
+        "en": "FP16 编码器 + 混合 Marlin W8A16 / W4A16（14 语种 / 词级时间戳）"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='450'%20viewBox='0%200%20800%20450'%3e%3cdefs%3e%3clinearGradient%20id='bg'%20x1='0%25'%20y1='0%25'%20x2='100%25'%20y2='100%25'%3e%3cstop%20offset='0%25'%20stop-color='%230A253A'/%3e%3cstop%20offset='52%25'%20stop-color='%230D4B5E'/%3e%3cstop%20offset='100%25'%20stop-color='%23142C4A'/%3e%3c/linearGradient%3e%3cradialGradient%20id='gTeal'%20cx='15%25'%20cy='15%25'%20r='72%25'%3e%3cstop%20offset='0%25'%20stop-color='%2330EBC0'%20stop-opacity='0.52'/%3e%3cstop%20offset='50%25'%20stop-color='%23159A90'%20stop-opacity='0.22'/%3e%3cstop%20offset='100%25'%20stop-color='%23159A90'%20stop-opacity='0'/%3e%3c/radialGradient%3e%3cradialGradient%20id='gIndigo'%20cx='90%25'%20cy='88%25'%20r='65%25'%3e%3cstop%20offset='0%25'%20stop-color='%237664FF'%20stop-opacity='0.52'/%3e%3cstop%20offset='50%25'%20stop-color='%234239B0'%20stop-opacity='0.20'/%3e%3cstop%20offset='100%25'%20stop-color='%234239B0'%20stop-opacity='0'/%3e%3c/radialGradient%3e%3cradialGradient%20id='gCoral'%20cx='72%25'%20cy='48%25'%20r='42%25'%3e%3cstop%20offset='0%25'%20stop-color='%23FF865E'%20stop-opacity='0.40'/%3e%3cstop%20offset='55%25'%20stop-color='%23FF6545'%20stop-opacity='0.12'/%3e%3cstop%20offset='100%25'%20stop-color='%23FF6545'%20stop-opacity='0'/%3e%3c/radialGradient%3e%3clinearGradient%20id='wave1'%20x1='0%25'%20y1='50%25'%20x2='100%25'%20y2='50%25'%3e%3cstop%20offset='0%25'%20stop-color='%2356F0D1'%20stop-opacity='0'/%3e%3cstop%20offset='30%25'%20stop-color='%2364F6E2'%20stop-opacity='0.38'/%3e%3cstop%20offset='65%25'%20stop-color='%23FFB68E'%20stop-opacity='0.55'/%3e%3cstop%20offset='92%25'%20stop-color='%23A193FF'%20stop-opacity='0.40'/%3e%3cstop%20offset='100%25'%20stop-color='%23A193FF'%20stop-opacity='0'/%3e%3c/linearGradient%3e%3clinearGradient%20id='barPearl'%20x1='12%25'%20y1='0%25'%20x2='88%25'%20y2='100%25'%3e%3cstop%20offset='0%25'%20stop-color='%23FFFFFF'/%3e%3cstop%20offset='40%25'%20stop-color='%23EEFBFF'/%3e%3cstop%20offset='100%25'%20stop-color='%239BD6F0'/%3e%3c/linearGradient%3e%3clinearGradient%20id='barCoral'%20x1='12%25'%20y1='0%25'%20x2='88%25'%20y2='100%25'%3e%3cstop%20offset='0%25'%20stop-color='%23FFE6B3'/%3e%3cstop%20offset='28%25'%20stop-color='%23FF9C69'/%3e%3cstop%20offset='76%25'%20stop-color='%23FF5F46'/%3e%3cstop%20offset='100%25'%20stop-color='%23D83B4B'/%3e%3c/linearGradient%3e%3cfilter%20id='glow'%20filterUnits='userSpaceOnUse'%20x='0'%20y='0'%20width='800'%20height='450'%3e%3cfeGaussianBlur%20stdDeviation='5'/%3e%3c/filter%3e%3cfilter%20id='shadow'%20filterUnits='userSpaceOnUse'%20x='0'%20y='0'%20width='800'%20height='450'%3e%3cfeDropShadow%20dx='0'%20dy='10'%20stdDeviation='10'%20flood-color='%2304101B'%20flood-opacity='0.42'/%3e%3c/filter%3e%3cfilter%20id='coralGlow'%20filterUnits='userSpaceOnUse'%20x='0'%20y='0'%20width='800'%20height='450'%3e%3cfeDropShadow%20dx='0'%20dy='6'%20stdDeviation='12'%20flood-color='%23FF5B3F'%20flood-opacity='0.50'/%3e%3cfeDropShadow%20dx='0'%20dy='10'%20stdDeviation='9'%20flood-color='%2304101B'%20flood-opacity='0.38'/%3e%3c/filter%3e%3c/defs%3e%3crect%20width='800'%20height='450'%20fill='url(%23bg)'/%3e%3crect%20width='800'%20height='450'%20fill='url(%23gTeal)'/%3e%3crect%20width='800'%20height='450'%20fill='url(%23gIndigo)'/%3e%3crect%20width='800'%20height='450'%20fill='url(%23gCoral)'/%3e%3cpath%20d='M%20160%20250%20C%20290%20155,%20420%20330,%20560%20225%20C%20660%20150,%20730%20285,%20830%20205'%20fill='none'%20stroke='url(%23wave1)'%20stroke-width='9'%20stroke-linecap='round'%20filter='url(%23glow)'%20opacity='0.85'/%3e%3cpath%20d='M%20160%20250%20C%20290%20155,%20420%20330,%20560%20225%20C%20660%20150,%20730%20285,%20830%20205'%20fill='none'%20stroke='url(%23wave1)'%20stroke-width='2.2'%20stroke-linecap='round'%20opacity='0.9'/%3e%3cg%20filter='url(%23shadow)'%20opacity='0.94'%3e%3crect%20x='498'%20y='182'%20width='28'%20height='86'%20rx='14'%20fill='url(%23barPearl)'/%3e%3crect%20x='542'%20y='142'%20width='30'%20height='166'%20rx='15'%20fill='url(%23barPearl)'/%3e%3c/g%3e%3cg%20filter='url(%23coralGlow)'%3e%3crect%20x='588'%20y='102'%20width='36'%20height='246'%20rx='18'%20fill='url(%23barCoral)'/%3e%3c/g%3e%3cg%20filter='url(%23shadow)'%20opacity='0.94'%3e%3crect%20x='640'%20y='136'%20width='30'%20height='178'%20rx='15'%20fill='url(%23barPearl)'/%3e%3crect%20x='686'%20y='174'%20width='28'%20height='102'%20rx='14'%20fill='url(%23barPearl)'/%3e%3c/g%3e%3cg%20filter='url(%23coralGlow)'%3e%3ccircle%20cx='718'%20cy='126'%20r='14'%20fill='url(%23barCoral)'/%3e%3c/g%3e%3c/svg%3e",
+      "imageType": "data",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 8,
+          "diskGiB": 19.94,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 4,
+          "diskGiB": 15.57,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-08 11:52:01",
+      "isNew": true
+    },
+    {
+      "id": "m-e80a0380",
+      "order": 47,
       "title": "Confucius4-R2T2",
       "titleEn": "Confucius4-R2T2",
       "category": "asr",
@@ -2285,7 +2334,7 @@
     },
     {
       "id": "m-53a3b60d",
-      "order": 47,
+      "order": 48,
       "title": "Qwen3 ForcedAligner",
       "titleEn": "Qwen3 ForcedAligner",
       "category": "alignment",
@@ -2334,7 +2383,7 @@
     },
     {
       "id": "m-23f10645",
-      "order": 48,
+      "order": 49,
       "title": "Demucs",
       "titleEn": "Demucs",
       "category": "separation",
@@ -2383,7 +2432,7 @@
     },
     {
       "id": "m-59398dfc",
-      "order": 49,
+      "order": 50,
       "title": "Pyannote Segmentation 3.0",
       "titleEn": "Pyannote Segmentation 3.0",
       "category": "diarization",
@@ -2432,7 +2481,7 @@
     },
     {
       "id": "m-4724886a",
-      "order": 50,
+      "order": 51,
       "title": "CAM++",
       "titleEn": "CAM++",
       "category": "diarization",
@@ -2481,7 +2530,7 @@
     },
     {
       "id": "m-41c89cc5",
-      "order": 51,
+      "order": 52,
       "title": "Nemotron 3 Diarization",
       "titleEn": "Nemotron 3 Diarization",
       "category": "diarization",
@@ -2530,7 +2579,7 @@
     },
     {
       "id": "m-e1e9fd2b",
-      "order": 52,
+      "order": 53,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -2579,7 +2628,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 53,
+      "order": 54,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -2628,7 +2677,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 54,
+      "order": 55,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -2677,7 +2726,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 55,
+      "order": 56,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -2726,7 +2775,7 @@
     },
     {
       "id": "m-947e63da",
-      "order": 56,
+      "order": 57,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "tts",
@@ -2775,7 +2824,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 57,
+      "order": 58,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "tts",
@@ -2824,7 +2873,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 58,
+      "order": 59,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -2873,7 +2922,7 @@
     },
     {
       "id": "m-7ff856b7",
-      "order": 59,
+      "order": 60,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -2922,7 +2971,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 60,
+      "order": 61,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -2971,7 +3020,7 @@
     },
     {
       "id": "m-da8061dc",
-      "order": 61,
+      "order": 62,
       "title": "Unlimited-OCR",
       "titleEn": "Unlimited-OCR",
       "category": "ocr",
@@ -3020,7 +3069,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 62,
+      "order": 63,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -3069,7 +3118,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 63,
+      "order": 64,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -3118,7 +3167,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 64,
+      "order": 65,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -3167,7 +3216,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 65,
+      "order": 66,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -3216,7 +3265,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 66,
+      "order": 67,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -3265,7 +3314,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 67,
+      "order": 68,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -3314,7 +3363,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 68,
+      "order": 69,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -3363,7 +3412,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 69,
+      "order": 70,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -3412,7 +3461,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 70,
+      "order": 71,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -3461,7 +3510,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 71,
+      "order": 72,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -3510,7 +3559,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 72,
+      "order": 73,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -3559,6 +3608,25 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-08 11:52:01",
+      "appVersion": "2.3.481",
+      "prevAppVersion": "2.3.478",
+      "totalVisible": 73,
+      "added": [
+        {
+          "title": "Cohere Transcribe 2",
+          "categoryZh": "语音识别"
+        }
+      ],
+      "updated": [
+        {
+          "title": "Qwen 4 35B A3B",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-07 22:49:01",
       "appVersion": "2.3.478",
