@@ -1742,7 +1742,7 @@
         }
       ],
       "firstSeenAt": "2026-12-01 14:41:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-f5f634ea",
@@ -3457,7 +3457,7 @@
         }
       ],
       "firstSeenAt": "2026-12-01 14:41:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-c52d76b0",
