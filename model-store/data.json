@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.482",
-  "appUpdatedAt": "2026-12-08 13:21:11",
-  "syncedAt": "2026-12-08 13:22:07",
-  "syncedTs": 1796707327,
+  "appVersion": "2.3.483",
+  "appUpdatedAt": "2026-12-08 17:16:32",
+  "syncedAt": "2026-12-08 17:17:07",
+  "syncedTs": 1796721427,
   "stats": {
     "visibleCount": 73,
     "totalCount": 73,
@@ -252,8 +252,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 212.3–218.3 TPS（代码 179.1 / Agentic 170.5），8 并发 222.7–228.7 TPS，8K/32K Prefill 11201/11757 TPS，TTFT 22ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
-      "descriptionEn": "Single-stream 212.3–218.3 TPS (code 179.1 / agentic 170.5), 8-way 222.7–228.7 TPS, 8K/32K Prefill 11201/11757 TPS, TTFT 22ms; vision & video, 1M context; FP8 + MXFP4",
+      "description": "单流 215.9–220.3 TPS（代码 172.9 / Agentic 170.7），8 并发 420.7 TPS（代码 521.3 / JSON 534.2），8K/32K Prefill 12045/12965 TPS，TTFT 21.7ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
+      "descriptionEn": "Single-stream 215.9–220.3 TPS (code 172.9 / agentic 170.7), 8-way 420.7 TPS (code 521.3 / JSON 534.2), 8K/32K Prefill 12045/12965 TPS, TTFT 21.7ms; vision & video, 1M context; FP8 + MXFP4",
       "precision": {
         "thor": "FP8 + MXFP4",
         "orin": "",
@@ -3608,6 +3608,20 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-08 17:17:01",
+      "appVersion": "2.3.483",
+      "prevAppVersion": "2.3.482",
+      "totalVisible": 73,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1017 未审查版 TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-08 13:22:01",
       "appVersion": "2.3.482",
