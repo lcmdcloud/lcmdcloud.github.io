@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.483",
-  "appUpdatedAt": "2026-12-08 17:16:32",
-  "syncedAt": "2026-12-08 17:17:07",
-  "syncedTs": 1796721427,
+  "appVersion": "2.3.486",
+  "appUpdatedAt": "2026-12-09 03:00:10",
+  "syncedAt": "2026-12-09 03:01:08",
+  "syncedTs": 1796756468,
   "stats": {
-    "visibleCount": 73,
-    "totalCount": 73,
+    "visibleCount": 77,
+    "totalCount": 77,
     "categoryCount": 20,
-    "thorCount": 72,
-    "orinCount": 60,
+    "thorCount": 76,
+    "orinCount": 64,
     "multiNodeCount": 10
   },
   "categories": [
@@ -55,7 +55,7 @@
       "zh": "语音识别",
       "en": "Speech Recognition (ASR)",
       "shortEn": "ASR",
-      "visibleCount": 6
+      "visibleCount": 9
     },
     {
       "key": "alignment",
@@ -83,7 +83,7 @@
       "zh": "语音合成",
       "en": "Speech Synthesis (TTS)",
       "shortEn": "TTS",
-      "visibleCount": 6
+      "visibleCount": 7
     },
     {
       "key": "music",
@@ -947,7 +947,7 @@
         }
       ],
       "firstSeenAt": "2026-12-02 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-71d58086",
@@ -2054,13 +2054,13 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：5.55s 中文 WAV 4.6ms（1,200 倍实时），MP3 10.5ms，8 并发 388 rps；Q4_K\n\nOrin：5.55s 中文 WAV 8.71ms（637 倍实时，9.69x），MP3 10.41ms，8 并发 123.4 rps；Q4_K",
-      "descriptionEn": "Thor: 5.55s ZH WAV 4.6ms (1,200x RT), MP3 10.5ms, 8-way 388 rps; Q4_K\n\nOrin: 5.55s ZH WAV 8.71ms (637x RT, 9.69x), MP3 10.41ms, 8-way 123.4 rps; Q4_K",
+      "description": "Thor：zh-short 6.71ms（327x），16.9s 长音频 23.69ms（715x），MP3 14.9ms，36s 73.2ms，8 并发 252.7 rps；Q4_K\n\nOrin：zh-short 9.33ms（235x），16.9s 长音频 32.9ms（515x），MP3 14.6ms，36s 95.8ms，8 并发 212.8 rps（+72%）；Q4_K + NEON",
+      "descriptionEn": "Thor: zh-short 6.71ms (327x), 16.9s audio 23.69ms (715x), MP3 14.9ms, 36s 73.2ms, C8 252.7 rps; Q4_K\n\nOrin: zh-short 9.33ms (235x), 16.9s audio 32.9ms (515x), MP3 14.6ms, 36s 95.8ms, C8 212.8 rps (+72%); Q4_K + NEON",
       "precision": {
         "thor": "Q4_K",
-        "orin": "Q4_K",
-        "zh": "Q4_K",
-        "en": "Q4_K"
+        "orin": "Q4_K + NEON",
+        "zh": "Q4_K / Q4_K + NEON",
+        "en": "Q4_K / Q4_K + NEON"
       },
       "badge": "",
       "imageFit": "cover",
@@ -2069,16 +2069,16 @@
       "hardware": [
         {
           "device": "thor",
-          "memoryGiB": 1,
-          "diskGiB": 0.1697,
+          "memoryGiB": 1.5,
+          "diskGiB": 0.71,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
         },
         {
           "device": "orin",
-          "memoryGiB": 1,
-          "diskGiB": 0.1697,
+          "memoryGiB": 1.5,
+          "diskGiB": 0.5,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
@@ -2250,13 +2250,13 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor（默认 2.0 完整版 · 2B，48L+8L / 4.0GB，精度更高，亦可选 Nano）：10s 短音频 42.5/50.1ms，25s 长音频 89.5/125.4ms（230.0x 实时），8 并发 327.5x；FP8 编码器 + Marlin W4A16/W8A16\n\nOrin（轻量 2.0 Nano 版 · 450M，24L+4L / 0.85GB，体积小 4.7x、内存预算减半）：10s 短音频 43.4/49.5ms，25s 长音频 85.4/116.6ms（239.8x 实时），4 并发 320.5x；FP16 编码器 + 混合 Marlin W8A16/W4A16（14 语种/词级时间戳）",
-      "descriptionEn": "Thor (default full 2.0 · 2B, 48L+8L / 4.0GB, higher accuracy, Nano optional): 10s audio 42.5/50.1ms, 25s audio 89.5/125.4ms (230.0x RT), C8 327.5x RT; FP8 encoder + Marlin W4A16/W8A16\n\nOrin (lightweight 2.0 Nano · 450M, 24L+4L / 0.85GB, 4.7x smaller, half memory budget): 10s audio 43.4/49.5ms, 25s audio 85.4/116.6ms (239.8x RT), C4 320.5x RT; FP16 encoder + Hybrid Marlin W8A16/W4A16 (14 languages / word timestamps)",
+      "description": "Thor：2.0 单路 253.8x / 8 并发 392.5x（10s 39ms）；Nano 单路 489.8x / 8 并发 801.2x（10s 18ms）\n\nOrin：2.0 单路 130.3x / 8 并发 173.9x（10s 75ms）；Nano 单路 290.4x / 8 并发 403.6x（10s 32ms）",
+      "descriptionEn": "Thor: 2.0 253.8x RT / C8 392.5x (10s 39ms); Nano 489.8x RT / C8 801.2x (10s 18ms)\n\nOrin: 2.0 130.3x RT / C8 173.9x (10s 75ms); Nano 290.4x RT / C8 403.6x (10s 32ms)",
       "precision": {
-        "thor": "FP16 编码器 + 混合 Marlin W8A16 / W4A16（14 语种 / 词级时间戳）",
+        "thor": "",
         "orin": "",
-        "zh": "FP16 编码器 + 混合 Marlin W8A16 / W4A16（14 语种 / 词级时间戳）",
-        "en": "FP16 编码器 + 混合 Marlin W8A16 / W4A16（14 语种 / 词级时间戳）"
+        "zh": "",
+        "en": ""
       },
       "badge": "",
       "imageFit": "cover",
@@ -2273,8 +2273,8 @@
         },
         {
           "device": "orin",
-          "memoryGiB": 4,
-          "diskGiB": 15.57,
+          "memoryGiB": 10,
+          "diskGiB": 18.72,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
@@ -2333,8 +2333,155 @@
       "isNew": false
     },
     {
-      "id": "m-53a3b60d",
+      "id": "m-d8581589",
       "order": 48,
+      "title": "Fun-ASR-Nano-2512",
+      "titleEn": "Fun-ASR-Nano-2512",
+      "category": "asr",
+      "categoryZh": "语音识别",
+      "categoryEn": "Speech Recognition (ASR)",
+      "categoryShortEn": "ASR",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "Thor：短音频 75.5ms，16.9s 长音频 370.3ms（45.7 倍实时），4 并发 9.4x；TRT BF16 + vLLM FP8\n\nOrin：短音频 274–277ms，长音频 1.66–1.69s，4 并发 32.9x 实时（JP6/JP7）；TRT BF16 + BF16 LLM",
+      "descriptionEn": "Thor: short audio 75.5ms, 16.9s audio 370.3ms (45.7x RT), C4 9.4x; TRT BF16 + vLLM FP8\n\nOrin: short audio 274–277ms, long audio 1.66–1.69s, C4 32.9x RT (JP6/JP7); TRT BF16 + BF16 LLM",
+      "precision": {
+        "thor": "TRT BF16 + vLLM FP8",
+        "orin": "TRT BF16 + BF16 LLM",
+        "zh": "TRT BF16 + vLLM FP8 / TRT BF16 + BF16 LLM",
+        "en": "TRT BF16 + vLLM FP8 / TRT BF16 + BF16 LLM"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/funasr-nano-cover-BeD7sjMB.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 5,
+          "diskGiB": 11.48,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 5,
+          "diskGiB": 16.47,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-09 03:01:01",
+      "isNew": true
+    },
+    {
+      "id": "m-1c3ddada",
+      "order": 49,
+      "title": "Paraformer-zh",
+      "titleEn": "Paraformer-zh",
+      "category": "asr",
+      "categoryZh": "语音识别",
+      "categoryEn": "Speech Recognition (ASR)",
+      "categoryShortEn": "ASR",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "Thor：短音频 29.5ms（74.3x），16.9s 长音频 58.3ms（290.5x 实时），4 并发 515.8x；Split TRT BF16 + GPU CIF\n\nOrin：短音频 34.2–36.9ms，长音频 46.0–70.4ms（最高 368.1x 实时），4 并发 131.1x；JP6/JP7 全兼容",
+      "descriptionEn": "Thor: short audio 29.5ms (74.3x), 16.9s audio 58.3ms (290.5x RT), C4 515.8x; Split TRT BF16 + GPU CIF\n\nOrin: short audio 34.2–36.9ms, long audio 46.0–70.4ms (up to 368.1x RT), C4 131.1x; JP6/JP7 compatible",
+      "precision": {
+        "thor": "Split TRT BF16 + GPU CIF",
+        "orin": "",
+        "zh": "Split TRT BF16 + GPU CIF",
+        "en": "Split TRT BF16 + GPU CIF"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/paraformer-zh-cover-DeOAfiMw.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 2.5,
+          "diskGiB": 6.28,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 2.6,
+          "diskGiB": 4.7,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-09 03:01:01",
+      "isNew": true
+    },
+    {
+      "id": "m-c1a8e752",
+      "order": 50,
+      "title": "Wav2Vec2-XLSR-53 IPA",
+      "titleEn": "Wav2Vec2-XLSR-53 IPA",
+      "category": "asr",
+      "categoryZh": "语音识别",
+      "categoryEn": "Speech Recognition (ASR)",
+      "categoryShortEn": "ASR",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "Thor：短音频 11.0–11.3ms，16s 长音频 32.2–32.5ms（521.0x 实时），4 并发 623.8x；TRT FP16 + CUDA Graph\n\nOrin：短音频 16.0–19.0ms，长音频 51.4–61.8ms（318.7x 实时），4 并发 373.6x；392 音素 IPA 直出（JP6/JP7）",
+      "descriptionEn": "Thor: short audio 11.0–11.3ms, 16s audio 32.2–32.5ms (521.0x RT), C4 623.8x; TRT FP16 + CUDA Graph\n\nOrin: short audio 16.0–19.0ms, long audio 51.4–61.8ms (318.7x RT), C4 373.6x; 392 IPA phonemes (JP6/JP7)",
+      "precision": {
+        "thor": "TRT FP16 + CUDA Graph",
+        "orin": "",
+        "zh": "TRT FP16 + CUDA Graph",
+        "en": "TRT FP16 + CUDA Graph"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/wav2vec2-espeak-cover-JxcAkaGJ.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 3.7,
+          "diskGiB": 3.02,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 5.6,
+          "diskGiB": 3.82,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-09 03:01:01",
+      "isNew": true
+    },
+    {
+      "id": "m-53a3b60d",
+      "order": 51,
       "title": "Qwen3 ForcedAligner",
       "titleEn": "Qwen3 ForcedAligner",
       "category": "alignment",
@@ -2383,7 +2530,7 @@
     },
     {
       "id": "m-23f10645",
-      "order": 49,
+      "order": 52,
       "title": "Demucs",
       "titleEn": "Demucs",
       "category": "separation",
@@ -2432,7 +2579,7 @@
     },
     {
       "id": "m-59398dfc",
-      "order": 50,
+      "order": 53,
       "title": "Pyannote Segmentation 3.0",
       "titleEn": "Pyannote Segmentation 3.0",
       "category": "diarization",
@@ -2481,7 +2628,7 @@
     },
     {
       "id": "m-4724886a",
-      "order": 51,
+      "order": 54,
       "title": "CAM++",
       "titleEn": "CAM++",
       "category": "diarization",
@@ -2530,7 +2677,7 @@
     },
     {
       "id": "m-41c89cc5",
-      "order": 52,
+      "order": 55,
       "title": "Nemotron 3 Diarization",
       "titleEn": "Nemotron 3 Diarization",
       "category": "diarization",
@@ -2578,8 +2725,57 @@
       "isNew": false
     },
     {
+      "id": "m-2e3e4d4a",
+      "order": 56,
+      "title": "Fun-CosyVoice3-0.5B",
+      "titleEn": "Fun-CosyVoice3-0.5B",
+      "category": "tts",
+      "categoryZh": "语音合成",
+      "categoryEn": "Speech Synthesis (TTS)",
+      "categoryShortEn": "TTS",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "Thor：中/英短句 1.62–1.87s，长句 9.65–10.61s（4 并发 2.34x）；vLLM FP16 + TRT BF16 Flow\n\nOrin：中/英短句 1.17–1.25s，长句 5.40–6.69s（最高 3.61x 实时），4 并发 4.18x；支持零样本克隆与 MP3/Opus/AAC",
+      "descriptionEn": "Thor: ZH/EN short 1.62–1.87s, long 9.65–10.61s (C4 2.34x); vLLM FP16 + TRT BF16 Flow\n\nOrin: ZH/EN short 1.17–1.25s, long 5.40–6.69s (up to 3.61x RT), C4 4.18x; zero-shot cloning & MP3/Opus/AAC",
+      "precision": {
+        "thor": "vLLM FP16 + TRT BF16 Flow",
+        "orin": "",
+        "zh": "vLLM FP16 + TRT BF16 Flow",
+        "en": "vLLM FP16 + TRT BF16 Flow"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/cosyvoice3-cover-DpBZFTb8.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 5.7,
+          "diskGiB": 13.92,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 5.4,
+          "diskGiB": 18.9,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-09 03:01:01",
+      "isNew": true
+    },
+    {
       "id": "m-e1e9fd2b",
-      "order": 53,
+      "order": 57,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -2628,7 +2824,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 54,
+      "order": 58,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -2677,7 +2873,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 55,
+      "order": 59,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -2726,7 +2922,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 56,
+      "order": 60,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -2775,7 +2971,7 @@
     },
     {
       "id": "m-947e63da",
-      "order": 57,
+      "order": 61,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "tts",
@@ -2824,7 +3020,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 58,
+      "order": 62,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "tts",
@@ -2873,7 +3069,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 59,
+      "order": 63,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -2918,11 +3114,11 @@
         }
       ],
       "firstSeenAt": "2026-12-02 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-7ff856b7",
-      "order": 60,
+      "order": 64,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -2971,7 +3167,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 61,
+      "order": 65,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -3020,7 +3216,7 @@
     },
     {
       "id": "m-da8061dc",
-      "order": 62,
+      "order": 66,
       "title": "Unlimited-OCR",
       "titleEn": "Unlimited-OCR",
       "category": "ocr",
@@ -3069,7 +3265,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 63,
+      "order": 67,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -3118,7 +3314,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 64,
+      "order": 68,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -3167,7 +3363,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 65,
+      "order": 69,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -3216,7 +3412,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 66,
+      "order": 70,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -3265,7 +3461,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 67,
+      "order": 71,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -3314,7 +3510,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 68,
+      "order": 72,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -3363,7 +3559,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 69,
+      "order": 73,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -3412,7 +3608,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 70,
+      "order": 74,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -3461,7 +3657,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 71,
+      "order": 75,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -3510,7 +3706,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 72,
+      "order": 76,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -3559,7 +3755,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 73,
+      "order": 77,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -3608,6 +3804,41 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-09 03:01:01",
+      "appVersion": "2.3.486",
+      "prevAppVersion": "2.3.483",
+      "totalVisible": 77,
+      "added": [
+        {
+          "title": "Fun-ASR-Nano-2512",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Paraformer-zh",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Wav2Vec2-XLSR-53 IPA",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Fun-CosyVoice3-0.5B",
+          "categoryZh": "语音合成"
+        }
+      ],
+      "updated": [
+        {
+          "title": "SenseVoiceSmall Q4_K",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Cohere Transcribe 2",
+          "categoryZh": "语音识别"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-08 17:17:01",
       "appVersion": "2.3.483",
@@ -4692,15 +4923,6 @@
           "categoryZh": "人声分离"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-23 18:16:57",
-      "appVersion": "2.3.364",
-      "initial": true,
-      "totalVisible": 58,
-      "added": [],
-      "updated": [],
       "removed": []
     }
   ]
