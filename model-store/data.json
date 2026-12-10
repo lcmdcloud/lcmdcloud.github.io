@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.488",
-  "appUpdatedAt": "2026-12-10 15:39:57",
-  "syncedAt": "2026-12-10 15:40:07",
-  "syncedTs": 1796888407,
+  "appVersion": "2.3.489",
+  "appUpdatedAt": "2026-12-10 17:23:10",
+  "syncedAt": "2026-12-10 17:24:07",
+  "syncedTs": 1796894647,
   "stats": {
     "visibleCount": 77,
     "totalCount": 77,
@@ -3805,6 +3805,15 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-10 17:24:01",
+      "appVersion": "2.3.489",
+      "prevAppVersion": "2.3.488",
+      "totalVisible": 77,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "ts": "2026-12-10 15:40:01",
       "appVersion": "2.3.488",
       "prevAppVersion": "2.3.486",
@@ -4830,44 +4839,6 @@
         {
           "title": "BLIP 图片描述",
           "categoryZh": "图片描述"
-        }
-      ],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-24 08:35:01",
-      "appVersion": "2.3.384",
-      "prevAppVersion": "2.3.377",
-      "totalVisible": 58,
-      "added": [],
-      "updated": [
-        {
-          "title": "Pyannote Segmentation 3.0",
-          "categoryZh": "说话人分离"
-        },
-        {
-          "title": "CAM++",
-          "categoryZh": "说话人分离"
-        },
-        {
-          "title": "Nemotron 3 Diarization",
-          "categoryZh": "说话人分离"
-        },
-        {
-          "title": "Kokoro-82M v1.1-zh",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "AuK",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "IndexTTS 2.5",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "Qwen3-TTS 0.6B",
-          "categoryZh": "语音合成"
         }
       ],
       "removed": []
