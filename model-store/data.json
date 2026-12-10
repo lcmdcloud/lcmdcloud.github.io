@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.486",
-  "appUpdatedAt": "2026-12-09 03:00:10",
-  "syncedAt": "2026-12-09 08:21:16",
-  "syncedTs": 1796775676,
+  "appVersion": "2.3.488",
+  "appUpdatedAt": "2026-12-10 15:39:57",
+  "syncedAt": "2026-12-10 15:40:07",
+  "syncedTs": 1796888407,
   "stats": {
     "visibleCount": 77,
     "totalCount": 77,
@@ -3805,6 +3805,15 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-10 15:40:01",
+      "appVersion": "2.3.488",
+      "prevAppVersion": "2.3.486",
+      "totalVisible": 77,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "ts": "2026-12-09 03:01:01",
       "appVersion": "2.3.486",
       "prevAppVersion": "2.3.483",
@@ -4859,68 +4868,6 @@
         {
           "title": "Qwen3-TTS 0.6B",
           "categoryZh": "语音合成"
-        }
-      ],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-24 03:05:02",
-      "appVersion": "2.3.377",
-      "prevAppVersion": "2.3.364",
-      "totalVisible": 58,
-      "added": [],
-      "updated": [
-        {
-          "title": "GLM 5.3 Flash TP4",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Firefox Translations 机器翻译",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Confucius4-T3PO",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Hy-MT2 翻译",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Index Translate 翻译",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Hy-SimulMT 语音翻译",
-          "categoryZh": "语音翻译"
-        },
-        {
-          "title": "SenseVoiceSmall Q4_K",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Nemotron 3.5 Transcribe",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Qwen3-ASR",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Whisper Large V3 Turbo",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Confucius4-R2T2",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Qwen3 ForcedAligner",
-          "categoryZh": "语音对齐"
-        },
-        {
-          "title": "Demucs",
-          "categoryZh": "人声分离"
         }
       ],
       "removed": []
