@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.491",
-  "appUpdatedAt": "2026-12-11 12:23:49",
-  "syncedAt": "2026-12-11 12:24:07",
-  "syncedTs": 1796963047,
+  "appVersion": "2.3.492",
+  "appUpdatedAt": "2026-12-12 03:00:21",
+  "syncedAt": "2026-12-12 03:01:06",
+  "syncedTs": 1797015666,
   "stats": {
     "visibleCount": 78,
     "totalCount": 78,
@@ -3854,6 +3854,15 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-12 03:01:01",
+      "appVersion": "2.3.492",
+      "prevAppVersion": "2.3.491",
+      "totalVisible": 78,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "ts": "2026-12-11 12:24:01",
       "appVersion": "2.3.491",
       "prevAppVersion": "2.3.490",
@@ -4634,248 +4643,6 @@
           "categoryZh": "大语言模型"
         }
       ]
-    },
-    {
-      "ts": "2026-11-25 03:05:01",
-      "appVersion": "2.3.394",
-      "prevAppVersion": "2.3.391",
-      "totalVisible": 58,
-      "added": [],
-      "updated": [
-        {
-          "title": "DeepSeek V4.1 Flash 1017 未审查版",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "DeepSeek V4 Flash Vision 未审查版",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1017 TP4",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "GLM 5.3 Flash",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "GLM 5.3 Flash TP4",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "GLM 5.3 Full",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Qwen 3.8 27B 未审查版 DSpine",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Qwen 3.8 Flash Next",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Qwen 3.8 Flash Next TensorFold",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Qwen 3.8 Flash Next 未审查版",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Qwen 3.6 35B A3B",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Qwen 3.5 4B",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Flint",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Gemma 4 31B IT Heretic",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Nemotron 3.5 Bolt E4B",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "MiniCPM5-2B",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "MiniMax H3 Duo",
-          "categoryZh": "视频生成"
-        },
-        {
-          "title": "MiniMax H3",
-          "categoryZh": "视频生成"
-        },
-        {
-          "title": "MiniMax H3 Sol",
-          "categoryZh": "视频生成"
-        },
-        {
-          "title": "Pika H3 Flex Turbo LoRA",
-          "categoryZh": "视频生成"
-        },
-        {
-          "title": "Pika H3 Flex Turbo Ref2VA",
-          "categoryZh": "视频生成"
-        },
-        {
-          "title": "ComfyUI 2",
-          "categoryZh": "图像生成"
-        },
-        {
-          "title": "MiniMax-H3-Image",
-          "categoryZh": "图像生成"
-        },
-        {
-          "title": "Qwen Image 2.1 Turbo",
-          "categoryZh": "图像生成"
-        },
-        {
-          "title": "Qwen Image 2.1 Heretic",
-          "categoryZh": "图像生成"
-        },
-        {
-          "title": "Firefox Translations 机器翻译",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Confucius4-T3PO",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Hy-MT2 翻译",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Index Translate 翻译",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Hy-SimulMT 语音翻译",
-          "categoryZh": "语音翻译"
-        },
-        {
-          "title": "SenseVoiceSmall Q4_K",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Nemotron 3.5 Transcribe",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Qwen3-ASR",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Whisper Large V3 Turbo",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Confucius4-R2T2",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Qwen3 ForcedAligner",
-          "categoryZh": "语音对齐"
-        },
-        {
-          "title": "Demucs",
-          "categoryZh": "人声分离"
-        },
-        {
-          "title": "Pyannote Segmentation 3.0",
-          "categoryZh": "说话人分离"
-        },
-        {
-          "title": "CAM++",
-          "categoryZh": "说话人分离"
-        },
-        {
-          "title": "Nemotron 3 Diarization",
-          "categoryZh": "说话人分离"
-        },
-        {
-          "title": "Kokoro-82M v1.1-zh",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "AuK",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "IndexTTS 2.5",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "Qwen3-TTS 0.6B",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "Sophon-Realtime 32B",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "Sophon-Realtime 4B Flash",
-          "categoryZh": "语音合成"
-        },
-        {
-          "title": "PP-DocLayoutV3",
-          "categoryZh": "版面分析"
-        },
-        {
-          "title": "Unlimited-OCR",
-          "categoryZh": "文字识别"
-        },
-        {
-          "title": "Unlimited-OCR-2",
-          "categoryZh": "文字识别"
-        },
-        {
-          "title": "PP-OCRv6",
-          "categoryZh": "文字识别"
-        },
-        {
-          "title": "Decision 3.0",
-          "categoryZh": "多模态决策"
-        },
-        {
-          "title": "Qwen3-Embedding",
-          "categoryZh": "文本向量"
-        },
-        {
-          "title": "BGE-M3 稠密向量",
-          "categoryZh": "文本向量"
-        },
-        {
-          "title": "ZH-CLIP 中文图文向量",
-          "categoryZh": "图文向量"
-        },
-        {
-          "title": "EmbeddingGemma 2",
-          "categoryZh": "多模态向量"
-        },
-        {
-          "title": "BGE-Reranker-v2-M3 重排",
-          "categoryZh": "检索重排"
-        },
-        {
-          "title": "buffalo_l 人脸识别",
-          "categoryZh": "人脸识别"
-        },
-        {
-          "title": "BLIP 图片描述",
-          "categoryZh": "图片描述"
-        }
-      ],
-      "removed": []
     }
   ]
 }
