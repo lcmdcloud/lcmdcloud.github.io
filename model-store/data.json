@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.490",
-  "appUpdatedAt": "2026-12-10 19:31:32",
-  "syncedAt": "2026-12-10 19:32:08",
-  "syncedTs": 1796902328,
+  "appVersion": "2.3.491",
+  "appUpdatedAt": "2026-12-11 12:23:49",
+  "syncedAt": "2026-12-11 12:24:07",
+  "syncedTs": 1796963047,
   "stats": {
     "visibleCount": 78,
     "totalCount": 78,
@@ -172,8 +172,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 64.84 TPS（峰值 90.11），8 并发 91.95 TPS（同代码 214.19），32K Prefill 1500.04 TPS，TTFT 0.261s；支持 1M 上下文；EXL3 2.52bpw",
-      "descriptionEn": "Single-stream 64.84 TPS (peak 90.11), 8-way 91.95 TPS (same-code 214.19), 32K Prefill 1500.04 TPS, TTFT 0.261s; 1M context; EXL3 2.52bpw",
+      "description": "单流 62.85 TPS（结构化峰值 80.22），8 并发 88.20 TPS（同代码 194.82），32K/128K Prefill 1508.04/1438.45 TPS，TTFT 0.244s；支持 1M 上下文；EXL3 2.52bpw",
+      "descriptionEn": "Single-stream 62.85 TPS (structured peak 80.22), 8-way 88.20 TPS (same-code 194.82), 32K/128K Prefill 1508.04/1438.45 TPS, TTFT 0.244s; 1M context; EXL3 2.52bpw",
       "precision": {
         "thor": "EXL3 2.52bpw",
         "orin": "",
@@ -212,8 +212,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 50.43–63.92 TPS，8 并发 180.97 TPS，4K/8K Prefill 1432/1405 TPS，TTFT 0.360s；支持视觉理解，1M 上下文；NVFP4",
-      "descriptionEn": "Single-stream 50.43–63.92 TPS, 8-way 180.97 TPS, 4K/8K Prefill 1432/1405 TPS, TTFT 0.360s; vision support, 1M context; NVFP4",
+      "description": "单流 53.30–64.80 TPS，8 并发 171.92 TPS（峰值 178.87），4K/8K Prefill 1428/1404 TPS，TTFT 0.358s；支持视觉理解，1M 上下文；NVFP4",
+      "descriptionEn": "Single-stream 53.30–64.80 TPS, 8-way 171.92 TPS (peak 178.87), 4K/8K Prefill 1428/1404 TPS, TTFT 0.358s; vision support, 1M context; NVFP4",
       "precision": {
         "thor": "NVFP4",
         "orin": "",
@@ -252,8 +252,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 215.9–220.3 TPS（代码 172.9 / Agentic 170.7），8 并发 420.7 TPS（代码 521.3 / JSON 534.2），8K/32K Prefill 12045/12965 TPS，TTFT 21.7ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
-      "descriptionEn": "Single-stream 215.9–220.3 TPS (code 172.9 / agentic 170.7), 8-way 420.7 TPS (code 521.3 / JSON 534.2), 8K/32K Prefill 12045/12965 TPS, TTFT 21.7ms; vision & video, 1M context; FP8 + MXFP4",
+      "description": "单流 198.8 TPS（代码 175.8 / Agentic 182.4），8 并发 436.5 TPS（代码 538.5 / JSON 728.5），8K/32K Prefill 11501/13839 TPS，TTFT 18.6ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
+      "descriptionEn": "Single-stream 198.8 TPS (code 175.8 / agentic 182.4), 8-way 436.5 TPS (code 538.5 / JSON 728.5), 8K/32K Prefill 11501/13839 TPS, TTFT 18.6ms; vision & video, 1M context; FP8 + MXFP4",
       "precision": {
         "thor": "FP8 + MXFP4",
         "orin": "",
@@ -292,8 +292,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 86.5 TPS（TPOT 11.7ms），8 并发 222.6 TPS，4K/16K Prefill 2443/2648 TPS，多模态视觉 2.33s（TTFT 285.5ms）；支持思维链、视觉理解与工具调用，1M 上下文；NVFP4 + DFly2",
-      "descriptionEn": "Single-stream 86.5 TPS (TPOT 11.7ms), 8-way 222.6 TPS, 4K/16K Prefill 2443/2648 TPS, Vision 2.33s (TTFT 285.5ms); thinking, vision & tool calling, 1M context; NVFP4 + DFly2",
+      "description": "单流 76.5 TPS（峰值 90.5，TPOT 11.1ms），8 并发 227.7 TPS，4K/16K Prefill 3013/2772 TPS，多模态视觉 2.15s（TTFT 269.8ms）；支持思维链、视觉理解与工具调用，1M 上下文；NVFP4 + DFly2",
+      "descriptionEn": "Single-stream 76.5 TPS (peak 90.5, TPOT 11.1ms), 8-way 227.7 TPS, 4K/16K Prefill 3013/2772 TPS, Vision 2.15s (TTFT 269.8ms); thinking, vision & tool calling, 1M context; NVFP4 + DFly2",
       "precision": {
         "thor": "NVFP4 + DFly2",
         "orin": "",
@@ -332,8 +332,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 62.45 TPS，8 并发 134.99 TPS，8K/32K Prefill 1193.9/1255.8 TPS，TTFT 0.183s；约 2.7M KV 池，1M 上下文；EXL3 4bpw",
-      "descriptionEn": "Single-stream 62.45 TPS, 8-way 134.99 TPS, 8K/32K Prefill 1193.9/1255.8 TPS, TTFT 0.183s; ~2.7M KV pool, 1M context; EXL3 4bpw",
+      "description": "单流 61.27 TPS，8 并发 129.10 TPS，8K/16K/32K Prefill 1191.8/1228.3/1212.5 TPS，TTFT 0.200s；约 2.7M KV 池，1M 上下文；EXL3 4bpw",
+      "descriptionEn": "Single-stream 61.27 TPS, 8-way 129.10 TPS, 8K/16K/32K Prefill 1191.8/1228.3/1212.5 TPS, TTFT 0.200s; ~2.7M KV pool, 1M context; EXL3 4bpw",
       "precision": {
         "thor": "EXL3 4bpw",
         "orin": "",
@@ -372,8 +372,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 115.8 TPS（正文 76.3），8/16 并发 254.1/353.1 TPS，16K/32K Prefill 6052/6162 TPS（1M 3082），TTFT 0.15–0.17s；支持图文多模态与工具调用，1M 上下文；NVFP4",
-      "descriptionEn": "Single-stream 115.8 TPS (prose 76.3), 8/16-way 254.1/353.1 TPS, 16K/32K Prefill 6052/6162 TPS (1M 3082), TTFT 0.15–0.17s; vision & tools, 1M context; NVFP4",
+      "description": "单流 117.6 TPS（JSON 130.7 / 正文 63.1），8/16 并发 252.9/373.2 TPS（JSON 329.9/428.6），16K/32K Prefill 5897/6012 TPS（1M 3082），TTFT 0.16–0.19s；支持图文多模态与工具调用，1M 上下文；NVFP4",
+      "descriptionEn": "Single-stream 117.6 TPS (JSON 130.7 / prose 63.1), 8/16-way 252.9/373.2 TPS (JSON 329.9/428.6), 16K/32K Prefill 5897/6012 TPS (1M 3082), TTFT 0.16–0.19s; vision & tools, 1M context; NVFP4",
       "precision": {
         "thor": "NVFP4",
         "orin": "",
@@ -412,8 +412,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流代码 26.8 TPS（正文 13.4），4 并发 31.2–31.9 TPS，8K Prefill 155 TPS（缓存 TTFT 0.12s）；4 共享槽，40K 上下文，INT4 KV + 48GB SSD 卸载；EXLR8",
-      "descriptionEn": "Single-stream code 26.8 TPS (prose 13.4), 4-way 31.2–31.9 TPS, 8K Prefill 155 TPS (cached TTFT 0.12s); 4 shared slots, 40K context, INT4 KV + 48GB SSD offload; EXLR8",
+      "description": "单流代码 26.8 TPS（正文 14.6），4 并发 33.9 TPS，8K Prefill 157.5 TPS（缓存 TTFT 0.118s）；4 共享槽，40K 上下文，INT4 KV + 48GB SSD 卸载；EXLR8",
+      "descriptionEn": "Single-stream code 26.8 TPS (prose 14.6), 4-way 33.9 TPS, 8K Prefill 157.5 TPS (cached TTFT 0.118s); 4 shared slots, 40K context, INT4 KV + 48GB SSD offload; EXLR8",
       "precision": {
         "thor": "EXLR8",
         "orin": "",
@@ -452,8 +452,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 56.1 TPS（正文 33.5，代码峰值 60.8），8 并发 72.2 TPS，8K/32K/128K Prefill 1100/1154/1038 TPS，TTFT 0.61s；442K 上下文；EXLR8 K4",
-      "descriptionEn": "Single-stream 56.1 TPS (prose 33.5, code peak 60.8), 8-way 72.2 TPS, 8K/32K/128K Prefill 1100/1154/1038 TPS, TTFT 0.61s; 442K context; EXLR8 K4",
+      "description": "单流 55.9 TPS（代码 45.2 / 正文 29.1），8 并发 78.0 TPS，32K Prefill 1124 TPS（128K 1038），TTFT 0.52s（热 0.12s）；442K 上下文；EXLR8 K4",
+      "descriptionEn": "Single-stream 55.9 TPS (code 45.2 / prose 29.1), 8-way 78.0 TPS, 32K Prefill 1124 TPS (128K 1038), TTFT 0.52s (warm 0.12s); 442K context; EXLR8 K4",
       "precision": {
         "thor": "EXLR8 K4",
         "orin": "",
@@ -590,8 +590,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 98.6 TPS（纯解码 104.1，峰值 119.3，4 并发 292.0），8 并发 250.8 TPS（单流 36.6），4K/16K Prefill 7989.6/8178.2 TPS，TTFT 132–145ms，支持图文多模态、思考与工具调用，3M 上下文；满血BF16零量化",
-      "descriptionEn": "Single-stream 98.6 TPS (decode 104.1, peak 119.3, 4-way 292.0), 8-way 250.8 TPS (36.6/stream), 4K/16K Prefill 7989.6/8178.2 TPS, TTFT 132–145ms; vision, thinking & tools, 3M context; full BF16 unquantized",
+      "description": "单流 109.6 TPS（纯解码 113.3，峰值 124.3，4 并发 255.0），8 并发 325.2 TPS（纯解码 344.1，单流 44.4），4K/16K Prefill 5675.4/5953.5 TPS，TTFT 159–165ms，支持图文多模态、思考与工具调用，3M 上下文；满血BF16零量化",
+      "descriptionEn": "Single-stream 109.6 TPS (decode 113.3, peak 124.3, 4-way 255.0), 8-way 325.2 TPS (decode 344.1, 44.4/stream), 4K/16K Prefill 5675.4/5953.5 TPS, TTFT 159–165ms; vision, thinking & tools, 3M context; full BF16 unquantized",
       "precision": {
         "thor": "满血BF16零量化",
         "orin": "",
@@ -1209,8 +1209,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "双 Thor 协同；832×480 2.33s（56 帧）20 步 37.20s（采样 32.69s）；BF16",
-      "descriptionEn": "Dual-Thor collaborative; 832x480 2.33s (56 frames) 20-step 37.20s (sampling 32.69s); BF16",
+      "description": "双 Thor 协同；832×480 2.33s（56 帧）20 步 36.25s（采样 31.60s）；BF16",
+      "descriptionEn": "Dual-Thor collaborative; 832x480 2.33s (56 frames) 20-step 36.25s (sampling 31.60s); BF16",
       "precision": {
         "thor": "BF16",
         "orin": "",
@@ -1760,13 +1760,13 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：冷图 TTFT 320ms，解码 306.6 tok/s（2.49x），完整 SVG 0.74s，8 并发 825 tok/s；SGLang FP8\n\nOrin：TTFT 1066ms，解码 104.18 tok/s（7.33x），256-tok 总耗时 3.51s；0.5B 激活参数 MoE，图像转可编辑 SVG；BF16",
-      "descriptionEn": "Thor: cold TTFT 320ms, decode 306.6 tok/s (2.49x), full SVG 0.74s, C8 825 tok/s; SGLang FP8\n\nOrin: TTFT 1066ms, decode 104.18 tok/s (7.33x), 256-tok 3.51s; 0.5B active MoE, image-to-editable-SVG; BF16",
+      "description": "Thor：冷图 TTFT 320ms，解码 306.6 tok/s（2.49x），完整 SVG 0.74s，8 并发 825 tok/s；SGLang FP8\n\nOrin：冷图 TTFT 749ms，解码 213.7 tok/s（2.58x），完整 SVG 1.19s，8 并发 634+ tok/s；SGLang INT8",
+      "descriptionEn": "Thor: cold TTFT 320ms, decode 306.6 tok/s (2.49x), full SVG 0.74s, C8 825 tok/s; SGLang FP8\n\nOrin: cold TTFT 749ms, decode 213.7 tok/s (2.58x), full SVG 1.19s, C8 634+ tok/s; SGLang INT8",
       "precision": {
         "thor": "SGLang FP8",
-        "orin": "BF16",
-        "zh": "SGLang FP8 / BF16",
-        "en": "SGLang FP8 / BF16"
+        "orin": "SGLang INT8",
+        "zh": "SGLang FP8 / SGLang INT8",
+        "en": "SGLang FP8 / SGLang INT8"
       },
       "badge": "",
       "imageFit": "cover",
@@ -1784,7 +1784,7 @@
         {
           "device": "orin",
           "memoryGiB": 14,
-          "diskGiB": 7,
+          "diskGiB": 13,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
@@ -3854,6 +3854,60 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-11 12:24:01",
+      "appVersion": "2.3.491",
+      "prevAppVersion": "2.3.490",
+      "totalVisible": 78,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1017 未审查版",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "DeepSeek V4 Flash Vision 未审查版",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1017 未审查版 TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Hy4 Flash",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 Flash",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 Flash TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 Full",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 4 35B A3B TP2",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "MiniMax H3 Duo",
+          "categoryZh": "视频生成"
+        },
+        {
+          "title": "ERNIE Unlimited SVG",
+          "categoryZh": "图像生成"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-10 19:32:01",
       "appVersion": "2.3.490",
       "prevAppVersion": "2.3.489",
@@ -4819,40 +4873,6 @@
         {
           "title": "BLIP 图片描述",
           "categoryZh": "图片描述"
-        }
-      ],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-24 15:16:04",
-      "appVersion": "2.3.391",
-      "prevAppVersion": "2.3.390",
-      "totalVisible": 58,
-      "added": [],
-      "updated": [
-        {
-          "title": "Qwen Image 2.1 Turbo",
-          "categoryZh": "图像生成"
-        },
-        {
-          "title": "Qwen Image 2.1 Heretic",
-          "categoryZh": "图像生成"
-        },
-        {
-          "title": "Unlimited-OCR",
-          "categoryZh": "文字识别"
-        },
-        {
-          "title": "Unlimited-OCR-2",
-          "categoryZh": "文字识别"
-        },
-        {
-          "title": "PP-OCRv6",
-          "categoryZh": "文字识别"
-        },
-        {
-          "title": "Decision 3.0",
-          "categoryZh": "多模态决策"
         }
       ],
       "removed": []
