@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.494",
-  "appUpdatedAt": "2026-12-12 09:02:01",
-  "syncedAt": "2026-12-12 14:32:18",
-  "syncedTs": 1797057138,
+  "appVersion": "2.3.495",
+  "appUpdatedAt": "2026-12-13 13:45:26",
+  "syncedAt": "2026-12-13 13:46:07",
+  "syncedTs": 1797140767,
   "stats": {
-    "visibleCount": 79,
-    "totalCount": 79,
+    "visibleCount": 80,
+    "totalCount": 80,
     "categoryCount": 20,
-    "thorCount": 78,
-    "orinCount": 65,
+    "thorCount": 79,
+    "orinCount": 66,
     "multiNodeCount": 11
   },
   "categories": [
@@ -90,7 +90,7 @@
       "zh": "音乐生成",
       "en": "Music Generation",
       "shortEn": "Music Generation",
-      "visibleCount": 1
+      "visibleCount": 2
     },
     {
       "key": "layout",
@@ -3206,8 +3206,57 @@
       "isNew": false
     },
     {
-      "id": "m-7ff856b7",
+      "id": "m-3e80f6e2",
       "order": 66,
+      "title": "ACE Music V1 Flash",
+      "titleEn": "ACE Music V1 Flash",
+      "category": "music",
+      "categoryZh": "音乐生成",
+      "categoryEn": "Music Generation",
+      "categoryShortEn": "Music Generation",
+      "meta": "AGX Thor / AGX Orin",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "description": "Thor：30s 人声歌曲 8.28s（3.53× 实时），纯音乐 8.32s（3.60×），LM 144.4 tok/s；W4A16 + MXFP8\n\nOrin：30s 人声歌曲 14.95s（2.01× 实时），纯音乐 14.60s（2.05×），LM 99.5 tok/s；端到端 48kHz 立体声编曲与演唱；W4A16 + BF16",
+      "descriptionEn": "Thor: 30s vocal song in 8.28s (3.53× RT), instrumental in 8.32s (3.60× RT), LM 144.4 tok/s; W4A16 + MXFP8\n\nOrin: 30s vocal song in 14.95s (2.01× RT), instrumental in 14.60s (2.05× RT), LM 99.5 tok/s; end-to-end 48kHz stereo arrangement & vocals; W4A16 + BF16",
+      "precision": {
+        "thor": "W4A16 + MXFP8",
+        "orin": "W4A16 + BF16",
+        "zh": "W4A16 + MXFP8 / W4A16 + BF16",
+        "en": "W4A16 + MXFP8 / W4A16 + BF16"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/ace-music-v1-flash-C6KEgvq5.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 16,
+          "diskGiB": 16.12,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 16,
+          "diskGiB": 19.58,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-13 13:46:01",
+      "isNew": true
+    },
+    {
+      "id": "m-7ff856b7",
+      "order": 67,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -3256,7 +3305,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 67,
+      "order": 68,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -3305,7 +3354,7 @@
     },
     {
       "id": "m-da8061dc",
-      "order": 68,
+      "order": 69,
       "title": "Unlimited-OCR",
       "titleEn": "Unlimited-OCR",
       "category": "ocr",
@@ -3354,7 +3403,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 69,
+      "order": 70,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -3403,7 +3452,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 70,
+      "order": 71,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -3452,7 +3501,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 71,
+      "order": 72,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -3501,7 +3550,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 72,
+      "order": 73,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -3550,7 +3599,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 73,
+      "order": 74,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -3599,7 +3648,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 74,
+      "order": 75,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -3648,7 +3697,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 75,
+      "order": 76,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -3697,7 +3746,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 76,
+      "order": 77,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -3746,7 +3795,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 77,
+      "order": 78,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -3795,7 +3844,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 78,
+      "order": 79,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -3844,7 +3893,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 79,
+      "order": 80,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -3893,6 +3942,20 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-13 13:46:01",
+      "appVersion": "2.3.495",
+      "prevAppVersion": "2.3.494",
+      "totalVisible": 80,
+      "added": [
+        {
+          "title": "ACE Music V1 Flash",
+          "categoryZh": "音乐生成"
+        }
+      ],
+      "updated": [],
+      "removed": []
+    },
     {
       "ts": "2026-12-12 09:03:01",
       "appVersion": "2.3.494",
@@ -4655,28 +4718,6 @@
         }
       ],
       "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-26 03:05:02",
-      "appVersion": "2.3.399",
-      "prevAppVersion": "2.3.397",
-      "totalVisible": 57,
-      "added": [],
-      "updated": [
-        {
-          "title": "Qwen 3.8 Flash Next",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Pika H3 Flex Turbo LoRA",
-          "categoryZh": "视频生成"
-        },
-        {
-          "title": "Qwen3 ForcedAligner",
-          "categoryZh": "语音对齐"
-        }
-      ],
       "removed": []
     }
   ]
