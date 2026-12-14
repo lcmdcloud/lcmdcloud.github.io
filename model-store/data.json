@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.498",
-  "appUpdatedAt": "2026-12-14 09:43:54",
-  "syncedAt": "2026-12-14 09:44:08",
-  "syncedTs": 1797212648,
+  "appVersion": "2.3.499",
+  "appUpdatedAt": "2026-12-14 14:08:55",
+  "syncedAt": "2026-12-14 14:09:08",
+  "syncedTs": 1797228548,
   "stats": {
     "visibleCount": 79,
     "totalCount": 79,
@@ -3894,6 +3894,15 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-14 14:09:01",
+      "appVersion": "2.3.499",
+      "prevAppVersion": "2.3.498",
+      "totalVisible": 79,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "ts": "2026-12-14 09:44:01",
       "appVersion": "2.3.498",
       "prevAppVersion": "2.3.497",
@@ -4669,20 +4678,6 @@
           "categoryZh": "视频生成"
         }
       ]
-    },
-    {
-      "ts": "2026-11-27 13:20:01",
-      "appVersion": "2.3.406",
-      "prevAppVersion": "2.3.403",
-      "totalVisible": 61,
-      "added": [
-        {
-          "title": "Hy-MT3 翻译",
-          "categoryZh": "语言翻译"
-        }
-      ],
-      "updated": [],
-      "removed": []
     }
   ]
 }
