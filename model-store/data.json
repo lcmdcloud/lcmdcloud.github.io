@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.500",
-  "appUpdatedAt": "2026-12-15 03:00:13",
-  "syncedAt": "2026-12-15 03:01:08",
-  "syncedTs": 1797274868,
+  "appVersion": "2.3.502",
+  "appUpdatedAt": "2026-12-15 10:50:19",
+  "syncedAt": "2026-12-15 10:51:06",
+  "syncedTs": 1797303066,
   "stats": {
     "visibleCount": 80,
     "totalCount": 80,
@@ -198,44 +198,44 @@
       "isNew": false
     },
     {
-      "id": "m-b4233743",
+      "id": "m-e8368686",
       "order": 2,
-      "title": "DeepSeek V4 Flash Vision 未审查版",
-      "titleEn": "DeepSeek V4 Flash Vision Uncensored",
+      "title": "DeepSeek V4.1 Flash 1214 TP4",
+      "titleEn": "DeepSeek V4.1 Flash 1214 TP4",
       "category": "llm",
       "categoryZh": "大语言模型",
       "categoryEn": "Large Language Models",
       "categoryShortEn": "LLM",
-      "meta": "2 × AGX Thor",
-      "deviceCount": 2,
+      "meta": "4 × AGX Thor",
+      "deviceCount": 4,
       "devices": [
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 53.30–64.80 TPS，8 并发 171.92 TPS（峰值 178.87），4K/8K Prefill 1428/1404 TPS，TTFT 0.358s；支持视觉理解，1M 上下文；NVFP4",
-      "descriptionEn": "Single-stream 53.30–64.80 TPS, 8-way 171.92 TPS (peak 178.87), 4K/8K Prefill 1428/1404 TPS, TTFT 0.358s; vision support, 1M context; NVFP4",
+      "description": "单流 229.1 TPS（代码 184.0 / Agentic 178.6），8 并发 489.7 TPS（代码 576.0 / JSON 787.2），8K/32K Prefill 12508/14547 TPS，TTFT 18.3ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
+      "descriptionEn": "Single-stream 229.1 TPS (Code 184.0 / Agentic 178.6), 8-way 489.7 TPS (Code 576.0 / JSON 787.2), 8K/32K Prefill 12508/14547 TPS, TTFT 18.3ms; vision & video, 1M context; FP8 + MXFP4",
       "precision": {
-        "thor": "NVFP4",
+        "thor": "FP8 + MXFP4",
         "orin": "",
-        "zh": "NVFP4",
-        "en": "NVFP4"
+        "zh": "FP8 + MXFP4",
+        "en": "FP8 + MXFP4"
       },
       "badge": "",
       "imageFit": "cover",
-      "image": "./covers/deepseek-v4-flash-vision-D5MUxjou.webp",
+      "image": "./covers/deepseek-v41-tensorfold-C2K2UJZJ.webp",
       "imageType": "file",
       "hardware": [
         {
           "device": "thor",
-          "memoryGiB": 108,
-          "diskGiB": 164.3799,
+          "memoryGiB": 104,
+          "diskGiB": 123.16,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
         }
       ],
-      "firstSeenAt": "2026-11-23 13:47:43",
-      "isNew": false
+      "firstSeenAt": "2026-12-15 10:51:01",
+      "isNew": true
     },
     {
       "id": "m-e37087be",
@@ -3934,6 +3934,25 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-15 10:51:01",
+      "appVersion": "2.3.502",
+      "prevAppVersion": "2.3.500",
+      "totalVisible": 80,
+      "added": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "updated": [],
+      "removed": [
+        {
+          "title": "DeepSeek V4 Flash Vision 未审查版",
+          "categoryZh": "大语言模型"
+        }
+      ]
+    },
+    {
       "ts": "2026-12-15 03:01:01",
       "appVersion": "2.3.500",
       "prevAppVersion": "2.3.499",
@@ -4691,25 +4710,6 @@
         {
           "title": "BLIP 图片描述",
           "categoryZh": "图片描述"
-        }
-      ],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-28 03:05:01",
-      "appVersion": "2.3.413",
-      "prevAppVersion": "2.3.407",
-      "totalVisible": 62,
-      "added": [
-        {
-          "title": "Nemotron-Labs-Image-30B-A3B",
-          "categoryZh": "图像生成"
-        }
-      ],
-      "updated": [
-        {
-          "title": "Qwen 3.8 Flash Next",
-          "categoryZh": "大语言模型"
         }
       ],
       "removed": []
