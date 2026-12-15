@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.504",
-  "appUpdatedAt": "2026-12-15 15:28:20",
-  "syncedAt": "2026-12-15 15:29:07",
-  "syncedTs": 1797319747,
+  "appVersion": "2.3.511",
+  "appUpdatedAt": "2026-12-16 03:00:11",
+  "syncedAt": "2026-12-16 03:01:06",
+  "syncedTs": 1797361266,
   "stats": {
     "visibleCount": 81,
     "totalCount": 81,
@@ -160,8 +160,8 @@
     {
       "id": "m-32a52613",
       "order": 1,
-      "title": "DeepSeek V4.1 Flash 1214 TP2",
-      "titleEn": "DeepSeek V4.1 Flash 1214 TP2",
+      "title": "DeepSeek V4.1 Flash 1214 未审查版 TP2",
+      "titleEn": "DeepSeek V4.1 Flash 1214 Uncensored TP2",
       "category": "llm",
       "categoryZh": "大语言模型",
       "categoryEn": "Large Language Models",
@@ -172,8 +172,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流代码 65.54 TPS（JSON 61.08 / Prediction 113.64），4 并发 84.19 TPS（峰值 85.2），8K/32K Prefill 1311/1315 TPS，TTFT 0.30s；支持 1M 上下文；EXL3 2.92bpw",
-      "descriptionEn": "Single-stream Code 65.54 TPS (JSON 61.08 / Prediction 113.64), 4-way 84.19 TPS (peak 85.2), 8K/32K Prefill 1311/1315 TPS, TTFT 0.30s; 1M context; EXL3 2.92bpw",
+      "description": "单流 JSON 66.79 TPS（代码 62.28 / 文本 47.07），4 并发 84.44 TPS（峰值 86.7），16K/32K Prefill 1397/1381 TPS（多轮复用 56.9K TPS / 0.33s），TTFT 0.30s；支持 1M 上下文；EXL3 2.92bpw",
+      "descriptionEn": "Single-stream JSON 66.79 TPS (Code 62.28 / Prose 47.07), 4-way 84.44 TPS (peak 86.7), 16K/32K Prefill 1397/1381 TPS (multi-turn cache 56.9K TPS / 0.33s), TTFT 0.30s; 1M context; EXL3 2.92bpw",
       "precision": {
         "thor": "EXL3 2.92bpw",
         "orin": "",
@@ -188,7 +188,7 @@
         {
           "device": "thor",
           "memoryGiB": 108,
-          "diskGiB": 320,
+          "diskGiB": 584.76,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
@@ -240,8 +240,8 @@
     {
       "id": "m-e8368686",
       "order": 3,
-      "title": "DeepSeek V4.1 Flash 1214 TP4",
-      "titleEn": "DeepSeek V4.1 Flash 1214 TP4",
+      "title": "DeepSeek V4.1 Flash 1214 未审查版 TP4",
+      "titleEn": "DeepSeek V4.1 Flash 1214 Uncensored TP4",
       "category": "llm",
       "categoryZh": "大语言模型",
       "categoryEn": "Large Language Models",
@@ -252,8 +252,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 229.1 TPS（代码 184.0 / Agentic 178.6），8 并发 489.7 TPS（代码 576.0 / JSON 787.2），8K/32K Prefill 12508/14547 TPS，TTFT 18.3ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
-      "descriptionEn": "Single-stream 229.1 TPS (Code 184.0 / Agentic 178.6), 8-way 489.7 TPS (Code 576.0 / JSON 787.2), 8K/32K Prefill 12508/14547 TPS, TTFT 18.3ms; vision & video, 1M context; FP8 + MXFP4",
+      "description": "单流 236.1 TPS（代码 200.5 / Agentic 200.2），8 并发 534.5 TPS（代码 642.8 / JSON 849.9），8K/32K Prefill 12553/14567 TPS，TTFT 17.7ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
+      "descriptionEn": "Single-stream 236.1 TPS (Code 200.5 / Agentic 200.2), 8-way 534.5 TPS (Code 642.8 / JSON 849.9), 8K/32K Prefill 12553/14567 TPS, TTFT 17.7ms; vision & video, 1M context; FP8 + MXFP4",
       "precision": {
         "thor": "FP8 + MXFP4",
         "orin": "",
@@ -2499,7 +2499,7 @@
         }
       ],
       "firstSeenAt": "2026-12-09 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-1c3ddada",
@@ -2548,7 +2548,7 @@
         }
       ],
       "firstSeenAt": "2026-12-09 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-c1a8e752",
@@ -2597,7 +2597,7 @@
         }
       ],
       "firstSeenAt": "2026-12-09 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-53a3b60d",
@@ -2891,7 +2891,7 @@
         }
       ],
       "firstSeenAt": "2026-12-09 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-e1e9fd2b",
@@ -3974,6 +3974,24 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-16 03:01:01",
+      "appVersion": "2.3.511",
+      "prevAppVersion": "2.3.504",
+      "totalVisible": 81,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP2",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-15 15:29:01",
       "appVersion": "2.3.504",
       "prevAppVersion": "2.3.502",
@@ -4604,32 +4622,6 @@
         {
           "title": "MiniMax-H3-Image",
           "categoryZh": "图像生成"
-        }
-      ],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-28 18:55:01",
-      "appVersion": "2.3.431",
-      "prevAppVersion": "2.3.424",
-      "totalVisible": 62,
-      "added": [],
-      "updated": [
-        {
-          "title": "GLM 5.3 Full",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Firefox Translations 机器翻译",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Confucius4-T3PO",
-          "categoryZh": "语言翻译"
-        },
-        {
-          "title": "Confucius4-R2T2",
-          "categoryZh": "语音识别"
         }
       ],
       "removed": []
