@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.517",
-  "appUpdatedAt": "2026-12-17 12:49:54",
-  "syncedAt": "2026-12-17 12:50:07",
-  "syncedTs": 1797483007,
+  "appVersion": "2.3.518",
+  "appUpdatedAt": "2026-12-17 16:26:51",
+  "syncedAt": "2026-12-17 16:27:06",
+  "syncedTs": 1797496026,
   "stats": {
     "visibleCount": 83,
     "totalCount": 83,
@@ -179,8 +179,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 JSON 66.79 TPS（代码 62.28 / 文本 47.07），4 并发 84.44 TPS（峰值 86.7），16K/32K Prefill 1397/1381 TPS（多轮复用 56.9K TPS / 0.33s），TTFT 0.30s；支持 1M 上下文；EXL3 2.92bpw",
-      "descriptionEn": "Single-stream JSON 66.79 TPS (Code 62.28 / Prose 47.07), 4-way 84.44 TPS (peak 86.7), 16K/32K Prefill 1397/1381 TPS (multi-turn cache 56.9K TPS / 0.33s), TTFT 0.30s; 1M context; EXL3 2.92bpw",
+      "description": "单流 JSON 66.79 TPS（代码 62.28 / 文本 47.07），4 并发 84.44 TPS（峰值 86.7），20K Prefill 1646 TPS（多轮复用 56.9K TPS / 0.33s），TTFT 0.30s；纯 CUDA 视觉与分块并发，1M 上下文；EXL3 2.92bpw",
+      "descriptionEn": "Single-stream JSON 66.79 TPS (Code 62.28 / Prose 47.07), 4-way 84.44 TPS (peak 86.7), 20K Prefill 1646 TPS (multi-turn cache 56.9K TPS / 0.33s), TTFT 0.30s; native CUDA vision & chunked concurrency, 1M context; EXL3 2.92bpw",
       "precision": {
         "thor": "EXL3 2.92bpw",
         "orin": "",
@@ -195,7 +195,7 @@
         {
           "device": "thor",
           "memoryGiB": 108,
-          "diskGiB": 584.76,
+          "diskGiB": 584.36,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
@@ -4079,6 +4079,20 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-17 16:27:01",
+      "appVersion": "2.3.518",
+      "prevAppVersion": "2.3.517",
+      "totalVisible": 83,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP2",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-17 12:50:01",
       "appVersion": "2.3.517",
       "prevAppVersion": "2.3.514",
@@ -4705,15 +4719,6 @@
       "ts": "2026-12-01 01:29:01",
       "appVersion": "2.3.441",
       "prevAppVersion": "2.3.440",
-      "totalVisible": 63,
-      "added": [],
-      "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-11-30 17:23:10",
-      "appVersion": "2.3.440",
-      "prevAppVersion": "2.3.439",
       "totalVisible": 63,
       "added": [],
       "updated": [],
