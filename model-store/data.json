@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.518",
-  "appUpdatedAt": "2026-12-17 16:26:51",
-  "syncedAt": "2026-12-17 16:27:06",
-  "syncedTs": 1797496026,
+  "appVersion": "2.3.519",
+  "appUpdatedAt": "2026-12-17 18:59:13",
+  "syncedAt": "2026-12-17 19:00:07",
+  "syncedTs": 1797505207,
   "stats": {
     "visibleCount": 83,
     "totalCount": 83,
@@ -179,8 +179,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 JSON 66.79 TPS（代码 62.28 / 文本 47.07），4 并发 84.44 TPS（峰值 86.7），20K Prefill 1646 TPS（多轮复用 56.9K TPS / 0.33s），TTFT 0.30s；纯 CUDA 视觉与分块并发，1M 上下文；EXL3 2.92bpw",
-      "descriptionEn": "Single-stream JSON 66.79 TPS (Code 62.28 / Prose 47.07), 4-way 84.44 TPS (peak 86.7), 20K Prefill 1646 TPS (multi-turn cache 56.9K TPS / 0.33s), TTFT 0.30s; native CUDA vision & chunked concurrency, 1M context; EXL3 2.92bpw",
+      "description": "单流 JSON 66.79 TPS（代码 62.28 / 文本 47.07），4 并发 84.44 TPS（峰值 86.7），16K/32K Prefill 1397/1381 TPS（多轮复用 56.9K TPS / 0.33s），TTFT 0.30s；支持 1M 上下文；EXL3 2.92bpw",
+      "descriptionEn": "Single-stream JSON 66.79 TPS (Code 62.28 / Prose 47.07), 4-way 84.44 TPS (peak 86.7), 16K/32K Prefill 1397/1381 TPS (multi-turn cache 56.9K TPS / 0.33s), TTFT 0.30s; 1M context; EXL3 2.92bpw",
       "precision": {
         "thor": "EXL3 2.92bpw",
         "orin": "",
@@ -195,7 +195,7 @@
         {
           "device": "thor",
           "memoryGiB": 108,
-          "diskGiB": 584.36,
+          "diskGiB": 584.76,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
@@ -259,8 +259,8 @@
         "thor"
       ],
       "isMultiNode": true,
-      "description": "单流 236.1 TPS（代码 200.5 / Agentic 200.2），8 并发 544.4 TPS（代码 645.8 / JSON 849.9），8K/32K Prefill 12553/14567 TPS，TTFT 17.7ms；纯 CUDA 视觉与视频，1M 上下文；FP8 + MXFP4",
-      "descriptionEn": "Single-stream 236.1 TPS (Code 200.5 / Agentic 200.2), 8-way 544.4 TPS (Code 645.8 / JSON 849.9), 8K/32K Prefill 12553/14567 TPS, TTFT 17.7ms; native CUDA vision & video, 1M context; FP8 + MXFP4",
+      "description": "单流 236.1 TPS（代码 200.5 / Agentic 200.2），8 并发 534.5 TPS（代码 652.5 / JSON 849.9），8K/32K Prefill 12553/14567 TPS，TTFT 17.6ms；支持视觉与视频理解，1M 上下文；FP8 + MXFP4",
+      "descriptionEn": "Single-stream 236.1 TPS (Code 200.5 / Agentic 200.2), 8-concurrency 534.5 TPS (Code 652.5 / JSON 849.9), 8K/32K Prefill 12553/14567 TPS, TTFT 17.6ms; vision & video understanding, 1M context; FP8 + MXFP4",
       "precision": {
         "thor": "FP8 + MXFP4",
         "orin": "",
@@ -274,8 +274,8 @@
       "hardware": [
         {
           "device": "thor",
-          "memoryGiB": 98,
-          "diskGiB": 120.99,
+          "memoryGiB": 104,
+          "diskGiB": 123.16,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
@@ -620,8 +620,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 99.5 TPS（代码 112.3，峰值 140.7），8 并发 437.9 TPS（代码 312.4），8K/32K/128K Prefill 6710/6245/5047 TPS，TTFT 113ms，支持思维链、多模态与工具调用，1M 上下文；默认 NVFP4（可选 BF16）\n\nOrin：单流 34.6 TPS（代码 38.4），8 并发 110.2 TPS，4K Prefill 1371 TPS，TTFT 288ms，256K 上下文；NVFP4/MXFP8/BF16",
-      "descriptionEn": "Thor: Single-stream 99.5 TPS (code 112.3, peak 140.7), 8-way 437.9 TPS (code 312.4), 8K/32K/128K Prefill 6710/6245/5047 TPS, TTFT 113ms; thinking, vision & tools, 1M context; default NVFP4 (optional BF16)\n\nOrin: Single-stream 34.6 TPS (code 38.4), 8-way 110.2 TPS, 4K Prefill 1371 TPS, TTFT 288ms, 256K context; NVFP4/MXFP8/BF16",
+      "description": "Thor：单流 117.2 TPS（峰值 140.7），8 并发 437.9 TPS（代码 312.4），8K/32K/128K Prefill 6710/6245/5047 TPS，TTFT 113ms，支持思维链、多模态与工具调用，1M 上下文；默认 NVFP4（可选 BF16）\n\nOrin：单流 40.6 TPS（峰值 42.9），8 并发 110.2 TPS，4K Prefill 1371 TPS，TTFT 288ms，256K 上下文；NVFP4/MXFP8/BF16",
+      "descriptionEn": "Thor: Single-stream 117.2 TPS (peak 140.7), 8-concurrency 437.9 TPS (Code 312.4), 8K/32K/128K Prefill 6710/6245/5047 TPS, TTFT 113ms, CoT, multimodal & tool calling, 1M context; default NVFP4 (optional BF16)\n\nOrin: Single-stream 40.6 TPS (peak 42.9), 8-concurrency 110.2 TPS, 4K Prefill 1371 TPS, TTFT 288ms, 256K context; NVFP4/MXFP8/BF16",
       "precision": {
         "thor": "NVFP4 / BF16",
         "orin": "NVFP4 / MXFP8 / BF16",
@@ -669,13 +669,13 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 150.2–187.3 TPS（结构化 242.3 / 4K 缓存 260.0），8 并发 391.5 TPS（代码 4 并发 302.6），4K–96K Prefill 9.3K–9.5K TPS（120K 8861 TPS），TTFT 70ms，热启 22.5s；硬件视频理解（NVDEC）、结构化输出，支持 256K 上下文；NVFP4 + FP8 + DFlash2（T4000 64GB 单流 135.7–185.5 TPS / 4 并发 199.4–286.5 TPS）\n\nOrin：单流 58.4–60.6 TPS，8 并发 114.0–117.4 TPS，4K Prefill 961–963 TPS，TTFT 286–301ms；图文多模态、思考与工具调用，支持 512K 上下文；Q4_K_M + MTP",
-      "descriptionEn": "Thor: Single-stream 150.2–187.3 TPS (JSON 242.3 / 4K cached 260.0), 8-way 391.5 TPS (code 4-way 302.6), 4K–96K Prefill 9.3K–9.5K TPS (120K 8861 TPS), TTFT 70ms, warm start 22.5s; HW video (NVDEC) & structured output, 256K context; NVFP4 + FP8 + DFlash2 (T4000 64GB 135.7–185.5 TPS / 4-way 199.4–286.5 TPS)\n\nOrin: Single-stream 58.4–60.6 TPS, 8-way 114.0–117.4 TPS, 4K Prefill 961–963 TPS, TTFT 286–301ms; vision, thinking & tools, 512K context; Q4_K_M + MTP",
+      "description": "Thor：单流 138.7–277.1 TPS（12 并发 502.5 TPS，8 并发 409.2 TPS，代码 4 并发 478.3 TPS），4K/23K/64K Prefill 9632/6299/6074 TPS，TTFT 68ms，硬件加速图文/视频理解（30s 4K 视频 TTFT 5.6–5.9s，最高 31.5×；4K JPEG 14.5ms），支持 1M 上下文；NVFP4 + DFlash2\n\nOrin：单流 58.4–60.6 TPS，8 并发 114.0–117.4 TPS，4K Prefill 961–963 TPS，TTFT 286–301ms；图文多模态、思考与工具调用，支持 512K 上下文；Q4_K_M + MTP",
+      "descriptionEn": "Thor: Single-stream 138.7–277.1 TPS (12-concurrency 502.5 TPS, 8-concurrency 409.2 TPS, Code 4-concurrency 478.3 TPS), 4K/23K/64K Prefill 9632/6299/6074 TPS, TTFT 68ms, hardware-accelerated image/video understanding (30s 4K video TTFT 5.6–5.9s, up to 31.5×; 4K JPEG 14.5ms), 1M context; NVFP4 + DFlash2\n\nOrin: Single-stream 58.4–60.6 TPS, 8-concurrency 114.0–117.4 TPS, 4K Prefill 961–963 TPS, TTFT 286–301ms; multimodal, thinking & tool calling, 512K context; Q4_K_M + MTP",
       "precision": {
-        "thor": "NVFP4 + FP8 + DFlash2（T4000 64GB 单流 135.7–185.5 TPS / 4 并发 199.4–286.5 TPS）",
+        "thor": "NVFP4 + DFlash2",
         "orin": "Q4_K_M + MTP",
-        "zh": "NVFP4 + FP8 + DFlash2（T4000 64GB 单流 135.7–185.5 TPS / 4 并发 199.4–286.5 TPS） / Q4_K_M + MTP",
-        "en": "NVFP4 + FP8 + DFlash2（T4000 64GB 单流 135.7–185.5 TPS / 4 并发 199.4–286.5 TPS） / Q4_K_M + MTP"
+        "zh": "NVFP4 + DFlash2 / Q4_K_M + MTP",
+        "en": "NVFP4 + DFlash2 / Q4_K_M + MTP"
       },
       "badge": "",
       "imageFit": "cover",
@@ -684,8 +684,8 @@
       "hardware": [
         {
           "device": "thor",
-          "memoryGiB": 53.8,
-          "diskGiB": 45.0157,
+          "memoryGiB": 58.9,
+          "diskGiB": 54.3633,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
@@ -758,8 +758,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 66.5 TPS（+21.2%），4 并发 126.0 TPS，8K Prefill 3644 TPS，4K 前缀缓存 10.96×，TTFT 96.1ms，32K 上下文；严格 FP8 + BF16 KV\n\nOrin：单流 46.4 TPS（+12.1%），4 并发 83.3 TPS，8K Prefill 1980 TPS，4K 前缀缓存 13.02×，TTFT 165.6ms，支持工具调用与前缀缓存；严格 FP8 零降精度",
-      "descriptionEn": "Thor: single-stream 66.5 TPS (+21.2%), C=4 126.0 TPS, 8K prefill 3644 TPS, 4K prefix cache 10.96×, TTFT 96.1ms, 32K context; strict FP8 + BF16 KV\n\nOrin: single-stream 46.4 TPS (+12.1%), C=4 83.3 TPS, 8K prefill 1980 TPS, 4K prefix cache 13.02×, TTFT 165.6ms, tool calling & prefix caching; strict FP8 (zero down-quantization)",
+      "description": "Thor：单流 66.5 TPS（+21.2%），4 并发 126.0 TPS，8K Prefill 3644 TPS，4K 前缀缓存 10.96×，TTFT 94.1ms，32K 上下文；严格 FP8 + BF16 KV\n\nOrin：单流 46.6 TPS（+12.1%），4 并发 83.6 TPS，8K Prefill 1980 TPS，4K 前缀缓存 13.02×，TTFT 165.6ms，支持工具调用与前缀缓存；严格 FP8 零降精度",
+      "descriptionEn": "Thor: Single-stream 66.5 TPS (+21.2%), 4-concurrency 126.0 TPS, 8K Prefill 3644 TPS, 4K prefix cache 10.96×, TTFT 94.1ms, 32K context; strict FP8 + BF16 KV\n\nOrin: Single-stream 46.6 TPS (+12.1%), 4-concurrency 83.6 TPS, 8K Prefill 1980 TPS, 4K prefix cache 13.02×, TTFT 165.6ms, tool calling & prefix caching; strict FP8 lossless",
       "precision": {
         "thor": "严格 FP8 + BF16 KV",
         "orin": "严格 FP8 零降精度",
@@ -807,8 +807,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 202.64 TPS（峰值 205.08），8 并发 725.07 TPS，4K Prefill 3203.5 TPS，TTFT 85.6ms，900K 上下文；NVFP4\n\nOrin：单流 27.91 TPS，8 并发 156.04 TPS，4K Prefill 783.3 TPS，TTFT 462ms，256K 上下文；AWQ INT4",
-      "descriptionEn": "Thor: Single-stream 202.64 TPS (peak 205.08), 8-way 725.07 TPS, 4K Prefill 3203.5 TPS, TTFT 85.6ms, 900K context; NVFP4\n\nOrin: Single-stream 27.91 TPS, 8-way 156.04 TPS, 4K Prefill 783.3 TPS, TTFT 462ms, 256K context; AWQ INT4",
+      "description": "Thor：单流 202.68 TPS（峰值 205.08），8 并发 725.07 TPS，4K Prefill 3203.5 TPS，TTFT 85.6ms，900K 上下文；NVFP4\n\nOrin：单流 27.91 TPS，8 并发 156.04 TPS，4K Prefill 783.3 TPS，TTFT 462ms，256K 上下文；AWQ INT4",
+      "descriptionEn": "Thor: Single-stream 202.68 TPS (peak 205.08), 8-concurrency 725.07 TPS, 4K Prefill 3203.5 TPS, TTFT 85.6ms, 900K context; NVFP4\n\nOrin: Single-stream 27.91 TPS, 8-concurrency 156.04 TPS, 4K Prefill 783.3 TPS, TTFT 462ms, 256K context; AWQ INT4",
       "precision": {
         "thor": "NVFP4",
         "orin": "AWQ INT4",
@@ -856,8 +856,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 147.11 TPS（峰值 161.07），8 并发 315.60 TPS，4K/32K Prefill 2009/2500 TPS，TTFT 0.124–0.327s，支持图文视觉，256K 上下文；NVFP4\n\nOrin：单流 48.62 TPS（TTFT 0.148s），8 并发 106.52 TPS（Decode 110.76 TPS，TTFT P50 0.796s），Prefill 1310 TPS，支持图文视觉，256K 上下文；E8P-HQ v3",
-      "descriptionEn": "Thor: Single-stream 147.11 TPS (peak 161.07), 8-way 315.60 TPS, 4K/32K Prefill 2009/2500 TPS, TTFT 0.124–0.327s, vision supported, 256K context; NVFP4\n\nOrin: Single-stream 48.62 TPS (TTFT 0.148s), 8-way 106.52 TPS (Decode 110.76 TPS, TTFT P50 0.796s), Prefill 1310 TPS, vision supported, 256K context; E8P-HQ v3",
+      "description": "Thor：单流 147.11 TPS（峰值 170.49），8 并发 315.60 TPS，4K/32K Prefill 2009/2500 TPS，TTFT 0.124–0.327s，支持图文视觉，256K 上下文；NVFP4\n\nOrin：单流 53.82 TPS（TTFT 0.148s），8 并发 131.67 TPS，Prefill 1310 TPS，支持图文视觉，256K 上下文；E8P-HQ v3",
+      "descriptionEn": "Thor: Single-stream 147.11 TPS (peak 170.49), 8-concurrency 315.60 TPS, 4K/32K Prefill 2009/2500 TPS, TTFT 0.124–0.327s, vision support, 256K context; NVFP4\n\nOrin: Single-stream 53.82 TPS (TTFT 0.148s), 8-concurrency 131.67 TPS, Prefill 1310 TPS, vision support, 256K context; E8P-HQ v3",
       "precision": {
         "thor": "NVFP4",
         "orin": "",
@@ -945,8 +945,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 60.92 TPS（峰值 70.49），8 并发 198.98 TPS，4K Prefill 2874.28 TPS，TTFT 1.43s，图文多模态、思考与工具调用，256K 上下文；Q4_K_M + MTP\n\nOrin：单流 43.23 TPS（峰值 50.57），8 并发 123.85 TPS，4K Prefill 1020.48 TPS，TTFT 4.03s，图文多模态、思考与工具调用，256K 上下文；Q4_K_M + MTP",
-      "descriptionEn": "Thor: Single-stream 60.92 TPS (peak 70.49), 8-way 198.98 TPS, 4K Prefill 2874.28 TPS, TTFT 1.43s; vision, thinking & tools, 256K context; Q4_K_M + MTP\n\nOrin: Single-stream 43.23 TPS (peak 50.57), 8-way 123.85 TPS, 4K Prefill 1020.48 TPS, TTFT 4.03s; vision, thinking & tools, 256K context; Q4_K_M + MTP",
+      "description": "Thor：单流 72.90 TPS，8 并发 198.98 TPS，4K Prefill 2874.28 TPS，TTFT 1.43s（短请求 45.2ms），图文多模态、思考与工具调用，256K 上下文；Q4_K_M + MTP\n\nOrin：单流 44.41 TPS（峰值 50.57），8 并发 123.85 TPS，4K Prefill 1023.92 TPS，TTFT 4.03s，图文多模态、思考与工具调用，256K 上下文；Q4_K_M + MTP",
+      "descriptionEn": "Thor: Single-stream 72.90 TPS, 8-concurrency 198.98 TPS, 4K Prefill 2874.28 TPS, TTFT 1.43s (short req 45.2ms), multimodal, thinking & tool calling, 256K context; Q4_K_M + MTP\n\nOrin: Single-stream 44.41 TPS (peak 50.57), 8-concurrency 123.85 TPS, 4K Prefill 1023.92 TPS, TTFT 4.03s, multimodal, thinking & tool calling, 256K context; Q4_K_M + MTP",
       "precision": {
         "thor": "Q4_K_M + MTP",
         "orin": "Q4_K_M + MTP",
@@ -994,8 +994,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 38.37 TPS（ngram-mod 42.82），8 并发 246.14 TPS，4K Prefill 3231.05 TPS，TTFT 1.262s，Sand3D 文本/CAD/图像转 3D 代码生成，256K 上下文；Q4_K_M\n\nOrin：单流 25.85 TPS，8 并发 157.97 TPS，4K Prefill 759.57 TPS，Sand3D 文本/CAD/图像转 3D 代码生成，256K 上下文；Q4_K_M",
-      "descriptionEn": "Thor: single-stream 38.37 TPS (ngram-mod 42.82), 8-way 246.14 TPS, 4K prefill 3231.05 TPS, TTFT 1.262s, Sand3D text/CAD/image-to-3D code generation, 256K context; Q4_K_M\n\nOrin: single-stream 25.85 TPS, 8-way 157.97 TPS, 4K prefill 759.57 TPS, Sand3D text/CAD/image-to-3D code generation, 256K context; Q4_K_M",
+      "description": "Thor：单流 38.37 TPS（ngram-mod 42.82），8 并发 246.14 TPS，4K Prefill 3231.05 TPS，TTFT 1.262s，Sand3D 文本/CAD/图像转 3D 代码生成，256K 上下文；Q4_K_M\n\nOrin：单流 25.85 TPS，8 并发 159.24 TPS，4K Prefill 762.28 TPS，Sand3D 文本/CAD/图像转 3D 代码生成，256K 上下文；Q4_K_M",
+      "descriptionEn": "Thor: Single-stream 38.37 TPS (ngram-mod 42.82), 8-concurrency 246.14 TPS, 4K Prefill 3231.05 TPS, TTFT 1.262s, Sand3D text/CAD/image-to-3D code generation, 256K context; Q4_K_M\n\nOrin: Single-stream 25.85 TPS, 8-concurrency 159.24 TPS, 4K Prefill 762.28 TPS, Sand3D text/CAD/image-to-3D code generation, 256K context; Q4_K_M",
       "precision": {
         "thor": "Q4_K_M",
         "orin": "Q4_K_M",
@@ -1043,8 +1043,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 119.2 TPS，支持最高 8 并发，4.5K Prefill 1991.7 TPS，TTFT 64.3ms（1.6K 0.415s），32K 上下文；IQ4_NL\n\nOrin：单流 64.0 TPS，默认 4 槽并发 127.3 TPS（2.36x，统一 KV 池，最高 8 并发），4.5K Prefill 1116.7 TPS，TTFT 123ms；支持图文理解，32K 上下文；IQ4_NL",
-      "descriptionEn": "Thor: Single-stream 119.2 TPS, up to 8-way concurrency, 4.5K Prefill 1991.7 TPS, TTFT 64.3ms (1.6K 0.415s), 32K context; IQ4_NL\n\nOrin: Single-stream 64.0 TPS, default 4-slot 127.3 TPS (2.36x, unified KV, up to 8-way), 4.5K Prefill 1116.7 TPS, TTFT 123ms; vision support, 32K context; IQ4_NL",
+      "description": "Thor：单流 119.2 TPS，支持最高 8 并发（实测 91.8 TPS），4.2K Prefill 3950.2 TPS，TTFT 35.7ms（1.6K 0.415s），32K 上下文；IQ4_NL\n\nOrin：单流 64.0 TPS，默认 4 槽并发 127.3 TPS（2.36x，统一 KV 池，最高 8 并发），4.4K Prefill 1298.3 TPS，TTFT 85.6ms；支持图文理解，32K 上下文；IQ4_NL",
+      "descriptionEn": "Thor: Single-stream 119.2 TPS, up to 8 concurrency (measured 91.8 TPS), 4.2K Prefill 3950.2 TPS, TTFT 35.7ms (1.6K 0.415s), 32K context; IQ4_NL\n\nOrin: Single-stream 64.0 TPS, default 4-slot concurrency 127.3 TPS (2.36x, unified KV pool, up to 8 concurrency), 4.4K Prefill 1298.3 TPS, TTFT 85.6ms; vision understanding, 32K context; IQ4_NL",
       "precision": {
         "thor": "IQ4_NL",
         "orin": "IQ4_NL",
@@ -1092,8 +1092,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：8B 单流 31.46 TPS（8 并发 232.01，4K Prefill 6316.65，TTFT 0.122s），4B 单流 54.00 TPS（8 并发 372.46，4K Prefill 9674.33）；视觉理解与多物体英文识别定位（bbox），32K–128K 上下文；Online FP8 W8A8\n\nOrin：4B 单流 34.44 TPS（8 并发 244.55），8B 单流 19.77 TPS（8 并发 146.88）；兼容 JP6/JP7，32K–128K 上下文；FP8 Marlin W8A16",
-      "descriptionEn": "Thor: 8B 31.46 TPS C1 (C8 232.01, 4K prefill 6316.65, TTFT 0.122s), 4B 54.00 TPS C1 (C8 372.46, 4K prefill 9674.33); vision understanding & English multi-object bbox grounding, 32K–128K context; Online FP8 W8A8\n\nOrin: 4B 34.44 TPS C1 (C8 244.55), 8B 19.77 TPS C1 (C8 146.88); JP6/JP7, 32K–128K context; FP8 Marlin W8A16",
+      "description": "Thor：8B 单流 31.51 TPS（8 并发 232.01，4K Prefill 6369.38，TTFT 0.089s），4B 单流 54.00 TPS（8 并发 372.46，4K Prefill 9674.33）；视觉理解与多物体英文识别定位（bbox），32K–128K 上下文；Online FP8 W8A8\n\nOrin：4B 单流 34.44 TPS（8 并发 244.55），8B 单流 19.77 TPS（8 并发 146.88）；兼容 JP6/JP7，32K–128K 上下文；FP8 Marlin W8A16",
+      "descriptionEn": "Thor: 8B single-stream 31.51 TPS (8-concurrency 232.01, 4K Prefill 6369.38, TTFT 0.089s), 4B single-stream 54.00 TPS (8-concurrency 372.46, 4K Prefill 9674.33); vision understanding & multi-object English recognition/grounding (bbox), 32K–128K context; Online FP8 W8A8\n\nOrin: 4B single-stream 34.44 TPS (8-concurrency 244.55), 8B single-stream 19.77 TPS (8-concurrency 146.88); JP6/JP7 compatible, 32K–128K context; FP8 Marlin W8A16",
       "precision": {
         "thor": "Online FP8 W8A8",
         "orin": "FP8 Marlin W8A16",
@@ -1141,8 +1141,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 231.50 TPS，8 并发 412.54 TPS，8K Prefill 1691.32 TPS，TTFT 0.470s，256K 上下文；Q4_1\n\nOrin：单流 125.44 TPS，8 并发 273.23 TPS，8K Prefill 1108.29 TPS，TTFT 0.774s，256K 上下文；Q4_1",
-      "descriptionEn": "Thor: Single-stream 231.50 TPS, 8-way 412.54 TPS, 8K Prefill 1691.32 TPS, TTFT 0.470s, 256K context; Q4_1\n\nOrin: Single-stream 125.44 TPS, 8-way 273.23 TPS, 8K Prefill 1108.29 TPS, TTFT 0.774s, 256K context; Q4_1",
+      "description": "Thor：单流 231.50 TPS，8 并发 412.54 TPS，Prefill 1717.54 TPS，TTFT 0.094s，256K 上下文；Q4_1\n\nOrin：单流 125.44 TPS，8 并发 273.23 TPS，8K Prefill 1108.29 TPS，TTFT 0.774s，256K 上下文；Q4_1",
+      "descriptionEn": "Thor: Single-stream 231.50 TPS, 8-concurrency 412.54 TPS, Prefill 1717.54 TPS, TTFT 0.094s, 256K context; Q4_1\n\nOrin: Single-stream 125.44 TPS, 8-concurrency 273.23 TPS, 8K Prefill 1108.29 TPS, TTFT 0.774s, 256K context; Q4_1",
       "precision": {
         "thor": "Q4_1",
         "orin": "Q4_1",
@@ -1190,8 +1190,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "单机 75.5 TPS（8 并发 219.2 TPS），双机 TP=2 108.4 TPS（峰值 115.1 / 16 并发 515.2 TPS），4K Prefill 3228 TPS；支持视觉理解、思维链与工具调用，128K–256K 上下文；64GB Orin 自动切分 IQ2_M；MXFP4 + NVFP4 + MTP",
-      "descriptionEn": "Single Thor 75.5 TPS (8-way 219.2 TPS), dual Thor TP=2 108.4 TPS (peak 115.1 / 16-way 515.2 TPS), 4K Prefill 3,228 TPS; vision, thinking & tool calling, 128K–256K context; 64GB Orin auto-tier IQ2_M; MXFP4 + NVFP4 + MTP",
+      "description": "单机 78.9 TPS（8 并发 219.2 TPS），双机 TP=2 108.4 TPS（峰值 115.1 / 16 并发 515.2 TPS），4K Prefill 3228 TPS；支持视觉理解、思维链与工具调用，128K–256K 上下文；64GB Orin 自动切分 IQ2_M；MXFP4 + NVFP4 + MTP",
+      "descriptionEn": "Single-node 78.9 TPS (8-concurrency 219.2 TPS), dual-node TP=2 108.4 TPS (peak 115.1 / 16-concurrency 515.2 TPS), 4K Prefill 3228 TPS; vision, CoT & tool calling, 128K–256K context; auto-split IQ2_M on 64GB Orin; MXFP4 + NVFP4 + MTP",
       "precision": {
         "thor": "MXFP4 + NVFP4 + MTP",
         "orin": "",
@@ -1239,8 +1239,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 36.76 TPS，8 并发 158.93 TPS，6K Prefill 2189.15 TPS，TTFT 0.185s；NVFP4\n\nOrin：单流 16.87–17.06 TPS，8 并发 50.67–54.11 TPS，6K Prefill 165.45 TPS，TTFT 1.15s；图文多模态、思考与工具调用，32K–256K 上下文；Q4_K_M",
-      "descriptionEn": "Thor: Single-stream 36.76 TPS, 8-way 158.93 TPS, 6K Prefill 2189.15 TPS, TTFT 0.185s; NVFP4\n\nOrin: Single-stream 16.87–17.06 TPS, 8-way 50.67–54.11 TPS, 6K Prefill 165.45 TPS, TTFT 1.15s; vision, thinking & tools, 32K–256K context; Q4_K_M",
+      "description": "Thor：单流 53.13 TPS，8 并发 199.85 TPS，6K Prefill 2189.15 TPS，TTFT 0.185s；NVFP4\n\nOrin：单流 21.09 TPS（峰值 21.78），8 并发 60.29 TPS，10K Prefill 197.57 TPS，TTFT 0.876s；图文多模态、思考与工具调用，32K–256K 上下文；Q4_K_M",
+      "descriptionEn": "Thor: Single-stream 53.13 TPS, 8-concurrency 199.85 TPS, 6K Prefill 2189.15 TPS, TTFT 0.185s; NVFP4\n\nOrin: Single-stream 21.09 TPS (peak 21.78), 8-concurrency 60.29 TPS, 10K Prefill 197.57 TPS, TTFT 0.876s; multimodal, thinking & tool calling, 32K–256K context; Q4_K_M",
       "precision": {
         "thor": "NVFP4",
         "orin": "Q4_K_M",
@@ -1288,8 +1288,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 108.29 TPS，多并发 94.02 TPS，3K Prefill 3709.0 TPS，TTFT 0.180s，256K 上下文；Q4_K_M\n\nOrin：单流 86.41 TPS，4 并发总吞吐 173.70 TPS（1.85x，统一 KV 池），4K Prefill 1301.1 TPS，TTFT 0.423s；对话、可控思考与工具调用，256K 上下文；Q4_K_M",
-      "descriptionEn": "Thor: Single-stream 108.29 TPS, concurrent 94.02 TPS, 3K Prefill 3709.0 TPS, TTFT 0.180s, 256K context; Q4_K_M\n\nOrin: Single-stream 86.41 TPS, 4-way 173.70 TPS (1.85x, unified KV), 4K Prefill 1301.1 TPS, TTFT 0.423s; chat, thinking & tools, 256K context; Q4_K_M",
+      "description": "Thor：单流 109.47 TPS，多并发 94.99 TPS，3K Prefill 3717.3 TPS，TTFT 0.180s，256K 上下文；Q4_K_M\n\nOrin：单流 86.41 TPS，4 并发总吞吐 173.70 TPS（1.85x，统一 KV 池），4K Prefill 1301.1 TPS，TTFT 0.423s；对话、可控思考与工具调用，256K 上下文；Q4_K_M",
+      "descriptionEn": "Thor: Single-stream 109.47 TPS, multi-concurrency 94.99 TPS, 3K Prefill 3717.3 TPS, TTFT 0.180s, 256K context; Q4_K_M\n\nOrin: Single-stream 86.41 TPS, 4-concurrency total throughput 173.70 TPS (1.85x, unified KV pool), 4K Prefill 1301.1 TPS, TTFT 0.423s; chat, controllable thinking & tool calling, 256K context; Q4_K_M",
       "precision": {
         "thor": "Q4_K_M",
         "orin": "Q4_K_M",
@@ -1337,8 +1337,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单流 85.54 TPS（单路），5K Prefill 7459 TPS，TTFT 0.183s（5K 0.68s），128K 上下文；Q8_0\n\nOrin：单流 48.85 TPS，4 并发总吞吐 163.53 TPS（3.45x，统一 KV 池），5K Prefill 2773 TPS，5K TTFT 1.83s，128K 上下文；Q8_0",
-      "descriptionEn": "Thor: Single-stream 85.54 TPS (1-slot), 5K Prefill 7459 TPS, TTFT 0.183s (5K 0.68s), 128K context; Q8_0\n\nOrin: Single-stream 48.85 TPS, 4-way 163.53 TPS (3.45x, unified KV), 5K Prefill 2773 TPS, 5K TTFT 1.83s, 128K context; Q8_0",
+      "description": "Thor：单流 86.35 TPS（单路），5K Prefill 7459 TPS，TTFT 0.183s（5K 0.68s），128K 上下文；Q8_0\n\nOrin：单流 48.85 TPS，4 并发总吞吐 163.53 TPS（3.45x，统一 KV 池），5K Prefill 2773 TPS，5K TTFT 1.83s，128K 上下文；Q8_0",
+      "descriptionEn": "Thor: Single-stream 86.35 TPS (single-stream), 5K Prefill 7459 TPS, TTFT 0.183s (5K 0.68s), 128K context; Q8_0\n\nOrin: Single-stream 48.85 TPS, 4-concurrency total throughput 163.53 TPS (3.45x, unified KV pool), 5K Prefill 2773 TPS, 5K TTFT 1.83s, 128K context; Q8_0",
       "precision": {
         "thor": "Q8_0",
         "orin": "Q8_0",
@@ -1593,8 +1593,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：1024×1024 12 步生图 4.17s（3.21x），局部编辑 6.27s（3.00x），峰值显存 21.2 GB；SGLang NVFP4 + FA4\n\nOrin：1024×1024 12 步生图 24.78s（2.56x），局部编辑 35.68s（2.27x），峰值显存 26.5 GB；文字排版与 Snapback 局部编辑；INT8 W8A8",
-      "descriptionEn": "Thor: 1024×1024 12-step T2I 4.17s (3.21x), local edit 6.27s (3.00x), peak VRAM 21.2 GB; SGLang NVFP4 + FA4\n\nOrin: 1024×1024 12-step T2I 24.78s (2.56x), local edit 35.68s (2.27x), peak VRAM 26.5 GB; typography & Snapback local editing; INT8 W8A8",
+      "description": "Thor：1024×1024 12 步生图 4.10s（3.21x），局部编辑 6.27s（3.00x），峰值显存 21.2 GB；SGLang NVFP4 + FA4\n\nOrin：1024×1024 12 步生图 24.78s（2.56x），局部编辑 35.68s（2.27x），峰值显存 26.5 GB；文字排版与 Snapback 局部编辑；INT8 W8A8",
+      "descriptionEn": "Thor: 1024×1024 12-step image gen 4.10s (3.21x), local edit 6.27s (3.00x), peak VRAM 21.2 GB; SGLang NVFP4 + FA4\n\nOrin: 1024×1024 12-step image gen 24.78s (2.56x), local edit 35.68s (2.27x), peak VRAM 26.5 GB; typography & Snapback local edit; INT8 W8A8",
       "precision": {
         "thor": "SGLang NVFP4 + FA4",
         "orin": "INT8 W8A8",
@@ -1642,8 +1642,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：2048×2048 6 步生图 6.65s/张（编辑 17.23s），T5000 实测占用 47.3–50.1 GiB / T4000 峰值 32.4 GB；NVFP4 + MXFP8\n\nOrin：2048×2048 6 步生图 49.1s/张（3.1x），稳定支持 2K 参考图编辑无 OOM；W8A8 / W4A16",
-      "descriptionEn": "Thor: 2048x2048 6-step T2I 6.65s/img (Edit 17.23s), measured 47.3–50.1 GiB on T5000 / 32.4 GB peak on T4000; NVFP4 + MXFP8\n\nOrin: 2048x2048 6-step T2I 49.1s/img (3.1x), stable 2K reference-image editing with zero OOM; W8A8 / W4A16",
+      "description": "Thor：2048×2048 6 步生图 6.55s/张（编辑 17.23s），T5000 实测占用 42.1 GiB / T4000 峰值 32.4 GB；NVFP4 + MXFP8\n\nOrin：2048×2048 6 步生图 49.1s/张（3.1x），稳定支持 2K 参考图编辑无 OOM；W8A8 / W4A16",
+      "descriptionEn": "Thor: 2048×2048 6-step image gen 6.55s/img (edit 17.23s), T5000 measured 42.1 GiB / T4000 peak 32.4 GB; NVFP4 + MXFP8\n\nOrin: 2048×2048 6-step image gen 49.1s/img (3.1x), stable 2K reference image editing without OOM; W8A8 / W4A16",
       "precision": {
         "thor": "NVFP4 + MXFP8",
         "orin": "W8A8 / W4A16",
@@ -1789,8 +1789,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：1024×1024 生图 86.72s/张（48.25 tok/s，2.16x）；FP8 + cuDNN SDPA\n\nOrin：1024×1024 生图 108.08s/张（38.77 tok/s，4.00x）；FP8 + Marlin W8A16",
-      "descriptionEn": "Thor: 1024x1024 image gen 86.72s/img (48.25 tok/s, 2.16x); FP8 + cuDNN SDPA\n\nOrin: 1024x1024 image gen 108.08s/img (38.77 tok/s, 4.00x); FP8 + Marlin W8A16",
+      "description": "Thor：1024×1024 生图 85.94s/张（48.25 tok/s，2.16x）；FP8 + cuDNN SDPA\n\nOrin：1024×1024 生图 108.08s/张（38.77 tok/s，4.00x）；FP8 + Marlin W8A16",
+      "descriptionEn": "Thor: 1024×1024 image gen 85.94s/img (48.25 tok/s, 2.16x); FP8 + cuDNN SDPA\n\nOrin: 1024×1024 image gen 108.08s/img (38.77 tok/s, 4.00x); FP8 + Marlin W8A16",
       "precision": {
         "thor": "FP8 + cuDNN SDPA",
         "orin": "FP8 + Marlin W8A16",
@@ -1887,8 +1887,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：512×512 25 步生图 4.49s/张（1.69x）；W4A8（支持 BF16/NVFP4/GGUF）\n\nOrin：512×512 20 步生图 21.08s/张（1.02x），1024×1024 89.29s/张（1.03x）；W4A8（支持 BF16/GGUF）",
-      "descriptionEn": "Thor: 512x512 25-step 4.49s/img (1.69x); W4A8 (BF16/NVFP4/GGUF supported)\n\nOrin: 512x512 20-step 21.08s/img (1.02x), 1024x1024 89.29s/img (1.03x); W4A8 (BF16/GGUF supported)",
+      "description": "Thor：512×512 25 步生图 4.01s/张（1.69x）；W4A8（支持 BF16/NVFP4/GGUF）\n\nOrin：512×512 20 步生图 21.08s/张（1.02x），1024×1024 89.29s/张（1.03x）；W4A8（支持 BF16/GGUF）",
+      "descriptionEn": "Thor: 512×512 25-step image gen 4.01s/img (1.69x); W4A8 (supports BF16/NVFP4/GGUF)\n\nOrin: 512×512 20-step image gen 21.08s/img (1.02x), 1024×1024 89.29s/img (1.03x); W4A8 (supports BF16/GGUF)",
       "precision": {
         "thor": "W4A8",
         "orin": "W4A8 / BF16 / GGUF",
@@ -1936,8 +1936,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：冷图 TTFT 320ms，解码 306.6 tok/s（2.49x），完整 SVG 0.74s，8 并发 825 tok/s；SGLang FP8\n\nOrin：冷图 TTFT 749ms，解码 213.7 tok/s（2.58x），完整 SVG 1.19s，8 并发 634+ tok/s；SGLang INT8",
-      "descriptionEn": "Thor: cold TTFT 320ms, decode 306.6 tok/s (2.49x), full SVG 0.74s, C8 825 tok/s; SGLang FP8\n\nOrin: cold TTFT 749ms, decode 213.7 tok/s (2.58x), full SVG 1.19s, C8 634+ tok/s; SGLang INT8",
+      "description": "Thor：冷图 TTFT 320ms，解码 309.4 tok/s（2.49x），完整 SVG 0.74s，8 并发 825 tok/s；SGLang FP8\n\nOrin：冷图 TTFT 749ms，解码 217.1 tok/s（2.58x），完整 SVG 1.19s，8 并发 634+ tok/s；SGLang INT8",
+      "descriptionEn": "Thor: Cold-image TTFT 320ms, decode 309.4 tok/s (2.49x), full SVG 0.74s, 8-concurrency 825 tok/s; SGLang FP8\n\nOrin: Cold-image TTFT 749ms, decode 217.1 tok/s (2.58x), full SVG 1.19s, 8-concurrency 634+ tok/s; SGLang INT8",
       "precision": {
         "thor": "SGLang FP8",
         "orin": "SGLang INT8",
@@ -2279,8 +2279,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：16.93s 中文音频 0.93s（18.9 倍实时），4 并发 25.0 倍实时；IQ4_NL\n\nOrin：16.93s 中文音频 1.92s（8.80 倍实时，1.75x），4 并发 21.2 倍实时；IQ4_NL + MTP",
-      "descriptionEn": "Thor: 16.93s ZH audio 0.93s (18.9x RT), 4-way 25.0x RT; IQ4_NL\n\nOrin: 16.93s ZH audio 1.92s (8.80x RT, 1.75x), 4-way 21.2x RT; IQ4_NL + MTP",
+      "description": "Thor：16.93s 中文音频 0.92s（18.9 倍实时），4 并发 25.0 倍实时；IQ4_NL\n\nOrin：16.93s 中文音频 1.92s（8.80 倍实时，1.75x），4 并发 21.2 倍实时；IQ4_NL + MTP",
+      "descriptionEn": "Thor: 16.93s Chinese audio in 0.92s (18.9x real-time), 4-concurrency 25.0x real-time; IQ4_NL\n\nOrin: 16.93s Chinese audio in 1.92s (8.80x real-time, 1.75x), 4-concurrency 21.2x real-time; IQ4_NL + MTP",
       "precision": {
         "thor": "IQ4_NL",
         "orin": "IQ4_NL + MTP",
@@ -2328,8 +2328,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：0.6B/1.7B 短音频 81ms/134ms，长音频 417ms/962ms（最高 4.54x）；满精度 BF16\n\nOrin：0.6B 短音频 88ms（1.54x），长音频 326ms（1.94x，51.9x RT）；Marlin INT4",
-      "descriptionEn": "Thor: 0.6B/1.7B short 81ms/134ms, long 417ms/962ms (up to 4.54x); Full BF16\n\nOrin: 0.6B short 88ms (1.54x), long 326ms (1.94x, 51.9x RT); Marlin INT4",
+      "description": "Thor：0.6B/1.7B 短音频 79ms/134ms，长音频 417ms/962ms（最高 4.54x）；满精度 BF16\n\nOrin：0.6B 短音频 88ms（1.54x），长音频 326ms（1.94x，51.9x RT）；Marlin INT4",
+      "descriptionEn": "Thor: 0.6B/1.7B short audio 79ms/134ms, long audio 417ms/962ms (up to 4.54x); full-precision BF16\n\nOrin: 0.6B short audio 88ms (1.54x), long audio 326ms (1.94x, 51.9x RT); Marlin INT4",
       "precision": {
         "thor": "满精度 BF16",
         "orin": "Marlin INT4",
@@ -2426,8 +2426,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：2.0 单路 253.8x / 8 并发 392.5x（10s 39ms）；Nano 单路 489.8x / 8 并发 801.2x（10s 18ms）\n\nOrin：2.0 单路 130.3x / 8 并发 173.9x（10s 75ms）；Nano 单路 290.4x / 8 并发 403.6x（10s 32ms）",
-      "descriptionEn": "Thor: 2.0 253.8x RT / C8 392.5x (10s 39ms); Nano 489.8x RT / C8 801.2x (10s 18ms)\n\nOrin: 2.0 130.3x RT / C8 173.9x (10s 75ms); Nano 290.4x RT / C8 403.6x (10s 32ms)",
+      "description": "Thor：2.0 单路 253.8x / 8 并发 404.5x（10s 39ms）；Nano 单路 489.8x / 8 并发 801.2x（10s 18ms）\n\nOrin：2.0 单路 130.3x / 8 并发 173.9x（10s 75ms）；Nano 单路 290.4x / 8 并发 403.6x（10s 32ms）",
+      "descriptionEn": "Thor: 2.0 single-stream 253.8x / 8-concurrency 404.5x (10s in 39ms); Nano single-stream 489.8x / 8-concurrency 801.2x (10s in 18ms)\n\nOrin: 2.0 single-stream 130.3x / 8-concurrency 173.9x (10s in 75ms); Nano single-stream 290.4x / 8-concurrency 403.6x (10s in 32ms)",
       "precision": {
         "thor": "",
         "orin": "",
@@ -2524,8 +2524,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：短音频 75.5ms，16.9s 长音频 370.3ms（45.7 倍实时），4 并发 9.4x；TRT BF16 + vLLM FP8\n\nOrin：短音频 274–277ms，长音频 1.66–1.69s，4 并发 32.9x 实时（JP6/JP7）；TRT BF16 + BF16 LLM",
-      "descriptionEn": "Thor: short audio 75.5ms, 16.9s audio 370.3ms (45.7x RT), C4 9.4x; TRT BF16 + vLLM FP8\n\nOrin: short audio 274–277ms, long audio 1.66–1.69s, C4 32.9x RT (JP6/JP7); TRT BF16 + BF16 LLM",
+      "description": "Thor：短音频 69.6ms，16.9s 长音频 330.9ms（51.2 倍实时），4 并发 152.7x；TRT BF16 + vLLM FP8\n\nOrin：短音频 274–277ms，长音频 1.66–1.69s，4 并发 32.9x 实时（JP6/JP7）；TRT BF16 + BF16 LLM",
+      "descriptionEn": "Thor: Short audio 69.6ms, 16.9s long audio 330.9ms (51.2x real-time), 4-concurrency 152.7x; TRT BF16 + vLLM FP8\n\nOrin: Short audio 274–277ms, long audio 1.66–1.69s, 4-concurrency 32.9x real-time (JP6/JP7); TRT BF16 + BF16 LLM",
       "precision": {
         "thor": "TRT BF16 + vLLM FP8",
         "orin": "TRT BF16 + BF16 LLM",
@@ -2573,8 +2573,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：短音频 29.5ms（74.3x），16.9s 长音频 58.3ms（290.5x 实时），4 并发 515.8x；Split TRT BF16 + GPU CIF\n\nOrin：短音频 34.2–36.9ms，长音频 46.0–70.4ms（最高 368.1x 实时），4 并发 131.1x；JP6/JP7 全兼容",
-      "descriptionEn": "Thor: short audio 29.5ms (74.3x), 16.9s audio 58.3ms (290.5x RT), C4 515.8x; Split TRT BF16 + GPU CIF\n\nOrin: short audio 34.2–36.9ms, long audio 46.0–70.4ms (up to 368.1x RT), C4 131.1x; JP6/JP7 compatible",
+      "description": "Thor：短音频 11.0ms（199.7x），16.9s 长音频 34.6ms（489.9x 实时），4 并发 904.5x；Split TRT BF16 + GPU CIF\n\nOrin：短音频 31.7ms，长音频 46.0–70.4ms（最高 368.1x 实时），4 并发 547.7x；JP6/JP7 全兼容",
+      "descriptionEn": "Thor: Short audio 11.0ms (199.7x), 16.9s long audio 34.6ms (489.9x real-time), 4-concurrency 904.5x; Split TRT BF16 + GPU CIF\n\nOrin: Short audio 31.7ms, long audio 46.0–70.4ms (up to 368.1x real-time), 4-concurrency 547.7x; JP6/JP7 compatible",
       "precision": {
         "thor": "Split TRT BF16 + GPU CIF",
         "orin": "",
@@ -2622,8 +2622,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：短音频 11.0–11.3ms，16s 长音频 32.2–32.5ms（521.0x 实时），4 并发 623.8x；TRT FP16 + CUDA Graph\n\nOrin：短音频 16.0–19.0ms，长音频 51.4–61.8ms（318.7x 实时），4 并发 373.6x；392 音素 IPA 直出（JP6/JP7）",
-      "descriptionEn": "Thor: short audio 11.0–11.3ms, 16s audio 32.2–32.5ms (521.0x RT), C4 623.8x; TRT FP16 + CUDA Graph\n\nOrin: short audio 16.0–19.0ms, long audio 51.4–61.8ms (318.7x RT), C4 373.6x; 392 IPA phonemes (JP6/JP7)",
+      "description": "Thor：短音频 10.8ms，16s 长音频 32.2–32.5ms（521.0x 实时），4 并发 734.8x；TRT FP16 + CUDA Graph\n\nOrin：短音频 16.0–19.0ms，长音频 51.4–61.8ms（318.7x 实时），4 并发 373.6x；392 音素 IPA 直出（JP6/JP7）",
+      "descriptionEn": "Thor: Short audio 10.8ms, 16s long audio 32.2–32.5ms (521.0x real-time), 4-concurrency 734.8x; TRT FP16 + CUDA Graph\n\nOrin: Short audio 16.0–19.0ms, long audio 51.4–61.8ms (318.7x real-time), 4-concurrency 373.6x; 392-phoneme direct IPA output (JP6/JP7)",
       "precision": {
         "thor": "TRT FP16 + CUDA Graph",
         "orin": "",
@@ -2916,8 +2916,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：中/英短句 1.62–1.87s，长句 9.65–10.61s（4 并发 2.34x）；vLLM FP16 + TRT BF16 Flow\n\nOrin：中/英短句 1.17–1.25s，长句 5.40–6.69s（最高 3.61x 实时），4 并发 4.18x；支持零样本克隆与 MP3/Opus/AAC",
-      "descriptionEn": "Thor: ZH/EN short 1.62–1.87s, long 9.65–10.61s (C4 2.34x); vLLM FP16 + TRT BF16 Flow\n\nOrin: ZH/EN short 1.17–1.25s, long 5.40–6.69s (up to 3.61x RT), C4 4.18x; zero-shot cloning & MP3/Opus/AAC",
+      "description": "Thor：中/英短句 1.62–1.87s，长句 4.36–4.98s（4 并发 6.10x）；vLLM FP16 + TRT BF16 Flow\n\nOrin：中/英短句 1.17–1.25s，长句 5.40–6.69s（最高 3.61x 实时），4 并发 4.18x；支持零样本克隆与 MP3/Opus/AAC",
+      "descriptionEn": "Thor: ZH/EN short sentences 1.62–1.87s, long sentences 4.36–4.98s (4-concurrency 6.10x); vLLM FP16 + TRT BF16 Flow\n\nOrin: ZH/EN short sentences 1.17–1.25s, long sentences 5.40–6.69s (up to 3.61x real-time), 4-concurrency 4.18x; zero-shot cloning & MP3/Opus/AAC",
       "precision": {
         "thor": "vLLM FP16 + TRT BF16 Flow",
         "orin": "",
@@ -2965,8 +2965,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：中/英文短句 26.6ms/30.7ms（3.14x/3.02x），4 并发 44.30 条/s；FP32\n\nOrin：短句 100.9ms（1.24x），中句 156.6ms（1.14x），长句 345.9ms（1.01x），冷启动 3.61x；FP16/FP32",
-      "descriptionEn": "Thor: ZH/EN short 26.6ms/30.7ms (3.14x/3.02x), 4-way 44.30 req/s; FP32\n\nOrin: short 100.9ms (1.24x), medium 156.6ms (1.14x), long 345.9ms (1.01x), cold load 3.61x; FP16/FP32",
+      "description": "Thor：中/英文短句 26.6ms/30.7ms（3.14x/3.02x），4 并发 44.30 条/s；FP32\n\nOrin：短句 45.6ms（1.24x），中句 75.6ms（1.14x），长句 184.4ms（1.01x），冷启动 3.61x；FP16/FP32",
+      "descriptionEn": "Thor: ZH/EN short sentences 26.6ms/30.7ms (3.14x/3.02x), 4-concurrency 44.30 req/s; FP32\n\nOrin: Short 45.6ms (1.24x), medium 75.6ms (1.14x), long 184.4ms (1.01x), cold start 3.61x; FP16/FP32",
       "precision": {
         "thor": "FP32",
         "orin": "FP16 / FP32",
@@ -3063,8 +3063,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：中文短句 0.49s（2.66x），英文短句 0.60s（2.81x），长句最高 4.62x；FP16 / FP32\n\nOrin：短句 1.40s（2.89x，RTF 0.373），中长句 2.42s（3.52x，RTF 0.323）；BF16 + Triton",
-      "descriptionEn": "Thor: ZH short 0.49s (2.66x), EN short 0.60s (2.81x), long up to 4.62x; FP16 / FP32\n\nOrin: Short 1.40s (2.89x, RTF 0.373), medium 2.42s (3.52x, RTF 0.323); BF16 + Triton",
+      "description": "Thor：中文短句 0.49s（2.66x），英文短句 0.57s（2.81x），长句最高 4.62x；FP16 / FP32\n\nOrin：短句 1.11s（2.89x，RTF 0.373），中长句 2.42s（3.52x，RTF 0.323）；BF16 + Triton",
+      "descriptionEn": "Thor: ZH short 0.49s (2.66x), EN short 0.57s (2.81x), long up to 4.62x; FP16 / FP32\n\nOrin: Short 1.11s (2.89x, RTF 0.373), medium/long 2.42s (3.52x, RTF 0.323); BF16 + Triton",
       "precision": {
         "thor": "FP16 / FP32",
         "orin": "BF16 + Triton",
@@ -3112,8 +3112,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：中文短句 0.44s（2.10x），首音 0.10s，长段 2.66x，4 并发 5.93 条/s（5.46x）；BF16\n\nOrin：中文短句 0.85s（4.14x），首音 0.30s（2.51x），长段 2.89x，4 并发 2.34 条/s（8.36x）；W4/W8 + BF16",
-      "descriptionEn": "Thor: ZH short 0.44s (2.10x), TTFA 0.10s, long 2.66x, 4-way 5.93 req/s (5.46x); BF16\n\nOrin: ZH short 0.85s (4.14x), TTFA 0.30s (2.51x), long 2.89x, 4-way 2.34 req/s (8.36x); W4/W8 + BF16",
+      "description": "Thor：中文短句 0.39s（2.10x），首音 0.10s，长段 2.66x，4 并发 5.93 条/s（5.46x）；BF16\n\nOrin：中文短句 0.85s（4.14x），首音 0.30s（2.51x），长段 2.89x，4 并发 2.34 条/s（8.36x）；W4/W8 + BF16",
+      "descriptionEn": "Thor: ZH short 0.39s (2.10x), first audio 0.10s, long 2.66x, 4-concurrency 5.93 req/s (5.46x); BF16\n\nOrin: ZH short 0.85s (4.14x), first audio 0.30s (2.51x), long 2.89x, 4-concurrency 2.34 req/s (8.36x); W4/W8 + BF16",
       "precision": {
         "thor": "BF16",
         "orin": "W4 / W8 + BF16",
@@ -3161,8 +3161,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：首音 2.12s（1.71x），首字 0.18s（2.46x），RTF 0.533（2.34x），双路吞吐 2.91x（2.20x）；FP8 + BF16\n\nOrin：首音 3.38s，首字 0.46s，RTF 1.044（1.05x），并发首音 4.05s（1.08x）；FP8 + W8",
-      "descriptionEn": "Thor: TTFA 2.12s (1.71x), TTFT 0.18s (2.46x), RTF 0.533 (2.34x), 2-way 2.91x (2.20x); FP8 + BF16\n\nOrin: TTFA 3.38s, TTFT 0.46s, RTF 1.044 (1.05x), C2 TTFA 4.05s (1.08x); FP8 + W8",
+      "description": "Thor：首音 2.07s（1.71x），首字 0.18s（2.46x），RTF 0.533（2.34x），双路吞吐 3.24x（2.20x）；FP8 + BF16\n\nOrin：首音 3.38s，首字 0.46s，RTF 1.044（1.05x），并发首音 4.05s（1.08x）；FP8 + W8",
+      "descriptionEn": "Thor: First audio 2.07s (1.71x), first token 0.18s (2.46x), RTF 0.533 (2.34x), dual-stream throughput 3.24x (2.20x); FP8 + BF16\n\nOrin: First audio 3.38s, first token 0.46s, RTF 1.044 (1.05x), concurrent first audio 4.05s (1.08x); FP8 + W8",
       "precision": {
         "thor": "FP8 + BF16",
         "orin": "FP8 + W8",
@@ -3210,8 +3210,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：首音 0.31s（p50 0.26s，2.20x），首字 0.07s（2.00x），RTF 0.285（2.19x），双路吞吐 5.56x（2.42x）；BF16\n\nOrin：首音 0.37s（1.83x），首字 0.06s（1.96x），RTF 0.301（2.35x），双路吞吐 3.41x（2.14x）；Marlin INT4 + BF16",
-      "descriptionEn": "Thor: TTFA 0.31s (p50 0.26s, 2.20x), TTFT 0.07s (2.00x), RTF 0.285 (2.19x), 2-way 5.56x (2.42x); BF16\n\nOrin: TTFA 0.37s (1.83x), TTFT 0.06s (1.96x), RTF 0.301 (2.35x), 2-way 3.41x (2.14x); Marlin INT4 + BF16",
+      "description": "Thor：首音 0.24s（p50 0.24s，2.20x），首字 0.05s（2.00x），RTF 0.277（2.19x），双路吞吐 5.56x（2.42x）；BF16\n\nOrin：首音 0.37s（1.83x），首字 0.06s（1.96x），RTF 0.301（2.35x），双路吞吐 3.41x（2.14x）；Marlin INT4 + BF16",
+      "descriptionEn": "Thor: First audio 0.24s (p50 0.24s, 2.20x), first token 0.05s (2.00x), RTF 0.277 (2.19x), dual-stream throughput 5.56x (2.42x); BF16\n\nOrin: First audio 0.37s (1.83x), first token 0.06s (1.96x), RTF 0.301 (2.35x), dual-stream throughput 3.41x (2.14x); Marlin INT4 + BF16",
       "precision": {
         "thor": "BF16",
         "orin": "Marlin INT4 + BF16",
@@ -3357,8 +3357,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单图版面分析 11.38ms（3.43x），双图 21.43ms（3.75x）；FP16\n\nOrin：单图版面分析 61.64ms（1.74x），4 图批量 170.71ms（1.82x）；文字、表格与图像区域检测；FP16",
-      "descriptionEn": "Thor: Single-page layout 11.38ms (3.43x), 2-page 21.43ms (3.75x); FP16\n\nOrin: Single-page layout 61.64ms (1.74x), 4-page batch 170.71ms (1.82x); text, table & figure detection; FP16",
+      "description": "Thor：单图版面分析 11.38ms（3.43x），双图 21.43ms（3.75x）；FP16\n\nOrin：单图版面分析 61.64ms（1.74x），4 图批量 170.02ms（1.82x）；文字、表格与图像区域检测；FP16",
+      "descriptionEn": "Thor: Single-image layout analysis 11.38ms (3.43x), dual-image 21.43ms (3.75x); FP16\n\nOrin: Single-image layout analysis 61.64ms (1.74x), 4-image batch 170.02ms (1.82x); text, table & image region detection; FP16",
       "precision": {
         "thor": "FP16",
         "orin": "FP16",
@@ -3406,8 +3406,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单页 1.79s（1.75x），10 页 PDF 4.93s（2.26x），8 并发 2.25 页/s（+50%）；AWQ W4A16 + FP8\n\nOrin：单页 3.17s，10 页 PDF 9.21s，8 并发 1.50 页/s（+46%）；支持 PDF/表格/公式转 Markdown；MXFP4-H32",
-      "descriptionEn": "Thor: 1.79s/page (1.75x), 10-page PDF 4.93s (2.26x), C=8 2.25 pages/s (+50%); AWQ W4A16 + FP8\n\nOrin: 3.17s/page, 10-page PDF 9.21s, C=8 1.50 pages/s (+46%); PDF/table/formula to Markdown; MXFP4-H32",
+      "description": "Thor：单页 1.78s（1.75x），10 页 PDF 4.81s（2.26x），8 并发 2.25 页/s（+50%）；AWQ W4A16 + FP8\n\nOrin：单页 3.15s，10 页 PDF 9.21s，8 并发 1.50 页/s（+46%）；支持 PDF/表格/公式转 Markdown；MXFP4-H32",
+      "descriptionEn": "Thor: Single page 1.78s (1.75x), 10-page PDF 4.81s (2.26x), 8-concurrency 2.25 pages/s (+50%); AWQ W4A16 + FP8\n\nOrin: Single page 3.15s, 10-page PDF 9.21s, 8-concurrency 1.50 pages/s (+46%); PDF/table/formula to Markdown; MXFP4-H32",
       "precision": {
         "thor": "AWQ W4A16 + FP8",
         "orin": "MXFP4-H32",
@@ -3504,8 +3504,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：平均首字 135.5ms（1.65×），整页解码 291.8 tok/s，8 并发 2.44 页/s（+18.7%）；纯 BF16\n\nOrin：平均首字 368.1ms（1.21×），整页解码 199.0 tok/s，8 并发 1.30 页/s（+13.8%）；支持文字/表格/公式/多语种文档解析；纯 BF16 零量化",
-      "descriptionEn": "Thor: mean TTFT 135.5ms (1.65×), page decode 291.8 tok/s, C=8 2.44 pg/s (+18.7%); Pure BF16\n\nOrin: mean TTFT 368.1ms (1.21×), page decode 199.0 tok/s, C=8 1.30 pg/s (+13.8%); multilingual text, table & formula document parsing; Pure BF16 (zero quantization)",
+      "description": "Thor：平均首字 128.3ms（1.65×），整页解码 294.7 tok/s，8 并发 3.90 页/s（+18.7%）；纯 BF16\n\nOrin：平均首字 368.1ms（1.21×），整页解码 199.0 tok/s，8 并发 1.32 页/s（+13.8%）；支持文字/表格/公式/多语种文档解析；纯 BF16 零量化",
+      "descriptionEn": "Thor: Avg TTFT 128.3ms (1.65×), full-page decode 294.7 tok/s, 8-concurrency 3.90 pages/s (+18.7%); pure BF16\n\nOrin: Avg TTFT 368.1ms (1.21×), full-page decode 199.0 tok/s, 8-concurrency 1.32 pages/s (+13.8%); text/table/formula/multilingual document parsing; pure BF16 lossless",
       "precision": {
         "thor": "纯 BF16",
         "orin": "纯 BF16 零量化",
@@ -3553,8 +3553,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：Small 短图 3.91ms（1.15x，C4 449.1 张/s），登机牌 18.72ms（1.11x，C4 76.8 张/s）；FP16\n\nOrin：Small 短图 6.85ms（1.19x，C4 269.6 张/s），896×528 多行图 34.43ms（1.07x，C4 40.2 张/s）；FP16",
-      "descriptionEn": "Thor: Small short 3.91ms (1.15x, C4 449.1 img/s), boarding pass 18.72ms (1.11x, C4 76.8 img/s); FP16\n\nOrin: Small short 6.85ms (1.19x, C4 269.6 img/s), 896x528 multi-line 34.43ms (1.07x, C4 40.2 img/s); FP16",
+      "description": "Thor：Small 短图 3.62ms（1.15x，C4 449.1 张/s），登机牌 18.72ms（1.11x，C4 76.8 张/s）；FP16\n\nOrin：Small 短图 6.85ms（1.19x，C4 269.6 张/s），896×528 多行图 34.43ms（1.07x，C4 40.2 张/s）；FP16",
+      "descriptionEn": "Thor: Small short image 3.62ms (1.15x, C4 449.1 img/s), boarding pass 18.72ms (1.11x, C4 76.8 img/s); FP16\n\nOrin: Small short image 6.85ms (1.19x, C4 269.6 img/s), 896×528 multi-line image 34.43ms (1.07x, C4 40.2 img/s); FP16",
       "precision": {
         "thor": "FP16",
         "orin": "FP16",
@@ -3602,8 +3602,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：yolo26s 4 路并发 242.3 FPS（p50 15.9ms），单部署默认内置检测/分割/姿态/旋转框/分类全 5 类任务，支持 n/s/m/l/x 五档规格；TensorRT FP16 + CUDA Graph\n\nOrin：yolo26s 4 路并发 139.5 FPS（JP7 p50 28.9ms）/ 131.9 FPS（JP6 p50 29.3ms）；支持 JetPack 6 & 7，全 5 类任务 + TimingCache 加速",
-      "descriptionEn": "Thor: yolo26s 4-stream 242.3 FPS (p50 15.9ms); single deployment bundles all 5 tasks (Detect/Seg/Pose/OBB/Cls) across n/s/m/l/x scales; TensorRT FP16 + CUDA Graph\n\nOrin: yolo26s 4-stream 139.5 FPS (JP7 p50 28.9ms) / 131.9 FPS (JP6 p50 29.3ms); JetPack 6 & 7, all 5 tasks + TimingCache",
+      "description": "Thor：yolo26s 4 路并发 242.3 FPS（p50 15.9ms），单部署默认内置检测/分割/姿态/旋转框/分类全 5 类任务，支持 n/s/m/l/x 五档规格；TensorRT FP16 + CUDA Graph\n\nOrin：yolo26s 4 路并发 142.3 FPS（JP7 p50 26.7ms）/ 131.9 FPS（JP6 p50 29.3ms）；支持 JetPack 6 & 7，全 5 类任务 + TimingCache 加速",
+      "descriptionEn": "Thor: yolo26s 4-stream concurrency 242.3 FPS (p50 15.9ms), single deployment includes detection/segmentation/pose/OBB/classification, supports n/s/m/l/x sizes; TensorRT FP16 + CUDA Graph\n\nOrin: yolo26s 4-stream concurrency 142.3 FPS (JP7 p50 26.7ms) / 131.9 FPS (JP6 p50 29.3ms); JetPack 6 & 7, all 5 tasks + TimingCache acceleration",
       "precision": {
         "thor": "TensorRT FP16 + CUDA Graph",
         "orin": "",
@@ -3651,8 +3651,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：0.6B 短文本/长文本/图片/视频 10.52/45.74/66.96/62.95ms（1.17x–1.86x）；BF16\n\nOrin：0.6B 文本/图片/视频 32.52/158.17/149.96ms；0.6B–26B 多模态决策，8K 上下文；BF16",
-      "descriptionEn": "Thor: 0.6B short/long text/image/video 10.52/45.74/66.96/62.95ms (1.17x–1.86x); BF16\n\nOrin: 0.6B text/image/video 32.52/158.17/149.96ms; 0.6B–26B multimodal decision, 8K context; BF16",
+      "description": "Thor：0.6B 短文本/长文本/图片/视频 10.30/45.74/30.25/62.95ms（1.17x–1.86x）；BF16\n\nOrin：0.6B 文本/图片/视频 28.46/61.30/149.96ms；0.6B–26B 多模态决策，8K 上下文；BF16",
+      "descriptionEn": "Thor: 0.6B short-text/long-text/image/video 10.30/45.74/30.25/62.95ms (1.17x–1.86x); BF16\n\nOrin: 0.6B text/image/video 28.46/61.30/149.96ms; 0.6B–26B multimodal reranking, 8K context; BF16",
       "precision": {
         "thor": "BF16",
         "orin": "BF16",
@@ -3700,8 +3700,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：0.6B 128-token 单条 7.31ms（1.25x），8K 长文本 178.4ms（1.64x）；BF16\n\nOrin：0.6B 128-token 单条 17.3ms（1.69x），8K 长文本 651ms，4 并发 78.6 req/s（1.18x），冷启动 3.50x；BF16",
-      "descriptionEn": "Thor: 0.6B 128-token single 7.31ms (1.25x), 8K long text 178.4ms (1.64x); BF16\n\nOrin: 0.6B 128-token single 17.3ms (1.69x), 8K long text 651ms, 4-way 78.6 req/s (1.18x), cold start 3.50x; BF16",
+      "description": "Thor：0.6B 128-token 单条 7.31ms（1.25x），8K 长文本 178.4ms（1.64x）；BF16\n\nOrin：0.6B 128-token 单条 15.4ms（1.69x），8K 长文本 651ms，4 并发 78.6 req/s（1.18x），冷启动 3.50x；BF16",
+      "descriptionEn": "Thor: 0.6B 128-token single 7.31ms (1.25x), 8K long-text 178.4ms (1.64x); BF16\n\nOrin: 0.6B 128-token single 15.4ms (1.69x), 8K long-text 651ms, 4-concurrency 78.6 req/s (1.18x), cold start 3.50x; BF16",
       "precision": {
         "thor": "BF16",
         "orin": "BF16",
@@ -3749,8 +3749,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单条 3.68ms（1.89x），8 条批量 6.26ms（2.75x）；FP16\n\nOrin：单条 6.88ms（4.45x），8 条批量 14.12ms（3.56x），4 并发 257.3 req/s；1024 维多语种稠密向量；FP16",
-      "descriptionEn": "Thor: Single 3.68ms (1.89x), batch-8 6.26ms (2.75x); FP16\n\nOrin: Single 6.88ms (4.45x), batch-8 14.12ms (3.56x), c4 257.3 req/s; 1024-D multilingual dense embeddings; FP16",
+      "description": "Thor：单条 3.68ms（1.89x），8 条批量 6.26ms（2.75x）；FP16\n\nOrin：单条 6.88ms（4.45x），8 条批量 13.99ms（3.56x），4 并发 260.5 req/s；1024 维多语种稠密向量；FP16",
+      "descriptionEn": "Thor: Single 3.68ms (1.89x), 8-batch 6.26ms (2.75x); FP16\n\nOrin: Single 6.88ms (4.45x), 8-batch 13.99ms (3.56x), 4-concurrency 260.5 req/s; 1024-dim multilingual dense embeddings; FP16",
       "precision": {
         "thor": "FP16",
         "orin": "FP16",
@@ -3798,8 +3798,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单文/单图/8 图 3.99/10.07/29.60ms，32 图 84.16ms（1.58x）；FP8\n\nOrin：单文/单图/8 图 8.28/16.70/68.96ms，32 图 250.94ms（1.19x）；768 维中文图文向量；FP16",
-      "descriptionEn": "Thor: Text/image/8-img 3.99/10.07/29.60ms, 32-img 84.16ms (1.58x); FP8\n\nOrin: Text/image/8-img 8.28/16.70/68.96ms, 32-img 250.94ms (1.19x); 768-D Chinese text-image embeddings; FP16",
+      "description": "Thor：单文/单图/8 图 3.98/5.39/17.58ms，32 图 57.96ms（1.58x）；FP8\n\nOrin：单文/单图/8 图 7.37/16.70/68.96ms，32 图 248.16ms（1.19x）；768 维中文图文向量；FP16",
+      "descriptionEn": "Thor: Single-text/single-image/8-image 3.98/5.39/17.58ms, 32-image 57.96ms (1.58x); FP8\n\nOrin: Single-text/single-image/8-image 7.37/16.70/68.96ms, 32-image 248.16ms (1.19x); 768-dim Chinese image-text embeddings; FP16",
       "precision": {
         "thor": "FP8",
         "orin": "FP16",
@@ -3994,8 +3994,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单图 8.80ms（2.33x），8 并发 33.57ms（2.80x，223 req/s）；FP16\n\nOrin：单图 17.43ms（2.16x），4 并发 36.48ms（2.46x，105 req/s）；人脸检测与特征提取；FP16",
-      "descriptionEn": "Thor: Single image 8.80ms (2.33x), 8-way 33.57ms (2.80x, 223 req/s); FP16\n\nOrin: Single image 17.43ms (2.16x), 4-way 36.48ms (2.46x, 105 req/s); face detection & embedding extraction; FP16",
+      "description": "Thor：单图 8.09ms（2.33x），8 并发 28.79ms（2.80x，270 req/s）；FP16\n\nOrin：单图 12.60ms（2.16x），4 并发 28.92ms（2.46x，132 req/s）；人脸检测与特征提取；FP16",
+      "descriptionEn": "Thor: Single-image 8.09ms (2.33x), 8-concurrency 28.79ms (2.80x, 270 req/s); FP16\n\nOrin: Single-image 12.60ms (2.16x), 4-concurrency 28.92ms (2.46x, 132 req/s); face detection & feature extraction; FP16",
       "precision": {
         "thor": "FP16",
         "orin": "FP16",
@@ -4043,8 +4043,8 @@
         "orin"
       ],
       "isMultiNode": false,
-      "description": "Thor：单图 60.67ms（3.31x），4 并发 143.83ms（5.42x），4 图批量 107.81ms；FP16\n\nOrin：单图 86.89ms（3.33x），4 并发 305.82ms（3.38x），3 图批量 242.04ms（2.63x）；INT8 W8A16/BF16",
-      "descriptionEn": "Thor: Single image 60.67ms (3.31x), 4-way 143.83ms (5.42x), batch-4 107.81ms; FP16\n\nOrin: Single image 86.89ms (3.33x), 4-way 305.82ms (3.38x), batch-3 242.04ms (2.63x); INT8 W8A16/BF16",
+      "description": "Thor：单图 2.78ms，4 并发 8.92ms，4 图批量 3.29ms；FP16\n\nOrin：单图 1.21ms，4 并发 4.29ms，3 图批量 1.38ms；INT8 W8A16/BF16",
+      "descriptionEn": "Thor: Single-image 2.78ms, 4-concurrency 8.92ms, 4-image batch 3.29ms; FP16\n\nOrin: Single-image 1.21ms, 4-concurrency 4.29ms, 3-image batch 1.38ms; INT8 W8A16/BF16",
       "precision": {
         "thor": "FP16",
         "orin": "INT8 W8A16 / BF16",
@@ -4078,6 +4078,192 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-17 19:00:01",
+      "appVersion": "2.3.519",
+      "prevAppVersion": "2.3.518",
+      "totalVisible": 83,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP2",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Inkling 2 Mini 未审查版",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 4 35B A3B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen3-30B-A3B-Instruct-2507-FP8",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.8 27B 未审查版 DSpine",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.8 Flash Next",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.5 9B 未审查版",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Dust Research v1 9B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.5 4B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen3-VL",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Flint",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "LingSante 3.1 Air VL",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Gemma 4 31B IT Heretic",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Nemotron 3.5 Bolt E4B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "MiniCPM5-2B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Ideogram 4.6 Dev",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "MiniMax-H3-Image",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Nemotron-Labs-Image-30B-A3B",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Qwen Image 2.1 Heretic",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "ERNIE Unlimited SVG",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Nemotron 3.5 Transcribe",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Qwen3-ASR",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Cohere Transcribe 2",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Fun-ASR-Nano-2512",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Paraformer-zh",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Wav2Vec2-XLSR-53 IPA",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Fun-CosyVoice3-0.5B",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Kokoro-82M v1.1-zh",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "IndexTTS 2.5",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Qwen3-TTS 0.6B",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Sophon-Realtime 32B",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Sophon-Realtime 4B Flash",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "PP-DocLayoutV3",
+          "categoryZh": "版面分析"
+        },
+        {
+          "title": "MinerU2.5",
+          "categoryZh": "文字识别"
+        },
+        {
+          "title": "PaddleOCR-VL 1.8",
+          "categoryZh": "文字识别"
+        },
+        {
+          "title": "PP-OCRv6",
+          "categoryZh": "文字识别"
+        },
+        {
+          "title": "YOLO26",
+          "categoryZh": "计算机视觉"
+        },
+        {
+          "title": "Decision 3.0",
+          "categoryZh": "多模态决策"
+        },
+        {
+          "title": "Qwen3-Embedding",
+          "categoryZh": "文本向量"
+        },
+        {
+          "title": "BGE-M3 稠密向量",
+          "categoryZh": "文本向量"
+        },
+        {
+          "title": "ZH-CLIP 中文图文向量",
+          "categoryZh": "图文向量"
+        },
+        {
+          "title": "buffalo_l 人脸识别",
+          "categoryZh": "人脸识别"
+        },
+        {
+          "title": "BLIP 图片描述",
+          "categoryZh": "图片描述"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-17 16:27:01",
       "appVersion": "2.3.518",
@@ -4713,15 +4899,6 @@
           "categoryZh": "大语言模型"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-01 01:29:01",
-      "appVersion": "2.3.441",
-      "prevAppVersion": "2.3.440",
-      "totalVisible": 63,
-      "added": [],
-      "updated": [],
       "removed": []
     }
   ]
