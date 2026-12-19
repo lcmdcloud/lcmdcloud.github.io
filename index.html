@@ -529,7 +529,9 @@
       .brand-logo { width: 24px; height: 24px; border-radius: 6px; }
       .brand-name { font-size: 14.5px; }
       .top-tabs { padding: 2px; border-radius: 9px; }
-      .top-tab { padding: 5px 9px; font-size: 12.5px; }
+      .top-tab { padding: 5px 3px; font-size: 12.5px; justify-content:center; flex:1 0 auto; }
+      .top-tab .tab-badge { display:none; }
+      .sub-info-pill { font-size:11.5px; }
       .subbar { height: 34px; padding: 0 10px; }
       .sub-info { font-size: 11.5px; }
       .tool-btn { padding: 4px 8px; font-size: 11.5px; }
@@ -593,8 +595,8 @@
           loadingDoc: '正在加载页面…',
           slowHint: '加载较慢？新窗口打开 ↗',
           officialProductBtn: '官网产品页 ↗',
-          modelsSubTitle: 'AI Pod 模型广场',
-          modelsSubInfo: (ms) => `实时收录 ${ms.visibleCount} 款模型 · ${ms.categoryCount} 大分类 · AI Pod v${ms.appVersion}`,
+          modelsSubTitle: 'AI Pod',
+          modelsSubInfo: (ms) => `v${ms.appVersion} · 每分钟检查更新`,
           officialSubTitle: '懒猫官网',
           officialSubInfo: '官方产品主页与应用商店直达',
           officialEyebrow: '中文官网 · lazycat.cloud',
@@ -620,8 +622,8 @@
           loadingDoc: 'Loading page…',
           slowHint: 'Taking a while? Open in new tab ↗',
           officialProductBtn: 'lcmd.cloud ↗',
-          modelsSubTitle: 'AI Pod Model Store',
-          modelsSubInfo: (ms) => `${ms.visibleCount} models · ${ms.categoryCount} categories · AI Pod v${ms.appVersion}`,
+          modelsSubTitle: 'AI Pod',
+          modelsSubInfo: (ms) => `v${ms.appVersion} · Checked every minute`,
           officialSubTitle: 'Official Website',
           officialSubInfo: 'Direct links to lcmd.cloud official product pages',
           officialEyebrow: 'Global Official Website · lcmd.cloud',
@@ -805,7 +807,10 @@
           const sec = btn.dataset.sec;
           const lbl = btn.querySelector('.js-tab-label');
           if (lbl) {
-            if (sec === 'models') lbl.textContent = L.tabModels;
+            const compact = isEn() ? {LC03:'LC03','AI-Pod-X5':'AI Pod',models:'Models',official:'lcmd.cloud'} :
+              {LC03:'微服资料','AI-Pod-X5':'算力舱资料',models:'模型广场',official:'官网'};
+            if (innerWidth <= 640 && compact[sec]) lbl.textContent = compact[sec];
+            else if (sec === 'models') lbl.textContent = L.tabModels;
             else if (sec === 'official') lbl.textContent = L.tabOfficial;
             else lbl.textContent = sectionTabLabel(sec);
           }
@@ -1001,6 +1006,22 @@
         updateStage();
       }
 
+      // The embedded catalogue may be newer than the cached portal manifest.
+      window.addEventListener('message', event => {
+        const data = event.data;
+        if (event.origin !== location.origin || data?.type !== 'model-store:summary' ||
+            event.source !== document.querySelector('.view-pane.active iframe.models-frame')?.contentWindow ||
+            !state.manifest || state.section !== 'models') return;
+        if (!/^\d+\.\d+\.\d+$/.test(data.appVersion) || !Number.isInteger(data.visibleCount) || !Number.isInteger(data.categoryCount)) return;
+        const prev = state.manifest.modelStoreSummary;
+        if (data.syncedAt < state.manifest.updatedAt || prev.appVersion === data.appVersion &&
+            prev.visibleCount === data.visibleCount && prev.categoryCount === data.categoryCount && data.syncedAt === state.manifest.updatedAt) return;
+        state.manifest.modelStoreSummary = { ...prev, appVersion:data.appVersion, visibleCount:data.visibleCount, categoryCount:data.categoryCount };
+        state.manifest.updatedAt = data.syncedAt;
+        updateTopbar();
+        updateSubbar();
+      });
+
       async function init() {
         try {
           const res = await fetch(`./materials/manifest.json?t=${Date.now()}`, { cache: 'no-store' });
@@ -1039,6 +1060,7 @@
         render();
       });
 
+      matchMedia('(max-width:640px)').addEventListener('change', updateTopbar);
       window.addEventListener('resize', () => {
         const actTop = $('#top-tabs .top-tab.active');
         const actSub = $('#sub-tabs .sub-tab.active');

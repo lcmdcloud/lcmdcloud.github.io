@@ -207,162 +207,6 @@
       gap: 8px;
     }
 
-    /* ==================== Main Wrapper ==================== */
-    .wrap {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 26px 24px 64px;
-    }
-
-    body.embed-mode .wrap {
-      padding-top: 22px;
-    }
-
-    /* ==================== Editorial Page Header (Benchmark Style, Light) ==================== */
-    .page-head {
-      display: grid;
-      grid-template-columns: minmax(0, 1.35fr) auto;
-      gap: 20px 28px;
-      align-items: end;
-      padding-bottom: 22px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .kicker-row {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
-    .kicker {
-      font-family: "SF Mono", ui-monospace, monospace;
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--blue);
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .live-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
-      flex-shrink: 0;
-    }
-
-    .ver-pill {
-      font-family: "SF Mono", ui-monospace, monospace;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--ink-2);
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 4px;
-      padding: 2px 8px;
-    }
-
-    .filter-tag {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--cyan);
-      background: var(--cyan-soft);
-      border: 1px solid var(--cyan-line);
-      border-radius: 4px;
-      padding: 2px 8px;
-      display: none;
-    }
-    .filter-tag.show { display: inline-flex; }
-
-    .page-head h1 {
-      margin: 0;
-      font-size: var(--fs-h1);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-      color: var(--ink);
-    }
-
-    .page-sub {
-      margin: 8px 0 0;
-      font-size: var(--fs-sub);
-      color: var(--ink-2);
-      max-width: 700px;
-      line-height: 1.6;
-    }
-
-    /* Hairline KPI Strip */
-    .kpi-strip {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(76px, auto));
-      gap: 1px;
-      background: var(--line);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      overflow: hidden;
-      box-shadow: var(--shadow-xs);
-    }
-
-    .kpi-cell {
-      background: var(--surface);
-      padding: 11px 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      min-width: 82px;
-    }
-
-    .kpi-val {
-      font-size: 22px;
-      font-weight: 800;
-      line-height: 1.1;
-      color: var(--ink);
-      letter-spacing: -0.02em;
-    }
-
-    .kpi-val.blue { color: var(--blue); }
-    .kpi-val.cyan { color: var(--cyan); }
-    .kpi-val.green { color: var(--green); }
-    .kpi-val.amber { color: var(--amber); }
-
-    .kpi-lbl {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--ink-3);
-      white-space: nowrap;
-    }
-
-    .head-stamp {
-      margin-top: 7px;
-      text-align: right;
-      font-size: 11.5px;
-      color: var(--ink-3);
-    }
-
-    /* ==================== Update Banner ==================== */
-    .update-banner {
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding: 10px 14px;
-      margin-bottom: 16px;
-      background: var(--blue-soft);
-      border: 1px solid var(--blue-line);
-      border-left: 3px solid var(--blue);
-      border-radius: var(--radius-sm);
-      font-size: 13px;
-      color: var(--ink);
-    }
-
     /* ==================== Sticky 1-Row Filter & Dropdown Toolbar ==================== */
     .controls-shell {
       position: sticky;
@@ -920,112 +764,6 @@
       padding: 2px 8px;
     }
 
-    /* ==================== Benchmark-Grade Light Cards (2-Col Wide Grid) ==================== */
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: var(--card-pad);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      cursor: pointer;
-      position: relative;
-      box-shadow: var(--shadow-xs);
-      transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .card:hover {
-      border-color: var(--blue);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .card.is-hidden {
-      border-style: dashed;
-      opacity: 0.88;
-    }
-
-    .card-top {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .card-id {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-      width: 100%;
-    }
-
-    .card-thumb {
-      width: 48px;
-      height: 48px;
-      border-radius: 8px;
-      overflow: hidden;
-      flex-shrink: 0;
-      border: 1px solid var(--line);
-      background: var(--surface-3);
-      display: grid;
-      place-items: center;
-    }
-
-    .card-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .card-thumb.contain {
-      background: var(--surface-2);
-      padding: 4px;
-    }
-    .card-thumb.contain img { object-fit: contain; }
-
-    .card-titles {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .card-title {
-      margin: 0;
-      font-size: var(--fs-title);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.3;
-      color: var(--ink);
-      word-break: keep-all;
-      overflow-wrap: anywhere;
-    }
-
-    .card-sub {
-      margin-top: 3px;
-      font-size: 12px;
-      color: var(--ink-3);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 100%;
-    }
-
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-start;
-      align-items: center;
-      gap: 5px;
-      max-width: 100%;
-    }
-
     .badge {
       font-family: "SF Mono", ui-monospace, monospace;
       font-size: 11px;
@@ -1048,142 +786,6 @@
     .badge.prec  { background: var(--violet-soft);color: var(--violet);border: 1px solid var(--violet-line); }
     .badge.new   { background: var(--rose-soft);  color: var(--rose);  border: 1px solid var(--rose-line); }
     .badge.beta  { background: var(--violet-soft);color: var(--violet);border: 1px solid var(--violet-line); }
-
-    /* Highlight Summary Bar (Light Benchmark Quant Pill) */
-    .perf-strip {
-      background: var(--surface-2);
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--blue);
-      border-radius: 4px;
-      padding: 9px 12px;
-      font-size: var(--fs-desc);
-      color: var(--ink-2);
-      line-height: 1.55;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .perf-line {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-    }
-
-    .perf-tag {
-      font-family: "SF Mono", ui-monospace, monospace;
-      font-size: 10.5px;
-      font-weight: 800;
-      padding: 1px 5px;
-      border-radius: 3px;
-      flex-shrink: 0;
-      letter-spacing: 0.04em;
-    }
-    .perf-tag.thor { background: var(--blue-soft); color: var(--blue); }
-    .perf-tag.orin { background: var(--amber-soft); color: var(--amber); }
-
-    .perf-text {
-      color: var(--ink);
-      font-weight: 500;
-      word-break: break-word;
-    }
-
-    .perf-text.muted {
-      color: var(--ink-2);
-      font-weight: 400;
-    }
-
-    /* 3-Column Hardcore Metrics Grid */
-    .tri-metrics {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1px;
-      background: var(--line);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      overflow: hidden;
-    }
-
-    .tri-box {
-      background: var(--surface);
-      padding: 11px 10px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      gap: 3px;
-    }
-
-    .tri-box.primary {
-      background: color-mix(in srgb, var(--blue-soft) 45%, var(--surface));
-    }
-
-    .tri-val {
-      font-size: var(--fs-metric);
-      font-weight: 800;
-      color: var(--ink);
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 100%;
-    }
-
-    .tri-box.primary .tri-val { color: var(--blue); }
-    .tri-box.accent-green .tri-val { color: var(--green); }
-
-    .tri-lbl {
-      font-size: var(--fs-metric-lbl);
-      font-weight: 600;
-      color: var(--ink-3);
-      line-height: 1.25;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 100%;
-    }
-
-    /* Card Footer */
-    .card-foot {
-      margin-top: auto;
-      padding-top: 10px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 11.5px;
-      color: var(--ink-3);
-    }
-
-    .foot-hw {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .foot-action {
-      color: var(--blue);
-      font-weight: 700;
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .speedup-tag {
-      font-family: "SF Mono", ui-monospace, monospace;
-      font-size: 10.5px;
-      font-weight: 700;
-      background: var(--green-soft);
-      color: var(--green);
-      border: 1px solid var(--green-line);
-      padding: 1px 6px;
-      border-radius: 3px;
-      white-space: nowrap;
-    }
 
     /* ==================== Spec Board View (Table List) ==================== */
     .spec-board {
@@ -1771,6 +1373,7 @@
       min-width: 0;
     }
 
+    .sync-pop-item .log-chip, .sync-pop-item .badge {flex:none;white-space:nowrap;}
     .sync-pop-item-name {
       font-weight: 600;
       color: var(--ink);
@@ -1804,143 +1407,200 @@
     .sync-pop-bar-fill.none    { background: var(--blue); }
     .sync-pop-bar-fill.error   { background: var(--rose); }
 
-    /* ==================== Responsive Adaptation ==================== */
-    @media (max-width: 1080px) {
-      .page-head { grid-template-columns: 1fr; gap: 16px; }
-      .head-stamp { text-align: left; }
-      .wall-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* Catalogue layout */
+    :root { --bg:#f6f8fc; --ink:#162337; --ink-3:#596a81; --blue:#175ed2; --radius:14px; --radius-sm:9px }
+    body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    body, html.dark body { background-image:none; }
+    .wrap,.topbar-inner { max-width:1520px; padding-inline:clamp(16px,3.1vw,48px); margin:auto; }
+    .wrap,body.embed-mode .wrap { padding-top:25px; padding-bottom:64px; }
+    .page-head { display:flex; align-items:center; justify-content:space-between; gap:18px; margin-bottom:20px; }
+    .kicker-row,.kicker,.kpi-strip,.stats-line,.device-line,.card-end,.device-switch,.model-heading,.model-tags,.detail-intro,.facts { display:flex;align-items:center; }
+    .kicker-row { gap:12px;flex-wrap:wrap; }
+    .kicker-row h1 { margin:0; font-size:clamp(23px,2.1vw,32px); letter-spacing:-.04em; font-weight:730; line-height:1.3; }
+    .ver-pill { border-radius:7px;  font-size:12px; font-weight:600; background:var(--blue-soft); color:var(--blue); padding:4px 9px; }
+    .kicker { gap:8px; flex-wrap:wrap; color:var(--ink-3); margin-top:8px;font-size:12.5px; }
+    .live-dot { height:7px;width:7px;border-radius:50%;background:#14b582;box-shadow:0 0 0 3px #14b58220;margin-inline:3px; }
+    .kpi-strip { gap:0; }
+    .kpi-cell { display:flex; flex-direction:column; gap:3px; text-align:center; padding:0 clamp(15px, 1.8vw,30px); }
+    .kpi-cell+.kpi-cell { border-left:1px solid var(--line-strong); }
+    .kpi-val { font-size:25px; font-family:inherit; font-weight:680;line-height:1.18;letter-spacing:-.025em;}
+    .kpi-val.blue { color:var(--blue); }
+    .kpi-lbl { font-size:12px; color:var(--ink-3); white-space:nowrap; }
+    .controls-shell { padding:10px; box-shadow:0 3px 10px #162b4e06; margin-bottom:18px; background:var(--surface); backdrop-filter:none; -webkit-backdrop-filter:none; }
+    .toolbar-left,.toolbar-row,.toolbar-right { gap:8px; }
+    .toolbar-left { flex-wrap:nowrap; }
+    .search-box { flex:1; min-width:112px; max-width:none; }
+    .search-input,.dd-btn,.btn-sync { min-height:38px; font-size:13px; }
+    .dd-btn { padding-inline:12px; }
+    .btn-sync { background:var(--blue);color:white;border-color:transparent; box-shadow:none; padding-inline:15px; }
+    .btn-sync:hover:not(:disabled) { color:white; background:#134bb5; }
+    html.dark .btn-sync { background:#245fd3; color:white; }
+    .btn-sync svg { width:16px; height:16px; }
+    .dd-panel { max-height: min(500px, var(--room, 65dvh)); overflow:auto; }
+    .dd-panel.cat-panel { width:440px; }
+    #dd-more-panel { width:318px; }
+    #sort-by { color:var(--ink);padding:7px;border-radius:7px;background:var(--surface-2);border:1px solid var(--line); font-size:14px; }
+    .dd-checks.two-col { overflow:visible;max-height:none; }
+    .dd-opt { min-width:0; }
+    .dd-opt-name { white-space:normal; overflow-wrap:anywhere; }
+    .filter-summary { display:flex;align-items:center;gap:10px;margin:-5px 0 12px;font-size:13px;color:var(--ink-2); }
+    .filter-summary:not(:has(.show)) { display:none; }
+    .filter-tag { overflow-wrap:anywhere; }
+    .btn-reset-pill {flex-shrink:0}
+    .cat-head { border:none;margin:0 0 12px;padding:0;align-items:center;gap:9px; }
+    .cat-count { margin:0; font-family:inherit; font-size:13px; font-weight:500; padding:0; background:none; border:0; }
+    .cat-sub { display:none; }
+    .cat-section { margin-bottom:28px; }
+    .cat-title { font-weight:670; }
+    .cards-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,323px),1fr));gap:17px; }
+    .card { min-width:0;display:flex;flex-direction:column;padding:17px 18px 12px; background:var(--surface);
+      border:1px solid var(--line);border-radius:15px;box-shadow:0 2px 5px #162b4e05;cursor:pointer;
+      transition:border-color .18s ease,box-shadow .18s ease; }
+    .card:hover,.card:focus-within {border-color:var(--blue-line);box-shadow:0 5px 20px #2341700e;}
+    .model-heading {gap:13px;min-height:54px;}
+    .model-heading img {width:82px;height:auto;aspect-ratio:1.6;object-fit:cover;border-radius:9px;flex:none;background:var(--surface-2);}
+    .model-heading h3 {margin:0;min-width:0;flex:1;}
+    .detail-link {color:var(--ink);font-size:var(--fs-title);font-weight:670;letter-spacing:-.025em;line-height:1.34;background:none;padding:0;
+      border:none;text-align:left;overflow-wrap:anywhere;cursor:pointer;}
+    .card:hover .detail-link {color:var(--blue);}
+    .device-line {gap:10px; margin:14px 0 12px; min-height:30px;}
+    .device-switch {background:var(--surface-3);border-radius:8px;padding:2px;position:relative;}
+    .device-switch button,.device-label {border:none;font-size:12px;letter-spacing:.01em;font-weight:660;padding:0 11px;line-height:26px;color:var(--ink-3);border-radius:6px;background:none;cursor:pointer;}
+    .device-switch button[aria-pressed="true"] {color:var(--blue);background:var(--surface);box-shadow:0 1px 3px #10254724;}
+    .device-label {background:var(--blue-soft);color:var(--blue);cursor:inherit;line-height:28px;}
+    .device-name {font-size:12px;color:var(--ink-3);font-weight:500;}
+    .device-line .new {margin-left:auto;}
+    .measures {display:grid;grid-template-columns:repeat(2,minmax(0,1fr)); background:var(--surface-2);padding:12px 13px;margin:0 0 13px;gap:12px 14px;border-radius:10px;}
+    .measures div {min-width:0;}
+    .measures div:nth-child(even) {border-left:1px solid var(--line);padding-left:14px;}
+    .measures dt {font-size:calc(var(--fs-metric-lbl) + 1px);color:var(--ink-3);line-height:1.45;}
+    .measures dd {margin:3px 0 0;font-weight:650;font-size:var(--fs-metric);line-height:1.25;letter-spacing:-.02em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}
+    .measures div:first-child dd {color:var(--blue);}
+    .facts,.model-tags {flex-wrap:wrap;gap:3px 0;overflow-wrap:anywhere;}
+    .facts {line-height:1.5; margin:0 0 5px;color:var(--ink-2);font-size:calc(var(--fs-desc) - .5px);font-weight:500;}
+    .facts>span+span:before {content:'·'; margin:0 7px;color:var(--ink-3);}
+    .quant {color:var(--violet);font-weight:600;}
+    .resources {font-size:calc(var(--fs-desc) - 1px);color:var(--ink-3);}
+    .card-end {gap:6px;justify-content:space-between;padding-top:11px;margin-top:auto;}
+    .model-tags {gap:4px 10px;color:var(--ink-3);font-size:11.5px;line-height:1.6;}
+    .model-tags span:first-child {color:var(--blue);font-weight:600;}
+    .detail-arrow {font-size:19px;line-height:1;color:var(--ink-3);}
+    .card:hover .detail-arrow {color:var(--blue);}
+    .compare-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;}
+    .comparison h4 {margin:0 0 10px;font-size:16px;}
+    .comparison h4 span {color:var(--ink-3);font-size:13px;font-weight:500;margin-left:4px;}
+    .detail-intro {gap:17px;}
+    .detail-intro img {max-width:36%;width:168px;border-radius:10px;}
+    .detail-cat {font-weight:650;font-size:15px;margin-bottom:7px;}
+    .detail-intro .model-tags {font-size:13px;}
+    .modal-head h3 {overflow-wrap:anywhere;}
+    .modal-head button {flex:none;}
+    .modal-body,.dd-panel {overscroll-behavior:contain;}
+    .spec-title,.spec-desc,.spec-hw-lines,.spec-hw-item {overflow-wrap:anywhere;min-width:0;}
+    .spec-desc {white-space:pre-line;}
+    .spec-hw-item {flex-wrap:wrap;}
+    .spec-hw-item .badge {white-space:normal;}
+    .log-top {flex-wrap:wrap;}
+    .empty-state {padding:50px 10px; text-align:center;color:var(--ink-2);}
+    html[data-scale="large"] .cards-grid,html[data-scale="xlarge"] .cards-grid {grid-template-columns:repeat(auto-fill,minmax(min(100%,390px),1fr));}
+
+    @media(max-width:1080px) {
+      .kpi-cell {padding:0 10px;}
+      .dd-btn {padding-inline:8px;}
+      .dd-btn .dd-val {max-width:98px;}
+      .search-box {min-width:100px;}
+      .wall-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
     }
-
-    @media (max-width: 860px) {
-      .cards-grid { grid-template-columns: 1fr; }
-      .spec-board-head { display: none; }
-      .spec-row { grid-template-columns: 1fr; gap: 8px; padding: 14px; }
-      .spec-go { text-align: left; }
-      .wall-grid { grid-template-columns: 1fr; }
+    @media(max-width:930px) {
+      .page-head {flex-direction:column;align-items:stretch;gap:16px;}
+      .kpi-strip {justify-content:space-around;}
+      .kpi-cell {flex:1;}
+      .toolbar-row {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));}
+      .toolbar-left,.toolbar-right {display:contents;}
+      .search-box {grid-column:1/5;}
+      #btn-force-sync {grid-column:5;grid-row:1;justify-content:center;padding-inline:4px;}
+      .dd-btn {width:100%;justify-content:center;}
+      .dd-panel.cat-panel {left:-90px;}
+      #dd-more-panel {left:50%;transform:translateX(-50%);animation:none;}
+      #dd-display-panel {right:0;left:auto;}
+      .spec-board-head { display:none; }
+      .spec-row {grid-template-columns:minmax(0,1fr);gap:8px;padding:14px;}
+      .spec-go {text-align:left;}
+      .wall-grid {grid-template-columns:minmax(0,1fr);}
     }
-
-    @media (max-width: 960px) {
-      .toolbar-row { flex-wrap: wrap; }
-      .toolbar-right { margin-left: auto; }
+    @media(max-width:640px) {
+      .wrap,body.embed-mode .wrap {padding:16px 12px 50px;}
+      .topbar-inner {height:48px;padding:0 10px;}
+      .top-brand {font-size:13px;gap:5px;}
+      .top-brand small {display:none;}
+      .seg button {padding:5px 7px;}
+      .page-head {gap:13px;margin-bottom:14px;}
+      .kicker-row h1 {font-size:21px;}
+      .ver-pill {font-size:11px;}
+      .kicker {font-size:11px;gap:6px;margin-top:6px;}
+      .kpi-cell {padding:0 3px;gap:1px;min-width:0;}
+      .kpi-val {font-size:19px;}
+      .kpi-lbl {font-size:10.5px;}
+      .controls-shell {top:48px;padding:7px;margin:0 0 15px;}
+      .toolbar-row {gap:6px 4px;}
+      .search-box {grid-column:1/4;}
+      .search-input {font-size:14px; padding-left:26px;}
+      #btn-force-sync {grid-column:4/-1;font-size:12px;gap:5px;}
+      .dd-btn {font-size:12px;gap:3px;padding-inline:1px;min-height:34px;}
+      .dd-caret {width:10px;height:10px;}
+      .dd.open .dd-panel,#dd-more.open #dd-more-panel,#dd-display.open #dd-display-panel {
+        position:fixed; left:10px; right:10px; margin:auto; min-width:0!important; width:auto;
+        max-height:min(var(--room),64dvh);transform:none;animation:none;}
+      .dd-opt {padding:7px 5px;gap:5px;font-size:12px;}
+      .cat-section {margin-bottom:21px;}
+      .cat-title {font-size:17px;}
+      .cards-grid {gap:12px;}
+      .card {padding:14px 15px 12px;}
+      .model-heading img {width:72px;}
+      .model-heading {gap:10px;min-height:46px;}
+      .device-line {margin:10px 0;}
+      .device-switch button {line-height:30px; padding-inline:14px;}
+      .measures {gap:10px 8px;margin-bottom:11px;padding:10px 12px;}
+      .measures div:nth-child(even) {padding-left:10px;}
+      .card-end {padding-top:5px;}
+      .modal-bg {padding:9px;align-items:flex-end;}
+      .modal-card {max-height:94dvh;}
+      .modal-head {padding:12px 14px;}
+      .modal-head h3 {font-size:16px;}
+      .modal-body {padding:14px;gap:14px;}
+      .back-top {right:14px;bottom:14px;}
     }
-
-    @media (max-width: 640px) {
-      .wrap { padding: 12px 10px 44px; }
-      body.embed-mode .wrap { padding-top: 10px; }
-      .topbar-inner { padding: 0 12px; height: 48px; }
-      .top-brand { font-size: 13.5px; gap: 7px; }
-      .top-brand small { display: none; }
-
-      /* Compact Mobile Page Head (especially crisp inside iframe preview) */
-      .page-head { gap: 10px; padding-bottom: 12px; margin-bottom: 12px; }
-      .kicker-row { gap: 6px; margin-bottom: 4px; }
-      .kicker { font-size: 10px; letter-spacing: 0.08em; }
-      .ver-pill { font-size: 10.5px; padding: 1px 6px; }
-      .page-head h1 { font-size: 19px; line-height: 1.22; }
-      .page-sub { display: none; }
-      body.embed-mode .kicker-row { margin-bottom: 2px; }
-      body.embed-mode .page-head h1 { font-size: 17px; }
-
-      .kpi-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-      .kpi-cell { padding: 7px 4px; min-width: 0; align-items: center; text-align: center; }
-      .kpi-val { font-size: 15px; }
-      .kpi-lbl { font-size: 9.5px; }
-      .head-stamp { margin-top: 4px; font-size: 10.5px; }
-
-      /* Compact 2-Row Sticky Toolbar on Mobile */
-      .controls-shell {
-        top: 48px;
-        padding: 7px 8px;
-        margin-bottom: 14px;
-        border-radius: 8px;
-      }
-      body.embed-mode .controls-shell { top: 0; }
-      .toolbar-row { gap: 6px; }
-      .toolbar-left {
-        width: 100%;
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 6px;
-      }
-      .search-box {
-        grid-column: 1 / -1;
-        min-width: 0;
-        max-width: none;
-        width: 100%;
-      }
-      .search-input { padding: 6.5px 26px 6.5px 28px; font-size: 13px; }
-      .toolbar-left .dd { width: 100%; }
-      .toolbar-left .dd-btn {
-        width: 100%;
-        justify-content: space-between;
-        padding: 6px 7px;
-        font-size: 11.5px;
-      }
-      .toolbar-left .dd-btn .dd-val { max-width: none; flex: 1; text-align: left; }
-      .btn-reset-pill { grid-column: 1 / -1; justify-content: center; padding: 5px 8px; }
-      .toolbar-right {
-        width: 100%;
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: 6px;
-      }
-      .toolbar-right .btn-sync { justify-content: center; padding: 6px 10px; font-size: 12px; }
-      .toolbar-right .dd-btn { padding: 6px 10px; font-size: 12px; }
-
-      /* Full-Width Fixed Dropdown Panels on Mobile (Zero Horizontal Clipping inside iframe!) */
-      .dd.open .dd-panel,
-      .dd.align-right.open .dd-panel,
-      .dd.open .dd-panel.cat-panel {
-        position: fixed;
-        left: 10px;
-        right: 10px;
-        width: auto;
-        min-width: 0;
-        max-width: none;
-        max-height: 58vh;
-        overflow-y: auto;
-        z-index: 90;
-      }
-      .dd-checks.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 46vh; }
-      .dd-opt { padding: 6px 6px; font-size: 12px; gap: 6px; }
-
-      /* Mobile Cards & Sections */
-      .cat-section { margin-bottom: 20px; }
-      .cat-head { gap: 7px; padding-bottom: 7px; margin-bottom: 10px; }
-      .cat-title { font-size: 16.5px; }
-      .cat-sub { display: none; }
-      .cards-grid { gap: 11px; }
-      .card { padding: 13px 13px; gap: 10px; }
-      .card-top { gap: 8px; }
-      .card-thumb { width: 40px; height: 40px; border-radius: 7px; }
-      .card-title { font-size: 15.5px; }
-      .card-sub { font-size: 11.5px; }
-      .badge { font-size: 10px; padding: 2.5px 6px; }
-      .perf-strip { padding: 7px 9px; font-size: 12px; line-height: 1.48; gap: 4px; }
-      .perf-line { gap: 6px; }
-      .perf-text {
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-      }
-      .tri-box { padding: 8px 4px; }
-      .tri-val { font-size: 13px; letter-spacing: -0.03em; }
-      .tri-lbl { font-size: 10px; }
-      .card-foot { padding-top: 8px; font-size: 11px; flex-wrap: wrap; gap: 6px; }
-      .foot-hw { max-width: 100%; }
-      .foot-action { margin-left: auto; }
-
-      /* Mobile Detail Modal & Back-to-Top */
-      .modal-bg { padding: 10px; align-items: flex-end; }
-      .modal-card { max-height: 90dvh; border-radius: 14px; }
-      .modal-head { padding: 13px 16px; }
-      .modal-head h3 { font-size: 16px; }
-      .modal-body { padding: 14px 16px 20px; gap: 13px; }
-      .modal-body .perf-text { display: block; -webkit-line-clamp: unset; overflow: visible; }
-      .back-top { right: 12px; bottom: 16px; width: 38px; height: 38px; border-radius: 10px; }
+    @media(max-width:370px) { .kpi-lbl {font-size:9px;} .dd-caret {display:none;} .dd-checks.two-col {grid-template-columns:1fr;} }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after {animation:none!important; transition:none!important;scroll-behavior:auto!important;} }
+    .embed-mode:not(.screenshot-mode) .ver-pill {display:none;}
+    .card-end {border-top:1px solid var(--line); padding-top:10px;}
+    .facts.resources {margin-bottom:12px;}
+    .detail-link {font-family:inherit;}
+    .facts {font-variant-numeric:tabular-nums;}
+    .dd-btn.has-filter .dd-val {font-weight:700;}
+    .dd-panel {overscroll-behavior:contain;}
+    .sync-popup {max-height:calc(100dvh - 32px);overflow-y:auto;}
+    @media(max-width:520px) {
+      .sync-pop-item-name {white-space:normal;overflow-wrap:anywhere;line-height:1.4;}
+      .sync-pop-item .badge {display:none;}
+      .sync-pop-head {gap:7px;flex-wrap:wrap;position:relative;}
+      .sync-pop-sub {font-family:inherit;}
+      .sync-pop-title-row {padding-right:70px;}
+      .sync-pop-ctrl {position:absolute;right:0;top:-4px;}
+      .sync-pop-inner {padding:12px;}
     }
-
+    .shot-float {max-width:calc(100% - 24px);flex-wrap:wrap;border-radius:17px;justify-content:center;}
+    .shot-float button {white-space:nowrap;}
+    .screenshot-mode .btn-reset-pill {display:none;}
+    @media(min-width:931px) {
+      #dd-display-panel,#dd-more-panel,#dd-cat-panel {left:auto;right:0;}
+    }
+    @media(max-width:640px) {
+      .kicker {font-size:clamp(10px,2.9vw,12px);}
+      .shot-float {right:12px;bottom:12px;}
+      #shot-label {display:none;}
+      .shot-float button {font-size:11px; padding:6px;}
+    }
     @media print {
       .topbar, .controls-shell, .update-banner, .shot-float, .sync-popup, .toast, .back-top { display: none !important; }
       body { background: #ffffff; background-image: none; }
@@ -1970,15 +1630,12 @@
     <!-- Editorial Page Header -->
     <section class="page-head" id="hero">
       <div>
-        <div class="kicker-row">
-          <span class="kicker"><span class="live-dot"></span><span id="hero-badge-text">AI POD MODEL STORE · OFFICIAL CATALOG</span></span>
-          <span class="ver-pill num" id="meta-version">v--</span>
-          <span class="filter-tag" id="hero-filter-label"></span>
+        <div class="kicker-row"><h1 id="hero-title">AI 模型广场</h1><span class="ver-pill" id="meta-version"></span></div>
+        <div class="kicker">
+          <span class="live-dot"></span><span id="meta-stamp"></span>
+          <span id="update-banner" class="update-banner"></span>
         </div>
-        <h1 id="hero-title">懒猫 AI Pod 模型广场 · 实测支持一览</h1>
-        <p class="page-sub" id="hero-sub">涵盖大语言模型、视频/图像生成、实时语音、文档 OCR 与多模态检索，本地一键部署，点击任意卡片查看完整硬件与实测参数。</p>
       </div>
-
       <div>
         <div class="kpi-strip">
           <div class="kpi-cell">
@@ -2002,11 +1659,11 @@
             <span class="kpi-lbl" id="lbl-stat-multi">多机集群</span>
           </div>
         </div>
-        <div class="head-stamp num" id="meta-stamp">--</div>
+
       </div>
     </section>
 
-    <section class="update-banner" id="update-banner"></section>
+
 
     <!-- Sticky Compact 1-Row Filter & Action Bar -->
     <section class="controls-shell" id="controls-shell">
@@ -2061,6 +1718,14 @@
             </div>
           </div>
 
+          <div class="dd" id="dd-more">
+            <button class="dd-btn" id="dd-more-btn" type="button" aria-expanded="false">
+              <span id="more-label" class="dd-val"></span>
+              <svg class="dd-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="dd-more-panel" class="dd-panel"></div>
+          </div>
+
           <!-- Display (View + Scale) Dropdown -->
           <div class="dd" id="dd-display">
             <button type="button" class="dd-btn" id="dd-display-btn" aria-expanded="false">
@@ -2087,7 +1752,7 @@
             </div>
           </div>
 
-          <button type="button" class="btn-reset-pill" id="btn-reset-filters">重置</button>
+
         </div>
 
         <div class="toolbar-right">
@@ -2115,12 +1780,16 @@
       </div>
     </section>
 
+    <div class="filter-summary">
+      <span id="hero-filter-label" class="filter-tag"></span>
+      <button type="button" class="btn-reset-pill" id="btn-reset-filters">重置</button>
+    </div>
     <div id="content">
       <div class="empty-state" id="loading-msg">正在加载模型广场数据…</div>
     </div>
 
     <footer class="footnote">
-      <div id="footer-source">懒猫微服 · AI Pod 模型广场 · 每 30 分钟自动检测同步</div>
+      <div id="footer-source">懒猫微服 · AI Pod 模型广场 · 每分钟检查更新</div>
       <div class="num" id="footer-stamp">--</div>
     </footer>
   </main>
@@ -2194,20 +1863,20 @@
       const I18N = {
         zh: {
           docTitle: '懒猫 AI Pod 模型广场 · 支持模型一览',
-          topBrand: '懒猫微服 · 返回资料中心',
+          topBrand: '懒猫微服',
           vCards: '评测卡片',
           vList: '规格表',
           vWall: '总览墙',
           sNormal: '标准',
           sLarge: '大字',
           sXlarge: '特大',
-          btnForceSync: '强制拉取更新',
+          btnForceSync: '强制更新',
           btnSyncing: '拉取中…',
           btnChangelog: '更新记录',
           btnCopy: '复制清单',
           btnShot: '截图模式',
           syncNoneTitle: '暂无更新数据',
-          syncNoneSub: (ver, cnt, appUpd, syncedAt) => `当前已是线上最新 · AI Pod v${ver}（发布 ${(appUpd || '').slice(5, 16)}）· ${cnt} 款模型 · 同步 ${(syncedAt || '').slice(5, 16)}`,
+          syncNoneSub: (ver, cnt, appUpd, syncedAt) => `网站版本 v${ver} · ${cnt} 款模型 · 同步于 ${syncedAt.slice(5,16)}，本机每分钟检查一次`,
           syncUpdatedTitle: '已拉取最新模型数据',
           syncUpdatedSub: (ver, cnt, appUpd, syncedAt) => `AI Pod v${ver}（发布 ${(appUpd || '').slice(5, 16)}）· 共 ${cnt} 款模型 · 同步 ${(syncedAt || '').slice(5, 16)}`,
           syncErrTitle: '拉取更新失败',
@@ -2219,20 +1888,18 @@
           syncCountRem: (n) => `−${n} 下线`,
           syncCountTotal: (n) => `共 ${n} 款`,
           syncMore: (n) => `另有 ${n} 项变动，可点击「更新记录」查看详情`,
-          heroBadge: 'AI POD MODEL STORE · 每 5 分钟自动同步',
-          heroTitle: '懒猫 AI Pod 模型广场 · 实测支持一览',
-          heroSub: '涵盖大语言模型、视频/图像生成、实时语音、文档 OCR 与多模态检索，本地一键部署，点击任意卡片查看完整硬件与实测参数。',
-          statVisible: '展示模型',
-          statCats: '能力分类',
-          statThor: 'AGX Thor',
-          statOrin: 'AGX Orin',
-          statMulti: '多机集群',
-          stampText: (appUpd, syncAt) => `源端发布 ${appUpd.slice(0, 16)} · 同步 ${syncAt.slice(0, 16)}`,
-          searchPh: '搜索模型：DeepSeek / Qwen / 视频 / Orin / TP4…',
+          heroTitle: 'AI 模型广场',
+          statVisible: '模型',
+          statCats: '分类',
+          statThor: 'X5 · Thor',
+          statOrin: 'X3 · Orin',
+          statMulti: '多机',
+          stampText: (appUpd, syncAt) => `应用更新 ${appUpd.slice(5, 16)} · 网站同步 ${syncAt.slice(5,16)}`,
+          searchPh: '搜索模型、精度、能力…',
           hwAll: '全部',
-          hwThorSingle: 'Thor 单机',
-          hwThorMulti: 'Thor 多机',
-          hwOrin: 'AGX Orin',
+          hwThorSingle: 'X5 单机 · Thor',
+
+          hwOrin: 'X3 · Orin',
           ddHwPrefix: '硬件',
           ddHwTitle: '硬件平台（可多选）',
           ddCatPrefix: '分类',
@@ -2257,25 +1924,10 @@
           specColHw: '硬件与资源需求',
           specColPerf: '实测表现与能力说明',
           specColAct: '详情',
-          lblDecode: '单流解码',
-          lblPrefill: 'Prefill 预填充',
-          lblConc: '多并发吞吐',
-          lblTtft: 'TTFT 首字延迟',
-          lblSpeed: 'Thor 实测速度',
-          lblPerf: '核心性能',
-          lblVram: 'Thor 显存需求',
-          lblRam: '内存需求',
-          lblVramPerNode: '单台显存门槛',
-          lblDisk: '磁盘空间',
-          lblDiskPerNode: '单台磁盘空间',
-          lblOrinSpeed: 'Orin 实测',
-          lblDeploy: '部署方式',
-          valOneClick: '本地一键部署',
-          speedupTag: (x) => `Thor 快 ${x}×`,
           detailHwSec: '支持硬件与资源门槛',
           detailPerfSec: '官方实测数据',
           emptyMsg: '没有找到匹配的模型，请调整关键词或筛选条件。',
-          footerSource: '懒猫微服 · AI Pod 模型广场（源端每 5 分钟自动检测同步，实际性能以设备部署后实测为准）',
+          footerSource: '懒猫微服 · 本机每分钟检查更新，强制更新读取最新已发布数据',
           shotLabel: '客户截图模式',
           shotView: '切换视图',
           shotScale: '切换字号',
@@ -2297,7 +1949,7 @@
         },
         en: {
           docTitle: 'LCMD AI Pod Model Store · Supported Models',
-          topBrand: 'LCMD · Back to Portal',
+          topBrand: 'LCMD',
           vCards: 'Cards',
           vList: 'Spec Table',
           vWall: 'Overview',
@@ -2310,7 +1962,7 @@
           btnCopy: 'Copy List',
           btnShot: 'Screenshot',
           syncNoneTitle: 'No Updates Available',
-          syncNoneSub: (ver, cnt, appUpd, syncedAt) => `Up to date · AI Pod v${ver} (Rel ${(appUpd || '').slice(5, 16)}) · ${cnt} models · Synced ${(syncedAt || '').slice(5, 16)}`,
+          syncNoneSub: (ver, cnt, appUpd, syncedAt) => `Published v${ver} · ${cnt} models · Synced ${syncedAt.slice(5,16)} · Checked every minute`,
           syncUpdatedTitle: 'Latest Model Data Loaded',
           syncUpdatedSub: (ver, cnt, appUpd, syncedAt) => `AI Pod v${ver} (Rel ${(appUpd || '').slice(5, 16)}) · ${cnt} models · Synced ${(syncedAt || '').slice(5, 16)}`,
           syncErrTitle: 'Failed to Refresh Data',
@@ -2322,20 +1974,18 @@
           syncCountRem: (n) => `−${n} Removed`,
           syncCountTotal: (n) => `${n} Total`,
           syncMore: (n) => `+${n} more changes · open Changelog for details`,
-          heroBadge: 'AI POD MODEL STORE · AUTO-SYNCED EVERY 5M',
-          heroTitle: 'LCMD AI Pod Model Store · Benchmark Catalog',
-          heroSub: 'LLMs, video & image generation, real-time speech, OCR, and multimodal retrieval — locally deployable in one click. Click any card for full specs.',
+          heroTitle: 'AI Model Store',
           statVisible: 'Models',
           statCats: 'Categories',
-          statThor: 'AGX Thor',
-          statOrin: 'AGX Orin',
-          statMulti: 'Multi-Node',
-          stampText: (appUpd, syncAt) => `Release ${appUpd.slice(0, 16)} · Synced ${syncAt.slice(0, 16)}`,
-          searchPh: 'Search: DeepSeek / Qwen / Video / Orin / TP4…',
+          statThor: 'X5 · Thor',
+          statOrin: 'X3 · Orin',
+          statMulti: 'Cluster',
+          stampText: (appUpd, syncAt) => `App ${appUpd.slice(5,16)} · Published ${syncAt.slice(5,16)}`,
+          searchPh: 'Model, precision, capability…',
           hwAll: 'All',
-          hwThorSingle: 'Thor 1×',
+          hwThorSingle: 'X5 · Thor',
           hwThorMulti: 'Thor Multi',
-          hwOrin: 'AGX Orin',
+          hwOrin: 'X3 · Orin',
           ddHwPrefix: 'HW',
           ddHwTitle: 'Hardware (Multi-Select)',
           ddCatPrefix: 'Category',
@@ -2360,25 +2010,10 @@
           specColHw: 'Hardware & Footprint',
           specColPerf: 'Measured Performance & Capabilities',
           specColAct: 'Specs',
-          lblDecode: 'Single-Stream',
-          lblPrefill: 'Prefill Speed',
-          lblConc: 'Multi-Concurrency',
-          lblTtft: 'TTFT Latency',
-          lblSpeed: 'Thor Measured',
-          lblPerf: 'Throughput',
-          lblVram: 'Thor VRAM',
-          lblRam: 'RAM Needed',
-          lblVramPerNode: 'VRAM / Node',
-          lblDisk: 'Disk Space',
-          lblDiskPerNode: 'Disk / Node',
-          lblOrinSpeed: 'Orin Measured',
-          lblDeploy: 'Deployment',
-          valOneClick: 'One-Click Local',
-          speedupTag: (x) => `Thor ${x}× Faster`,
           detailHwSec: 'Supported Hardware & Requirements',
           detailPerfSec: 'Measured Performance',
           emptyMsg: 'No models match your current filter. Try adjusting keywords or hardware.',
-          footerSource: 'LCMD · AI Pod Model Store (Auto-synced every 5 min; actual throughput subject to on-device test)',
+          footerSource: 'LCMD · Checked every minute. Force Refresh loads the latest published data.',
           shotLabel: 'Screenshot Mode',
           shotView: 'View',
           shotScale: 'Scale',
@@ -2421,13 +2056,17 @@
         theme: urlParams.get('theme') || localStorage.getItem('lcmd-theme') || 'light',
         categories: new Set(),
         hws: new Set(),
+        platforms: new Map(),
+        abilities: new Set(),
+        sizes: new Set(),
+        sort: 0,
         query: '',
         screenshotMode: false,
         syncing: false,
       };
 
       const isOrinOnly = () => state.hws.size === 1 && state.hws.has('orin');
-      const isThorOnly = () => state.hws.size > 0 && !state.hws.has('orin');
+
 
       const $ = (sel) => document.querySelector(sel);
       const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -2452,18 +2091,9 @@
 
       function formatGiB(v) {
         if (typeof v !== 'number' || Number.isNaN(v)) return '--';
-        if (v < 0.1) return Math.round(v * 1024) + 'M';
-        const rounded = Math.round(v * 10) / 10;
+        if (v < 0.1) return Math.floor(v * 1024) + 'M';
+        const rounded = Math.floor(v * 10) / 10;
         return (Number.isInteger(rounded) ? rounded : rounded.toFixed(1)) + 'G';
-      }
-
-      function fmtCompactNum(n) {
-        if (!Number.isFinite(n)) return '--';
-        if (n >= 10000) return Math.round(n).toLocaleString('en-US');
-        if (n >= 1000) return Math.round(n).toLocaleString('en-US');
-        if (n >= 100) return n.toFixed(1).replace(/\.0$/, '');
-        if (n >= 10) return n.toFixed(1).replace(/\.0$/, '');
-        return n.toFixed(2).replace(/0$/, '').replace(/\.$/, '');
       }
 
       function modelTitle(m) { return isEn() ? (m.titleEn || m.title) : m.title; }
@@ -2473,289 +2103,74 @@
       function modelCatLabel(m) { return isEn() ? (m.categoryShortEn || m.categoryEn || m.categoryZh) : m.categoryZh; }
 
       // ==================== Intelligent Metric & Benchmark Parser ====================
-      function splitHwDesc(rawText) {
-        const clean = String(rawText || '').trim();
-        const lines = clean.split(/\n+/).map((s) => s.trim()).filter(Boolean);
-        let thorLine = '';
-        let orinLine = '';
-        const otherLines = [];
+      const local = v => (typeof v === 'string' ? v : v?.[state.lang]) || '';
+      const platformKey = h => h.device === 'thor' ? 'x5' : 'x3';
+      const platformName = (m,k) => k === 'x3' ? 'X3' : m.deviceCount > 1 ? 'X5 TP' + m.deviceCount : 'X5';
+      const hwFor = (m,k) => m.hardware.find(h => platformKey(h) === k);
+      const renderShortHw = m => m.meta;
+      function selectPlatform(m) {
+        if (state.platforms.has(m.id) && m.benchmarks?.[state.platforms.get(m.id)]) return state.platforms.get(m.id);
+        if (isOrinOnly() && m.benchmarks?.x3) return 'x3';
 
-        for (const ln of lines) {
-          if (/^(?:AGX\s+)?Thor(?:\s+T\d+)?[：:]/i.test(ln)) {
-            thorLine = ln.replace(/^(?:AGX\s+)?Thor(?:\s+T\d+)?[：:]\s*/i, '').trim();
-          } else if (/^(?:AGX\s+)?Orin[：:]/i.test(ln)) {
-            orinLine = ln.replace(/^(?:AGX\s+)?Orin[：:]\s*/i, '').trim();
-          } else {
-            otherLines.push(ln);
-          }
-        }
-        return { thorLine, orinLine, otherText: otherLines.join(' · ') };
+        return m.benchmarks?.x5 ? 'x5' : 'x3';
       }
-
       function extractContextBadge(m) {
-        const text = `${m.description || ''} ${m.descriptionEn || ''}`;
-        const hit = text.match(/(\d+(?:\.\d+)?[KM])\s*(?:上下文|context)/i);
-        if (hit) return `${hit[1].toUpperCase()} CTX`;
-        const tok = text.match(/\b(1048576|900000|262144|131072|32768|8192)\s*tokens\b/i);
-        if (tok) {
-          const v = Number(tok[1]);
-          if (v >= 1000000) return '1M CTX';
-          return `${Math.round(v / 1024)}K CTX`;
-        }
-        return '';
+        const ctx = m.benchmarks?.[selectPlatform(m)]?.context;
+        return ctx ? local(ctx) + ' CTX' : '';
       }
-
-      function extractNumber(str) {
-        if (!str) return null;
-        const n = parseFloat(String(str).replace(/,/g, ''));
-        return Number.isFinite(n) ? n : null;
+      function publicName(m) {
+        const name = modelTitle(m);
+        if (!m.capabilities?.some(c => c.id === 'uncensored')) return name;
+        return name.replace(/\s*(未审查版?|Uncensored)\s*/ig, ' ').trim().replace(/\(\s*\)/g, '').trim();
       }
-
-      function parseSpeedValMs(text) {
-        const mMs = text.match(/(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)*\s*ms\b/i);
-        if (mMs) return parseFloat(mMs[1]);
-        const mDur = text.match(/(?:耗时|完整生成|生图|转写|分离|译中文|短句|整句|短文|长文|首音|编辑|两页)[^\d]{0,14}(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)*\s*s\b/i);
-        if (mDur) return parseFloat(mDur[1]) * 1000;
-        const mSlashS = text.match(/(\d+(?:\.\d+)?)s\/\d+(?:\.\d+)?s/i);
-        if (mSlashS) return parseFloat(mSlashS[1]) * 1000;
-        const mPerImg = text.match(/(\d+(?:\.\d+)?)\s*s\/张/i);
-        if (mPerImg) return parseFloat(mPerImg[1]) * 1000;
-        return null;
+      function metrics(row) {
+        return '<dl class="measures">' + row.metrics.map(item =>
+          '<div><dt>' + esc(local(item.label)) + '</dt><dd>' + esc(local(item.value)) + '</dd></div>'
+        ).join('') + '</dl>';
       }
-
-      function extractTriMetrics(m) {
-        const L = t();
-        const zhDesc = m.description || '';
-        const { thorLine, orinLine, otherText } = splitHwDesc(zhDesc);
-        const primaryText = thorLine || otherText || zhDesc;
-
-        const thorHw = (m.hardware || []).find((h) => h.device === 'thor') || m.hardware?.[0] || null;
-        const orinHw = (m.hardware || []).find((h) => h.device === 'orin') || null;
-        const activeHw = isOrinOnly() && orinHw ? orinHw : thorHw || orinHw;
-
-        const vramVal = activeHw ? `${formatGiB(activeHw.memoryGiB)}` : renderShortHw(m);
-        const vramLbl = activeHw
-          ? activeHw.cpuOnly
-            ? L.lblRam
-            : activeHw.perDevice && m.deviceCount > 1
-              ? L.lblVramPerNode
-              : L.lblVram
-          : isEn() ? 'Supported HW' : '支持硬件';
-        const diskOp = activeHw?.diskLowerBound ? '≥' : '';
-        const diskVal = activeHw ? `${diskOp}${formatGiB(activeHw.diskGiB)}` : isEn() ? 'Modular' : '按需加载';
-        const diskLbl = activeHw
-          ? activeHw.perDevice && m.deviceCount > 1 ? L.lblDiskPerNode : L.lblDisk
-          : isEn() ? 'Model Assets' : '权重模式';
-
-        let speedup = '';
-
-        // 1. LLM Metrics Extraction
-        if (m.category === 'llm') {
-          const focusText = isOrinOnly() && orinLine ? orinLine : primaryText;
-
-          let decodeVal = '';
-          let decodeNum = null;
-          const mDec =
-            focusText.match(/(?:代码单流|单流)[^\d]{0,12}(?:\d+(?:\.\d+)?[–-])?(\d+(?:\.\d+)?)\s*TPS/i) ||
-            focusText.match(/(\d+(?:\.\d+)?)\s*TPS/i);
-          if (mDec) {
-            decodeNum = extractNumber(mDec[1]);
-            decodeVal = `${fmtCompactNum(decodeNum)} TPS`;
-          }
-
-          let prefillVal = '';
-          let prefillLbl = L.lblPrefill;
-          const mPre = focusText.match(/(\d+K(?:\/\d+K)?)?\s*Prefill[^\d]{0,10}(?:\d+(?:\.\d+)?\/)?(\d+(?:\.\d+)?)\s*TPS/i);
-          if (mPre) {
-            const pNum = extractNumber(mPre[2]);
-            prefillVal = `${fmtCompactNum(pNum)} TPS`;
-            if (mPre[1]) prefillLbl = `${mPre[1].split('/').pop()} Prefill`;
-          } else {
-            const mConc = focusText.match(/(\d+)\s*并发[^\d]{0,10}(?:\d+(?:\.\d+)?[–\/-])?(\d+(?:\.\d+)?)\s*TPS/i);
-            const mTtft = focusText.match(/TTFT[^\d]{0,8}(\d+(?:\.\d+)?)\s*(ms|s)/i);
-            if (mConc) {
-              prefillVal = `${fmtCompactNum(extractNumber(mConc[2]))} TPS`;
-              prefillLbl = isEn() ? `${mConc[1]}-Way TPS` : `${mConc[1]} 并发吞吐`;
-            } else if (mTtft) {
-              prefillVal = `${mTtft[1]}${mTtft[2]}`;
-              prefillLbl = L.lblTtft;
-            }
-          }
-
-          if (thorLine && orinLine && !isOrinOnly()) {
-            const tDec = thorLine.match(/(?:代码单流|单流)[^\d]{0,12}(?:\d+(?:\.\d+)?[–-])?(\d+(?:\.\d+)?)\s*TPS/i);
-            const oDec = orinLine.match(/(?:代码单流|单流)[^\d]{0,12}(?:\d+(?:\.\d+)?[–-])?(\d+(?:\.\d+)?)\s*TPS/i);
-            if (tDec && oDec) {
-              const r = parseFloat(tDec[1]) / parseFloat(oDec[1]);
-              if (r >= 1.35) speedup = L.speedupTag(r.toFixed(1));
-            }
-          }
-
-          if (decodeVal && prefillVal) {
-            return {
-              speedup,
-              boxes: [
-                { val: decodeVal, lbl: L.lblDecode, cls: 'primary' },
-                { val: prefillVal, lbl: prefillLbl, cls: '' },
-                { val: vramVal, lbl: vramLbl, cls: '' },
-              ],
-            };
-          }
-          if (decodeVal) {
-            return {
-              speedup,
-              boxes: [
-                { val: decodeVal, lbl: L.lblDecode, cls: 'primary' },
-                { val: vramVal, lbl: vramLbl, cls: '' },
-                { val: diskVal, lbl: diskLbl, cls: '' },
-              ],
-            };
-          }
-        }
-
-        // 2. Non-LLM Metrics Extraction
-        const focusText = isOrinOnly() && orinLine ? orinLine : primaryText;
-        let metric1Val = '';
-        let metric1Lbl = isOrinOnly() && orinLine ? L.lblOrinSpeed : L.lblSpeed;
-
-        const mRtf = focusText.match(/([\d,]+(?:\.\d+)?)\s*(?:倍实时|x\s*RT)/i);
-        const mRate = focusText.match(/(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)*\s*(张\/s|条\/s|req\/s|rps)/i);
-        const mImg = focusText.match(/(\d+(?:\.\d+)?)\s*s\/张/);
-        const mTps = focusText.match(/(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)*\s*TPS/i);
-        const mVidDur = m.category === 'video' && (
-          focusText.match(/(?:耗时|完整生成|20\s*步)\s*(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)?\s*s/i) ||
-          focusText.match(/(?:5s|5\.125s|1s)[^\d,;；，]{1,18}(?:480p|\d+[×x]\d+)(?:\/[^\s，,]+)?\s+(\d+(?:\.\d+)?)s/i)
-        );
-        const mDual = focusText.match(/双路吞吐\s*(\d+(?:\.\d+)?)x/i);
-        const mMs = focusText.match(/(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)*\s*ms\b/i);
-        const mSlashSec = focusText.match(/(\d+(?:\.\d+)?)s\/\d+(?:\.\d+)?s/i);
-        const mTimeS = focusText.match(/(?:耗时|完整生成|生图|转写|分离|译中文|音频|短图|短句|整句|短文|长文|单流|首音)[^\d]{0,14}(\d+(?:\.\d+)?)\s*s\b/);
-
-        if (mRtf) {
-          metric1Val = `${mRtf[1]}× RT`;
-          metric1Lbl = isEn() ? 'Realtime Factor' : '实时倍率';
-        } else if (mRate) {
-          const uRaw = mRate[2].toLowerCase();
-          const unit = uRaw === '张/s' ? (isEn() ? ' img/s' : ' 张/s') : (isEn() ? ' req/s' : ' 条/s');
-          metric1Val = `${mRate[1]}${unit}`;
-          metric1Lbl = L.lblPerf;
-        } else if (mImg) {
-          metric1Val = `${mImg[1]}s`;
-          metric1Lbl = isEn() ? 'Per Image' : '单张耗时';
-        } else if (mVidDur) {
-          metric1Val = `${mVidDur[1]}s`;
-          metric1Lbl = isEn() ? 'Video Gen' : '视频生成耗时';
-        } else if (mDual) {
-          metric1Val = `${mDual[1]}×`;
-          metric1Lbl = isEn() ? 'Dual Throughput' : '双路实时吞吐';
-        } else if (mTps) {
-          metric1Val = `${mTps[1]} TPS`;
-          metric1Lbl = L.lblPerf;
-        } else if (mMs) {
-          metric1Val = `${mMs[1]}ms`;
-          metric1Lbl = isEn() ? 'Latency' : '单次耗时';
-        } else if (mSlashSec) {
-          metric1Val = `${mSlashSec[1]}s`;
-          metric1Lbl = isEn() ? 'Elapsed Time' : '单次耗时';
-        } else if (mTimeS) {
-          metric1Val = `${mTimeS[1]}s`;
-          metric1Lbl = isEn() ? 'Elapsed Time' : '实测耗时';
-        } else {
-          metric1Val = L.valOneClick;
-          metric1Lbl = L.lblDeploy;
-        }
-
-        if (thorLine && orinLine && !isOrinOnly()) {
-          const tMs = parseSpeedValMs(thorLine);
-          const oMs = parseSpeedValMs(orinLine);
-          if (tMs && oMs && oMs / tMs >= 1.35) {
-            speedup = L.speedupTag((oMs / tMs).toFixed(1));
-          } else {
-            const tR = thorLine.match(/(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)*\s*(?:倍实时|张\/s|条\/s|TPS)/i);
-            const oR = orinLine.match(/(\d+(?:\.\d+)?)(?:\/\d+(?:\.\d+)?)*\s*(?:倍实时|张\/s|条\/s|TPS)/i);
-            if (tR && oR && parseFloat(tR[1]) / parseFloat(oR[1]) >= 1.35) {
-              speedup = L.speedupTag((parseFloat(tR[1]) / parseFloat(oR[1])).toFixed(1));
-            }
-          }
-        }
-
-        return {
-          speedup,
-          boxes: [
-            { val: metric1Val, lbl: metric1Lbl, cls: 'primary' },
-            { val: vramVal, lbl: vramLbl, cls: '' },
-            { val: diskVal, lbl: diskLbl, cls: '' },
-          ],
-        };
+      function specs(m, key) {
+        const row = m.benchmarks[key], h = hwFor(m,key);
+        const L = t(), per = h?.perDevice ? L.perNode : '';
+        const size = m.parameterSize ? '<span>' + esc(m.parameterSize) + '</span>' : '';
+        const context = row.context ? '<span>' + esc(local(row.context)) + ' ' + (isEn() ? 'CTX' : '上下文') + '</span>' : '';
+        const hw = h ? '<div class="facts resources"><span>' + (h.cpuOnly ? L.memRam : L.memVram) +
+          ' ≈ ' + formatGiB(h.memoryGiB) + per + '</span><span>' + L.disk + (h.diskLowerBound ? ' ≥ ' : ' ≈ ') +
+          formatGiB(h.diskGiB) + per + '</span></div>' : '';
+        return '<div class="facts">' + size + context + '<span class="quant">' + esc(local(row.quant)) + '</span></div>' + hw;
       }
-
-      function getActivePrecision(m) {
-        const p = m.precision;
-        if (!p) return '';
-        if (isOrinOnly() && p.orin) return p.orin;
-        if (isThorOnly() && p.thor) return p.thor;
-        return isEn() ? (p.en || p.zh || p.thor || p.orin || '') : (p.zh || p.thor || p.orin || '');
+      function modelCard(m, key = selectPlatform(m)) {
+        const row = m.benchmarks?.[key];
+        const deviceKeys = Object.keys(m.benchmarks || {});
+        const options = deviceKeys.length > 1 ? '<div class="device-switch" role="group" aria-label="' + (isEn()?'Hardware':'硬件') + '">' +
+          deviceKeys.map(k => '<button type="button" data-platform="' + k + '" aria-pressed="' + (k===key) + '">' + platformName(m,k) + '</button>').join('') +
+          '</div>' : '<span class="device-label">' + esc(platformName(m,key)) + '</span>';
+        const tags = (m.capabilities || []).filter(c=>['vision','uncensored','thinking','tools','creativeEdit'].includes(c.id))
+          .map(c=>'<span>' + esc(local(c)) + '</span>').join('');
+        return `
+          <div class="model-heading">
+            <img alt="" src="${esc(m.image)}" loading="lazy" width="84" height="52" />
+            <h3><button type="button" class="detail-link" aria-label="${esc(modelTitle(m))}">${esc(publicName(m))}</button></h3>
+          </div>
+          <div class="device-line">
+            ${options}
+            <span class="device-name">${key === 'x5' ? 'AGX Thor' : 'AGX Orin'}</span>
+            ${m.isNew ? '<span class="badge new">NEW</span>' : ''}
+          </div>
+          ${row ? metrics(row) + specs(m,key) : '<div class="facts">' + esc(modelDesc(m)) + '</div>'}
+          <div class="card-end"><div class="model-tags"><span>${esc(modelCatLabel(m))}</span>${tags}</div><span class="detail-arrow" aria-hidden="true">→</span></div>`;
       }
-
-      function renderHwBadges(m) {
-        const L = t();
-        const out = [];
-        if (m.devices.includes('thor')) {
-          if (m.deviceCount >= 4) out.push(`<span class="badge thor4">Thor ×${m.deviceCount}</span>`);
-          else if (m.deviceCount >= 2) out.push(`<span class="badge thor2">Thor ×${m.deviceCount}</span>`);
-          else out.push(`<span class="badge thor">Thor</span>`);
-        }
-        if (m.devices.includes('orin')) {
-          out.push(`<span class="badge orin">Orin</span>`);
-        }
-        const prec = getActivePrecision(m);
-        if (prec) out.push(`<span class="badge prec" title="${esc(L.precisionLbl)}: ${esc(prec)}">${esc(prec)}</span>`);
-        const ctx = extractContextBadge(m);
-        if (ctx) out.push(`<span class="badge ctx">${esc(ctx)}</span>`);
-        if (m.isNew) out.push(`<span class="badge new">${esc(L.newBadge)}</span>`);
-        return out.join('');
-      }
-
-      function renderPerfStrip(m) {
-        const text = modelDesc(m);
-        const { thorLine, orinLine, otherText } = splitHwDesc(text);
-        if (thorLine || orinLine) {
-          const rows = [];
-          if (thorLine && !isOrinOnly()) {
-            rows.push(`<div class="perf-line"><span class="perf-tag thor">THOR</span><span class="perf-text">${esc(thorLine)}</span></div>`);
-          }
-          if (orinLine) {
-            rows.push(`<div class="perf-line"><span class="perf-tag orin">ORIN</span><span class="perf-text ${isOrinOnly() ? '' : 'muted'}">${esc(orinLine)}</span></div>`);
-          }
-          if (otherText) {
-            rows.push(`<div class="perf-line"><span class="perf-text muted">${esc(otherText)}</span></div>`);
-          }
-          return `<div class="perf-strip">${rows.join('')}</div>`;
-        }
-        return `<div class="perf-strip"><div class="perf-line"><span class="perf-text">${esc(text)}</span></div></div>`;
-      }
-
-      function renderCompactFootHw(m) {
-        const L = t();
-        const list = m.hardware || [];
-        if (!list.length) return esc(m.meta || 'AGX');
-        return list
-          .map((h) => {
-            const dev = h.device === 'thor'
-              ? (h.perDevice && m.deviceCount > 1 ? `Thor×${m.deviceCount}` : 'Thor')
-              : 'Orin';
-            const per = h.perDevice && m.deviceCount > 1 ? L.perNode : '';
-            const diskOp = h.diskLowerBound ? '≥' : '';
-            return `${dev} ${formatGiB(h.memoryGiB)} / ${diskOp}${formatGiB(h.diskGiB)}${per}`;
-          })
-          .join('  ·  ');
-      }
-
-      function renderShortHw(m) {
-        const parts = [];
-        if (m.devices.includes('thor')) parts.push(m.deviceCount > 1 ? `Thor ×${m.deviceCount}` : 'Thor');
-        if (m.devices.includes('orin')) parts.push('Orin');
-        return parts.join(' / ') || m.meta || '';
+      function renderCardsView(groups) {
+        return groups.map(({cat, items}) => `
+          <section class="cat-section">
+            <div class="cat-head">
+              <span class="cat-bar bar-${CATEGORY_TONES[cat.key] || 'slate'}"></span>
+              <h2 class="cat-title">${esc(catName(cat))}</h2>
+              <span class="cat-count">${esc(t().unitCount(items.length))}</span>
+            </div>
+            <div class="cards-grid">${items.map(m =>
+              '<article class="card" data-mid="' + esc(m.id) + '">' + modelCard(m) + '</article>'
+            ).join('')}</div>
+          </section>`).join('');
       }
 
       function applyPreferences() {
@@ -2783,9 +2198,10 @@
         $('#btn-copy-list').textContent = L.btnCopy;
         $('#btn-screenshot').textContent = L.btnShot;
 
+        $('#btn-force-sync').title = isEn() ? 'Fetch the latest published data. The source is checked every minute.' : '读取网站和 GitHub 最新数据，本机每分钟检查一次源端';
         const viewLbl = state.view === 'list' ? L.vList : state.view === 'wall' ? L.vWall : L.vCards;
         const scaleLbl = state.scale === 'xlarge' ? L.sXlarge : state.scale === 'large' ? L.sLarge : L.sNormal;
-        $('#dd-display-label').textContent = `${viewLbl} · ${scaleLbl}`;
+        $('#dd-display-label').textContent = innerWidth <= 1080 ? (isEn() ? 'View' : '视图') : `${viewLbl} · ${scaleLbl}`;
         $('#dd-hw-title').textContent = L.ddHwTitle;
         $('#dd-cat-title').textContent = L.ddCatTitle;
         $('#dd-hw-clear').textContent = L.ddClearAll;
@@ -2797,9 +2213,7 @@
         $('#btn-back-top').title = L.backTopTitle;
         $('#btn-back-top').setAttribute('aria-label', L.backTopTitle);
 
-        $('#hero-badge-text').textContent = L.heroBadge;
         $('#hero-title').textContent = L.heroTitle;
-        $('#hero-sub').textContent = L.heroSub;
         $('#lbl-stat-visible').textContent = L.statVisible;
         $('#lbl-stat-cats').textContent = L.statCats;
         $('#lbl-stat-thor').textContent = L.statThor;
@@ -2821,7 +2235,7 @@
 
       function matchesSingleHw(m, hw) {
         if (hw === 'thor-single') return m.devices.includes('thor') && !m.isMultiNode;
-        if (hw === 'thor-multi') return m.devices.includes('thor') && m.isMultiNode;
+        if (hw === 'tp2' || hw === 'tp4') return m.devices.includes('thor') && m.deviceCount === Number(hw.slice(2));
         if (hw === 'orin') return m.devices.includes('orin');
         return true;
       }
@@ -2839,43 +2253,81 @@
         return state.data.models.filter((m) => !m.hidden);
       }
 
-      function getFilteredModels() {
-        const q = state.query.trim().toLowerCase();
-        return getBaseModels().filter((m) => {
-          if (state.categories.size > 0 && !state.categories.has(m.category)) return false;
-          if (!matchesHwSet(m, state.hws)) return false;
-          if (q) {
-            const hay = [
-              m.title,
-              m.titleEn,
-              m.categoryZh,
-              m.categoryEn,
-              m.meta,
-              m.description,
-              m.descriptionEn,
-              m.precision?.zh,
-              m.precision?.en,
-              m.precision?.thor,
-              m.precision?.orin,
-              m.badge,
-              ...(m.hardware || []).map((h) => h.device),
-            ]
-              .join(' ')
-              .toLowerCase();
-            if (!hay.includes(q)) return false;
-          }
-          return true;
+      const scales = [['small','≤ 4B',0,4],['mid','> 4–14B',4,14],['large','> 14–100B',14,100],['max','> 100B',100,Infinity]];
+      function sizeMatches(value, key) {
+        const [, , min,max] = scales.find(x=>x[0]===key);
+        const units = { M:0.001,B:1,T:1000 };
+        const number = part => {
+          const m = part.match(/([\d.]+)\s*([MBT])/i);
+          return m ? Number(m[1]) * units[m[2].toUpperCase()] : NaN;
+        };
+        return (value || '').split('/').some(item => {
+          const parts = item.split(/[–—]/).map(number);
+          return parts.at(-1)>min && parts[0]<=max;
         });
+      }
+      const sortNames = () => isEn() ? ['Default','Fastest single stream','Lowest TTFT','Least memory'] : ['默认顺序','单流最快','TTFT 最低','显存最小'];
+      function sortValue(m) {
+        const k = selectPlatform(m), row = m.benchmarks?.[k];
+        if (state.sort === 1) return row?.decodeTps == null ? Infinity : -row.decodeTps;
+        if (state.sort === 2) return row?.metrics.some(v=>v.key==='ttft') ? row.ttftMs ?? Infinity : Infinity;
+        return hwFor(m,k)?.memoryGiB ?? Infinity;
+      }
+      function matchesCriteria(m) {
+        if (state.sizes.size && ![...state.sizes].some(s=>sizeMatches(m.parameterSize,s))) return false;
+        if (![...state.abilities].every(id=>m.capabilities?.some(c=>c.id === id))) return false;
+        const terms = state.query.toLowerCase().normalize('NFKC').trim().split(/\s+/).filter(Boolean);
+        if (!terms.length) return true;
+        const hay = [m.title,m.titleEn,m.categoryZh,m.categoryEn,m.meta,m.parameterSize,m.description,m.descriptionEn,
+          m.devices.includes('thor')?'AGX Thor X5':'', m.devices.includes('orin')?'AGX Orin X3':'',
+          ...(m.capabilities||[]).flatMap(c=>[c.zh,c.en])].join(' ').toLowerCase().normalize('NFKC');
+        return terms.every(q=>hay.includes(q) || hay.replace(/\s/g,'').includes(q));
+      }
+      function getFilteredModels() {
+        const results = getBaseModels().filter(m =>
+          (!state.categories.size || state.categories.has(m.category)) && matchesHwSet(m, state.hws) && matchesCriteria(m));
+        if (state.sort && state.view !== 'wall') results.sort((a,b) => sortValue(a)-sortValue(b));
+        return results;
+      }
+      function moreFilters() {
+        const cap = new Map(getBaseModels().flatMap(m=>(m.capabilities || []).map(c=>[c.id,local(c)])));
+        const count = state.abilities.size + state.sizes.size + Number(!!state.sort);
+        $('#more-label').textContent = (isEn()?'Filters':'筛选') + (count && innerWidth>640 ? ' · '+count : '');
+        $('#dd-more-btn').classList.toggle('has-filter', !!count);
+        const checks = (name, defs) => '<div class="dd-checks two-col">' + defs.map(([k,v]) =>
+          '<label class="dd-opt"><input type="checkbox" data-pick="' + name + '" value="' + esc(k) + '" ' + (state[name].has(k)?'checked':'') + '>' + esc(v) + '</label>'
+        ).join('') + '</div>';
+        const panel = $('#dd-more-panel');
+        const y = panel.scrollTop;
+        panel.innerHTML = '<div class="dd-head"><span class="dd-head-title">' + (isEn()?'Sort by':'排序') +
+          '</span><button class="dd-link" type="button" id="more-clear">' + t().ddClearAll + '</button></div>' +
+          '<select id="sort-by" aria-label="' + (isEn()?'Sort by':'排序') + '">' + sortNames().map((v,i)=>'<option value="'+i+'" '+(i===state.sort?'selected':'')+'>'+v+'</option>').join('')+'</select>' +
+          '<div class="dd-head-title">' + (isEn()?'Parameters':'参数量') + '</div>' + checks('sizes',scales) +
+          '<div class="dd-head-title">' + (isEn()?'Capabilities · match all':'模型能力 · 同时满足') + '</div>' + checks('abilities', [...cap]);
+        panel.scrollTop = y;
+        $('#more-clear').onclick = () => { state.abilities.clear(); state.sizes.clear(); state.sort=0; render(); };
+        panel.onchange = e => {
+          const el=e.target, group=el.dataset.pick;
+          if (el.id==='sort-by') {
+            state.sort = Number(el.value);
+            if (state.sort && state.view==='wall') state.view='cards';
+          } else if (group) {
+            state[group][el.checked?'add':'delete'](el.value);
+          }
+          render();
+        };
+        return count;
       }
 
       function renderFilterDropdowns() {
         const L = t();
-        const allBase = getBaseModels();
+        const allBase = getBaseModels().filter(matchesCriteria);
 
         // 1. Hardware Multi-Select Options
         const hwDefs = [
           { key: 'thor-single', label: L.hwThorSingle, color: '#2563eb' },
-          { key: 'thor-multi', label: L.hwThorMulti, color: '#059669' },
+          { key: 'tp2', label: 'X5 TP2', color: '#059669' },
+          { key: 'tp4', label: 'X5 TP4', color: '#0284c7' },
           { key: 'orin', label: L.hwOrin, color: '#d97706' },
         ];
         const catFiltered = allBase.filter((m) => state.categories.size === 0 || state.categories.has(m.category));
@@ -2897,6 +2349,7 @@
         $$('#hw-options input[data-hw-opt]').forEach((inp) => {
           inp.addEventListener('change', () => {
             const k = inp.dataset.hwOpt;
+            state.platforms.clear();
             if (inp.checked) state.hws.add(k);
             else state.hws.delete(k);
             render();
@@ -2971,75 +2424,14 @@
           catBtn.classList.add('has-filter');
         }
 
-        const hasAnyFilter = state.hws.size > 0 || state.categories.size > 0 || Boolean(state.query.trim());
+        const short = window.innerWidth <= 1080;
+        if (short) {
+          $('#dd-hw-label').textContent = L.ddHwPrefix;
+          $('#dd-cat-label').textContent = L.ddCatPrefix;
+          $('#dd-display-label').textContent = isEn() ? 'View' : '视图';
+        }
+        const hasAnyFilter = moreFilters() || state.hws.size > 0 || state.categories.size > 0 || Boolean(state.query.trim());
         $('#btn-reset-filters').classList.toggle('show', hasAnyFilter);
-      }
-
-      function renderCardsView(groups) {
-        const L = t();
-        return groups
-          .map(({ cat, items }) => {
-            const tone = CATEGORY_TONES[cat.key] || 'slate';
-            const cardsHtml = items
-              .map((m) => {
-                const { boxes, speedup } = extractTriMetrics(m);
-                const subLine = `${modelCatLabel(m)}${m.meta ? ` · ${m.meta}` : ''}`;
-                const fitCls = m.imageFit === 'contain' ? 'contain' : '';
-                const mid = m.id || m.title;
-
-                return `
-                  <article class="card" data-mid="${esc(mid)}">
-                    <div class="card-top">
-                      <div class="card-id">
-                        ${m.image ? `<div class="card-thumb ${fitCls}"><img src="${esc(m.image)}" alt="${esc(modelTitle(m))}" loading="lazy" /></div>` : ''}
-                        <div class="card-titles">
-                          <h3 class="card-title">${esc(modelTitle(m))}</h3>
-                          <div class="card-sub" title="${esc(subLine)}">${esc(subLine)}</div>
-                        </div>
-                      </div>
-                      <div class="badges">${renderHwBadges(m)}</div>
-                    </div>
-
-                    ${renderPerfStrip(m)}
-
-                    <div class="tri-metrics">
-                      ${boxes
-                        .map(
-                          (b) => `
-                        <div class="tri-box ${b.cls}">
-                          <div class="tri-val num" title="${esc(b.val)}">${esc(b.val)}</div>
-                          <div class="tri-lbl">${esc(b.lbl)}</div>
-                        </div>
-                      `,
-                        )
-                        .join('')}
-                    </div>
-
-                    <div class="card-foot">
-                      <span class="foot-hw num" title="${renderCompactFootHw(m)}">${renderCompactFootHw(m)}</span>
-                      <span class="foot-action">
-                        ${speedup ? `<span class="speedup-tag">${esc(speedup)}</span>` : ''}
-                        <span>${esc(L.detailBtn)}</span>
-                      </span>
-                    </div>
-                  </article>
-                `;
-              })
-              .join('');
-
-            return `
-              <section class="cat-section">
-                <div class="cat-head">
-                  <span class="cat-bar bar-${tone}"></span>
-                  <h2 class="cat-title">${esc(catName(cat))}</h2>
-                  <span class="cat-sub">${esc(catSub(cat))}</span>
-                  <span class="cat-count">${esc(L.unitCount(items.length))}</span>
-                </div>
-                <div class="cards-grid">${cardsHtml}</div>
-              </section>
-            `;
-          })
-          .join('');
       }
 
       function renderListView(groups) {
@@ -3053,11 +2445,11 @@
                   .map((h) => {
                     const isThor = h.device === 'thor';
                     const cls = isThor ? (m.deviceCount >= 4 ? 'thor4' : m.deviceCount >= 2 ? 'thor2' : 'thor') : 'orin';
-                    const dev = isThor ? (h.perDevice && m.deviceCount > 1 ? `Thor ×${m.deviceCount}` : 'Thor') : 'Orin';
+                    const dev = platformName(m,platformKey(h));
                     const diskOp = h.diskLowerBound ? '≥' : '';
                     const per = h.perDevice && m.deviceCount > 1 ? L.perNode : '';
-                    const hPrec = isThor ? m.precision?.thor : m.precision?.orin;
-                    return `<div class="spec-hw-item num"><span class="badge ${cls}">${dev}</span>${hPrec ? `<span class="badge prec">${esc(hPrec)}</span>` : ''}<span>${formatGiB(h.memoryGiB)} · ${L.disk} ${diskOp}${formatGiB(h.diskGiB)}${per}</span></div>`;
+                    const hPrec = local(m.benchmarks?.[platformKey(h)]?.quant);
+                    return `<div class="spec-hw-item num"><span class="badge ${cls}">${dev}</span>${hPrec ? `<span class="badge prec">${esc(hPrec)}</span>` : ''}<span>${h.cpuOnly?L.memRam:L.memVram} ${formatGiB(h.memoryGiB)}${per} · ${L.disk} ${diskOp}${formatGiB(h.diskGiB)}${per}</span></div>`;
                   })
                   .join('');
 
@@ -3138,83 +2530,35 @@
       }
 
       function openDetailModal(modelId) {
-        const m = state.data?.models?.find((x) => (x.id || x.title) === modelId);
+        const m = state.data?.models.find(x => x.id === modelId);
         if (!m) return;
-        const L = t();
         $('#detail-title').textContent = modelTitle(m);
-
-        const hwCards = (m.hardware || [])
-          .map((h) => {
-            const isThor = h.device === 'thor';
-            const devName = isThor
-              ? (h.perDevice && m.deviceCount > 1 ? `AGX Thor ×${m.deviceCount}` : 'AGX Thor')
-              : 'AGX Orin';
-            const cls = isThor ? (m.deviceCount >= 4 ? 'thor4' : m.deviceCount >= 2 ? 'thor2' : 'thor') : 'orin';
-            const memLbl = h.cpuOnly ? L.memRam : L.memVram;
-            const per = h.perDevice && m.deviceCount > 1 ? L.perNode : '';
-            const diskOp = h.diskLowerBound ? '≥' : '≈';
-            const hPrec = isThor ? m.precision?.thor : m.precision?.orin;
-            return `
-              <div class="detail-hw-card">
-                <div class="detail-hw-head">
-                  <span>${esc(devName)}</span>
-                  <span style="display:inline-flex;gap:5px;align-items:center;">
-                    ${hPrec ? `<span class="badge prec">${esc(hPrec)}</span>` : ''}
-                    <span class="badge ${cls}">${isThor ? 'NVIDIA THOR' : 'NVIDIA ORIN'}</span>
-                  </span>
-                </div>
-                <div class="detail-hw-nums num">
-                  <span><b>${memLbl}:</b> ${formatGiB(h.memoryGiB)}${per}</span>
-                  <span><b>${L.disk}:</b> ${diskOp} ${formatGiB(h.diskGiB)}${per}</span>
-                </div>
-              </div>
-            `;
-          })
-          .join('');
-
-        const fitCls = m.imageFit === 'contain' ? 'contain' : '';
+        const panels = Object.keys(m.benchmarks || {}).map(k => `
+          <section class="comparison">
+            <h4>${platformName(m,k)} <span>${k === 'x5' ? 'AGX Thor' : 'AGX Orin'}</span></h4>
+            ${metrics(m.benchmarks[k])}${specs(m,k)}
+          </section>`).join('');
         $('#detail-body').innerHTML = `
-          ${m.image ? `<div class="detail-cover ${fitCls}"><img src="${esc(m.image)}" alt="${esc(modelTitle(m))}" /></div>` : ''}
-          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
-            <span class="badge ctx">${esc(modelCatLabel(m))}</span>
-            ${renderHwBadges(m)}
+          <div class="detail-intro">
+            <img src="${esc(m.image)}" alt="" />
+            <div>
+              <div class="detail-cat">${esc(modelCatLabel(m))}</div>
+              <div class="model-tags">${(m.capabilities || []).map(c=>'<span>'+esc(local(c))+'</span>').join('')}</div>
+            </div>
           </div>
-          <div>
-            <div class="detail-section-label">${esc(L.detailPerfSec)}</div>
-            ${renderPerfStrip(m)}
-          </div>
-          <div>
-            <div class="detail-section-label">${esc(L.detailHwSec)}</div>
-            <div class="detail-hw-grid">${hwCards}</div>
-          </div>
+          ${panels ? '<div class="compare-grid">' + panels + '</div>' : '<p>' + esc(modelDesc(m)) + '</p>'}
         `;
-
+        $('#detail-body').scrollTop = 0;
         $('#detail-modal').classList.add('open');
+        $('#btn-close-detail').focus({preventScroll:true});
       }
 
       function renderUpdateBanner() {
-        const L = t();
+        const latest = state.data?.changelog?.[0];
         const banner = $('#update-banner');
-        const logs = state.data?.changelog || [];
-        const latest = logs.find((x) => !x.initial);
-        if (!latest) {
-          banner.style.display = 'none';
-          return;
-        }
-        const parts = [];
-        if (latest.prevAppVersion && latest.prevAppVersion !== latest.appVersion) {
-          parts.push(L.verUpgrade(latest.prevAppVersion, latest.appVersion));
-        }
-        if (latest.added?.length) parts.push(`${L.addedPrefix(latest.added.length)}${latest.added.map((x) => x.title).join(', ')}`);
-        if (latest.updated?.length) parts.push(`${L.updatedPrefix(latest.updated.length)}${latest.updated.map((x) => x.title).join(', ')}`);
-        if (latest.removed?.length) parts.push(`${L.removedPrefix(latest.removed.length)}${latest.removed.map((x) => x.title).join(', ')}`);
-
-        banner.style.display = 'flex';
-        banner.innerHTML = `
-          <div><strong>${esc(L.latestChange)} (${esc(latest.ts)}):</strong> ${esc(parts.join(' · '))}</div>
-          <button type="button" class="btn" id="banner-open-log">${esc(L.viewChangelog)}</button>
-        `;
-        $('#banner-open-log')?.addEventListener('click', openChangelog);
+        if (!latest) return;
+        banner.innerHTML = '<button type="button" class="dd-link">' + (isEn() ? 'Release notes' : '更新记录') + ' ↗</button>';
+        banner.firstChild.onclick = openChangelog;
       }
 
       function renderChangelogModal() {
@@ -3223,9 +2567,9 @@
         const html = logs
           .map((entry) => {
             const tags = [];
-            for (const x of entry.added || []) tags.push(`<span class="log-chip log-add">+ ${esc(x.title)}</span>`);
-            for (const x of entry.updated || []) tags.push(`<span class="log-chip log-upd">↻ ${esc(x.title)}</span>`);
-            for (const x of entry.removed || []) tags.push(`<span class="log-chip log-rem">− ${esc(x.title)}</span>`);
+            for (const x of entry.added || []) tags.push(`<span class="log-chip log-add">+ ${esc(isEn() ? (x.titleEn || x.title) : x.title)}</span>`);
+            for (const x of entry.updated || []) tags.push(`<span class="log-chip log-upd">↻ ${esc(isEn() ? (x.titleEn || x.title) : x.title)}</span>`);
+            for (const x of entry.removed || []) tags.push(`<span class="log-chip log-rem">− ${esc(isEn() ? (x.titleEn || x.title) : x.title)}</span>`);
             return `
               <div class="log-entry">
                 <div class="log-top">
@@ -3251,7 +2595,16 @@
 
       function bindDetailClicks() {
         $$('#content [data-mid]').forEach((el) => {
-          el.addEventListener('click', () => openDetailModal(el.dataset.mid));
+          el.addEventListener('click', event => {
+            const tab = event.target.closest('[data-platform]');
+            if (!tab) return openDetailModal(el.dataset.mid);
+            const model = state.data.models.find(m=>m.id===el.dataset.mid);
+            const key = tab.dataset.platform;
+            state.platforms.set(model.id,key);
+            if (state.sort) { render(); return; }
+            el.innerHTML = modelCard(model,key);
+            el.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
+          });
         });
       }
 
@@ -3261,6 +2614,13 @@
         applyPreferences();
 
         const d = state.data;
+        if (isEmbed && parent !== window && state.lastSummary !== d) {
+          state.lastSummary = d;
+          parent.postMessage({
+          type:'model-store:summary', appVersion:d.appVersion, syncedAt:d.syncedAt,
+          visibleCount:d.stats.visibleCount,categoryCount:d.stats.categoryCount
+        }, location.origin);
+        }
         $('#meta-version').textContent = `AI Pod v${d.appVersion}`;
         $('#meta-stamp').textContent = L.stampText(d.appUpdatedAt || '', d.syncedAt || '');
         $('#footer-stamp').textContent = `AI Pod v${d.appVersion} · ${d.syncedAt}`;
@@ -3278,7 +2638,8 @@
 
         const filterNotes = [];
         if (state.hws.has('thor-single')) filterNotes.push(L.hwThorSingle);
-        if (state.hws.has('thor-multi')) filterNotes.push(L.hwThorMulti);
+        if (state.hws.has('tp2')) filterNotes.push('X5 TP2');
+        if (state.hws.has('tp4')) filterNotes.push('X5 TP4');
         if (state.hws.has('orin')) filterNotes.push(L.hwOrin);
         if (state.categories.size > 0) {
           const names = Array.from(state.categories)
@@ -3288,6 +2649,10 @@
             });
           filterNotes.push(names.length <= 2 ? names.join(' / ') : L.selectedN(names.length));
         }
+        if (state.sort) filterNotes.push(sortNames()[state.sort]);
+        for (const [id,label] of scales) if (state.sizes.has(id)) filterNotes.push(label);
+        const abilities = d.models.flatMap(m => m.capabilities || []);
+        for (const id of state.abilities) filterNotes.push(local(abilities.find(c=>c.id===id)));
         if (state.query.trim()) filterNotes.push(`"${state.query.trim()}"`);
 
         const filterEl = $('#hero-filter-label');
@@ -3299,7 +2664,8 @@
           return;
         }
 
-        const groups = d.categories
+        const sortedLabel = sortNames()[state.sort];
+        const groups = state.sort && state.view !== 'wall' ? [{cat:{key:'sorted',zh:sortedLabel,en:sortedLabel},items:filtered}] : d.categories
           .map((cat) => ({ cat, items: filtered.filter((m) => m.category === cat.key) }))
           .filter((g) => g.items.length > 0);
 
@@ -3314,7 +2680,8 @@
         if (!state.data) return;
         const L = t();
         const filtered = getFilteredModels();
-        const groups = state.data.categories
+        const sortLabel = sortNames()[state.sort];
+        const groups = state.sort && state.view!=='wall' ? [{cat:{key:'sorted',zh:sortLabel,en:sortLabel},items:filtered}] : state.data.categories
           .map((cat) => ({ cat, items: filtered.filter((m) => m.category === cat.key) }))
           .filter((g) => g.items.length > 0);
 
@@ -3347,8 +2714,11 @@
         try {
           const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
           if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          state.data = await res.json();
-          render();
+          const initial = await res.json();
+          if (!state.data || compareDatasetFreshness(initial, state.data) >= 0) {
+            state.data = initial;
+            render();
+          }
         } catch (err) {
           $('#content').innerHTML = `<div class="empty-state">Failed to load model data: ${esc(err.message)}</div>`;
         }
@@ -3388,11 +2758,12 @@
           te: m.titleEn,
           d: m.description,
           de: m.descriptionEn,
-          p: m.precision?.zh || '',
+          p: m.precision, benchmarks:m.benchmarks, size:m.parameterSize, capabilities:m.capabilities,
+          devices:m.devices, badge:m.badge, meta:m.meta, isNew:m.isNew, cover:m.image?.split('/').pop(),
           h: Boolean(m.hidden),
           c: m.category,
           dc: m.deviceCount,
-          hw: (m.hardware || []).map((x) => `${x.device}:${x.memoryGiB}:${x.diskGiB}`),
+          hw: m.hardware,
         });
       }
 
@@ -3421,7 +2792,7 @@
         return { versionChanged, prevVersion: prev?.appVersion, nextVersion: next?.appVersion, added, updated, removed, hasChanges };
       }
 
-      async function fetchJsonNoCache(url, timeoutMs = 9000) {
+      async function fetchJsonNoCache(url, timeoutMs = 5500) {
         const ctrl = new AbortController();
         const timer = setTimeout(() => ctrl.abort(), timeoutMs);
         try {
@@ -3438,11 +2809,11 @@
       }
 
       async function fetchFromLatestCommitSha() {
-        const commit = await fetchJsonNoCache(GITHUB_COMMIT_API, 5000);
+        const commit = await fetchJsonNoCache(GITHUB_COMMIT_API, 3000);
         const sha = commit?.sha;
         if (!sha || !/^[0-9a-f]{40}$/i.test(sha)) throw new Error('No commit SHA');
         const rawBase = `https://raw.githubusercontent.com/${GITHUB_REPO}/${sha}/model-store/`;
-        const data = await fetchJsonNoCache(`${rawBase}data.json`, 8000);
+        const data = await fetchJsonNoCache(`${rawBase}data.json`, 4000);
         return { source: 'github-sha', rawBase, data };
       }
 
@@ -3496,7 +2867,7 @@
             ...diff.removed.map((m) => ({ kind: 'rem', tag: L.syncTagRem, cls: 'log-rem', m })),
           ];
 
-          const maxRows = 6;
+          const maxRows = innerWidth <= 520 ? 3 : 6;
           const visibleRows = rows.slice(0, maxRows);
           const extra = rows.length - visibleRows.length;
 
@@ -3554,7 +2925,7 @@
         let lastTs = performance.now();
 
         const tick = (now) => {
-          const dt = now - lastTs;
+          const dt = Math.max(0, now - lastTs);
           lastTs = now;
           if (!popupTimer.paused) {
             popupTimer.remaining = Math.max(0, popupTimer.remaining - dt);
@@ -3587,7 +2958,7 @@
         $('#lbl-force-sync').textContent = L.btnSyncing;
 
         try {
-          const isRemoteHost = /^https?:$/i.test(window.location.protocol) && !['localhost', '127.0.0.1'].includes(window.location.hostname);
+          const isRemoteHost = location.hostname === 'lcmdcloud.github.io';
           const tasks = [
             fetchJsonNoCache('./data.json').then((d) => ({ source: 'local', rawBase: '', data: d })),
           ];
@@ -3600,7 +2971,9 @@
           }
 
           const settled = await Promise.allSettled(tasks);
-          const okResults = settled.filter((r) => r.status === 'fulfilled' && r.value?.data?.models).map((r) => r.value);
+          const okResults = settled.filter(r => r.status === 'fulfilled' && Array.isArray(r.value?.data?.models)
+              && r.value.data.models.length > 0 && r.value.data.models.every(m => m.benchmarks && Array.isArray(m.hardware))
+              && r.value.data.stats?.visibleCount === r.value.data.models.length).map(r=>r.value);
           if (!okResults.length) {
             const firstErr = settled.find((r) => r.status === 'rejected')?.reason;
             throw new Error(firstErr?.message || 'Network error');
@@ -3613,10 +2986,16 @@
 
           const prevData = state.data;
           const isFresherOrEqual = !prevData || compareDatasetFreshness(nextData, prevData) >= 0;
-          const diff = isFresherOrEqual ? diffModelData(prevData, nextData) : { hasChanges: false, added: [], updated: [], removed: [] };
-          const activeData = isFresherOrEqual ? nextData : prevData;
+
+          if (!isFresherOrEqual) throw new Error(isEn() ? 'Sources returned older data. Kept this version.' : '数据源返回了较早版本，已保留当前版本。');
+          const diff = diffModelData(prevData, nextData);
+          const activeData = nextData;
           const visCount = (activeData.models || []).filter((m) => !m.hidden).length;
 
+          if (!diff.hasChanges && nextData.syncedTs > (prevData?.syncedTs || 0)) {
+            state.data = nextData;
+            render();
+          }
           if (!prevData || diff.hasChanges) {
             state.data = nextData;
             render();
@@ -3635,7 +3014,8 @@
           } else {
             showSyncPopup({
               type: 'none',
-              title: L.syncNoneTitle,
+              title: isRemoteHost && okResults.every(r => r.source==='local') ?
+              (isEn()?'Website checked · GitHub unavailable':'已检查网站，GitHub 暂时不可用') : L.syncNoneTitle,
               subtitle: L.syncNoneSub(activeData.appVersion, visCount, activeData.appUpdatedAt, activeData.syncedAt),
               durationMs: 5000,
             });
@@ -3674,14 +3054,12 @@
           dd.classList.toggle('open', willOpen);
           btn.setAttribute('aria-expanded', String(willOpen));
           const panel = dd.querySelector('.dd-panel');
-          if (panel) {
-            if (willOpen && window.innerWidth <= 640) {
-              const rect = btn.getBoundingClientRect();
-              const topPos = Math.min(rect.bottom + 6, Math.max(60, window.innerHeight - 280));
-              panel.style.top = `${topPos}px`;
-            } else {
-              panel.style.top = '';
-            }
+          if (panel && willOpen) {
+            const pos = btn.getBoundingClientRect();
+            const mobile = innerWidth <= 640;
+            const top = mobile ? Math.min(pos.bottom + 6, Math.max(8, innerHeight - 230)) : pos.bottom + 6;
+            panel.style.top = mobile ? top + 'px' : '';
+            panel.style.setProperty('--room', Math.max(80, innerHeight-top-12) + 'px');
           }
         });
       });
@@ -3691,9 +3069,12 @@
       });
 
       document.addEventListener('click', () => closeAllDropdowns());
+      matchMedia('(max-width: 1080px)').addEventListener('change', () => { closeAllDropdowns(); render(); });
+      matchMedia('(max-width: 640px)').addEventListener('change', () => closeAllDropdowns());
 
       $('#dd-hw-clear').addEventListener('click', () => {
         state.hws.clear();
+        state.platforms.clear();
         render();
       });
 
@@ -3705,6 +3086,10 @@
       $('#btn-reset-filters').addEventListener('click', () => {
         state.hws.clear();
         state.categories.clear();
+        state.abilities.clear();
+        state.sizes.clear();
+        state.sort = 0;
+        state.platforms.clear();
         state.query = '';
         $('#search-input').value = '';
         $('#search-clear').classList.remove('show');
@@ -3731,6 +3116,7 @@
       $$('[data-view]').forEach((btn) =>
         btn.addEventListener('click', () => {
           state.view = btn.dataset.view;
+          if (state.view === 'wall') state.sort = 0;
           localStorage.setItem('ms-view', state.view);
           render();
         }),
