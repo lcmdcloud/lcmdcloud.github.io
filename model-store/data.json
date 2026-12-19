@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.522",
-  "appUpdatedAt": "2026-12-19 15:09:28",
-  "syncedAt": "2026-12-19 15:28:56",
-  "syncedTs": 1797665336,
+  "appVersion": "2.3.523",
+  "appUpdatedAt": "2026-12-20 03:00:09",
+  "syncedAt": "2026-12-20 03:01:08",
+  "syncedTs": 1797706868,
   "stats": {
     "visibleCount": 83,
     "totalCount": 83,
@@ -11130,6 +11130,15 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-20 03:01:01",
+      "appVersion": "2.3.523",
+      "prevAppVersion": "2.3.522",
+      "totalVisible": 83,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "ts": "2026-12-19 15:28:47",
       "appVersion": "2.3.522",
       "prevAppVersion": "2.3.520",
@@ -12696,15 +12705,6 @@
           "categoryZh": "视频生成"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-01 18:53:01",
-      "appVersion": "2.3.447",
-      "prevAppVersion": "2.3.443",
-      "totalVisible": 66,
-      "added": [],
-      "updated": [],
       "removed": []
     }
   ]
