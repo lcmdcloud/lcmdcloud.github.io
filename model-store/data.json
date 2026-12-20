@@ -3,15 +3,15 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.525",
-  "appUpdatedAt": "2026-12-20 16:26:39",
-  "syncedAt": "2026-12-20 22:15:09",
-  "syncedTs": 1797776109,
+  "appVersion": "2.3.529",
+  "appUpdatedAt": "2026-12-21 03:00:30",
+  "syncedAt": "2026-12-21 03:01:10",
+  "syncedTs": 1797793270,
   "stats": {
-    "visibleCount": 83,
-    "totalCount": 83,
+    "visibleCount": 84,
+    "totalCount": 84,
     "categoryCount": 21,
-    "thorCount": 83,
+    "thorCount": 84,
     "orinCount": 68,
     "multiNodeCount": 13
   },
@@ -21,7 +21,7 @@
       "zh": "大语言模型",
       "en": "Large Language Models",
       "shortEn": "LLM",
-      "visibleCount": 27
+      "visibleCount": 28
     },
     {
       "key": "video",
@@ -709,7 +709,7 @@
                 "zh": "单流",
                 "en": "Single"
               },
-              "value": "61.3 TPS"
+              "value": "74.1 TPS"
             },
             {
               "key": "conc8",
@@ -717,7 +717,7 @@
                 "zh": "8并发",
                 "en": "8-Way"
               },
-              "value": "129.1 TPS"
+              "value": "130.0 TPS"
             },
             {
               "key": "prefill",
@@ -725,7 +725,7 @@
                 "zh": "Prefill",
                 "en": "Prefill"
               },
-              "value": "1228 TPS"
+              "value": "1940 TPS"
             },
             {
               "key": "ttft",
@@ -733,30 +733,40 @@
                 "zh": "TTFT",
                 "en": "TTFT"
               },
-              "value": "200 ms"
+              "value": "153 ms"
             }
           ],
-          "quant": "EXL3 4bpw",
+          "quant": "MXFP4 4.25bpw",
           "context": "1M",
-          "decodeTps": 61.27,
-          "ttftMs": 200
+          "decodeTps": 74.1,
+          "ttftMs": 153.3
         }
       },
       "parameterSize": "320B-A18B",
       "capabilities": [
         {
+          "id": "tools",
+          "zh": "工具调用",
+          "en": "Tool Calling"
+        },
+        {
           "id": "ctx1m",
           "zh": "1M+ 上下文",
           "en": "1M+ Context"
+        },
+        {
+          "id": "uncensored",
+          "zh": "未审查",
+          "en": "Uncensored"
         }
       ],
-      "description": "X5：单流 61.3 TPS · 8并发 129.1 TPS · Prefill 1228 TPS · TTFT 200 ms · 1M 上下文 · EXL3 4bpw",
-      "descriptionEn": "X5: Single 61.3 TPS · 8-Way 129.1 TPS · Prefill 1228 TPS · TTFT 200 ms · 1M context · EXL3 4bpw",
+      "description": "X5：单流 74.1 TPS · 8并发 130.0 TPS · Prefill 1940 TPS · TTFT 153 ms · 1M 上下文 · MXFP4 4.25bpw",
+      "descriptionEn": "X5: Single 74.1 TPS · 8-Way 130.0 TPS · Prefill 1940 TPS · TTFT 153 ms · 1M context · MXFP4 4.25bpw",
       "precision": {
-        "thor": "EXL3 4bpw",
+        "thor": "MXFP4 4.25bpw",
         "orin": "",
-        "zh": "EXL3 4bpw",
-        "en": "EXL3 4bpw"
+        "zh": "MXFP4 4.25bpw",
+        "en": "MXFP4 4.25bpw"
       },
       "badge": "",
       "imageFit": "cover",
@@ -799,7 +809,7 @@
                 "zh": "单流",
                 "en": "Single"
               },
-              "value": "125.6 TPS"
+              "value": "139.1 TPS"
             },
             {
               "key": "conc16",
@@ -807,7 +817,7 @@
                 "zh": "16并发",
                 "en": "16-Way"
               },
-              "value": "373.2 TPS"
+              "value": "413.2 TPS"
             },
             {
               "key": "prefill",
@@ -815,7 +825,7 @@
                 "zh": "Prefill",
                 "en": "Prefill"
               },
-              "value": "6075 TPS"
+              "value": "6328 TPS"
             },
             {
               "key": "ttft",
@@ -823,21 +833,21 @@
                 "zh": "TTFT",
                 "en": "TTFT"
               },
-              "value": "160 ms"
+              "value": "66.7 ms"
             }
           ],
-          "quant": "NVFP4",
+          "quant": "MXFP4 4.25bpw",
           "context": "1M",
-          "decodeTps": 125.6,
-          "ttftMs": 160
+          "decodeTps": 139.1,
+          "ttftMs": 66.7
         }
       },
       "parameterSize": "320B-A18B",
       "capabilities": [
         {
-          "id": "vision",
-          "zh": "多模态视觉",
-          "en": "Vision"
+          "id": "thinking",
+          "zh": "思维链",
+          "en": "Reasoning"
         },
         {
           "id": "tools",
@@ -848,15 +858,20 @@
           "id": "ctx1m",
           "zh": "1M+ 上下文",
           "en": "1M+ Context"
+        },
+        {
+          "id": "uncensored",
+          "zh": "未审查",
+          "en": "Uncensored"
         }
       ],
-      "description": "X5：单流 125.6 TPS · 16并发 373.2 TPS · Prefill 6075 TPS · TTFT 160 ms · 1M 上下文 · NVFP4",
-      "descriptionEn": "X5: Single 125.6 TPS · 16-Way 373.2 TPS · Prefill 6075 TPS · TTFT 160 ms · 1M context · NVFP4",
+      "description": "X5：单流 139.1 TPS · 16并发 413.2 TPS · Prefill 6328 TPS · TTFT 66.7 ms · 1M 上下文 · MXFP4 4.25bpw",
+      "descriptionEn": "X5: Single 139.1 TPS · 16-Way 413.2 TPS · Prefill 6328 TPS · TTFT 66.7 ms · 1M context · MXFP4 4.25bpw",
       "precision": {
-        "thor": "NVFP4",
+        "thor": "MXFP4 4.25bpw",
         "orin": "",
-        "zh": "NVFP4",
-        "en": "NVFP4"
+        "zh": "MXFP4 4.25bpw",
+        "en": "MXFP4 4.25bpw"
       },
       "badge": "",
       "imageFit": "cover",
@@ -866,7 +881,7 @@
         {
           "device": "thor",
           "memoryGiB": 108,
-          "diskGiB": 182.6,
+          "diskGiB": 41.28,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
@@ -1261,8 +1276,118 @@
       "isNew": true
     },
     {
-      "id": "m-6714f621",
+      "id": "m-bb9fce92",
       "order": 12,
+      "title": "Mistral 5 Nano 未审查版",
+      "titleEn": "Mistral 5 Nano Uncensored",
+      "category": "llm",
+      "categoryZh": "大语言模型",
+      "categoryEn": "Large Language Models",
+      "categoryShortEn": "LLM",
+      "meta": "X5",
+      "deviceCount": 1,
+      "devices": [
+        "thor"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "53.5 TPS"
+            },
+            {
+              "key": "conc8",
+              "label": {
+                "zh": "8并发",
+                "en": "8-Way"
+              },
+              "value": "138.2 TPS"
+            },
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "3988 TPS"
+            },
+            {
+              "key": "ttft",
+              "label": {
+                "zh": "TTFT",
+                "en": "TTFT"
+              },
+              "value": "470 ms"
+            }
+          ],
+          "quant": "MXFP4 + MXFP8 + DFlash2",
+          "context": "1M",
+          "decodeTps": 53.45,
+          "ttftMs": 469.7
+        }
+      },
+      "parameterSize": "95.2B-A6.7B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        },
+        {
+          "id": "thinking",
+          "zh": "思维链",
+          "en": "Reasoning"
+        },
+        {
+          "id": "tools",
+          "zh": "工具调用",
+          "en": "Tool Calling"
+        },
+        {
+          "id": "ctx1m",
+          "zh": "1M+ 上下文",
+          "en": "1M+ Context"
+        },
+        {
+          "id": "uncensored",
+          "zh": "未审查",
+          "en": "Uncensored"
+        }
+      ],
+      "description": "X5：单流 53.5 TPS · 8并发 138.2 TPS · Prefill 3988 TPS · TTFT 470 ms · 1M 上下文 · MXFP4 + MXFP8 + DFlash2",
+      "descriptionEn": "X5: Single 53.5 TPS · 8-Way 138.2 TPS · Prefill 3988 TPS · TTFT 470 ms · 1M context · MXFP4 + MXFP8 + DFlash2",
+      "precision": {
+        "thor": "MXFP4 + MXFP8 + DFlash2",
+        "orin": "",
+        "zh": "MXFP4 + MXFP8 + DFlash2",
+        "en": "MXFP4 + MXFP8 + DFlash2"
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/mistral-5-nano-uncensored-BGsaVKyR.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 75.8,
+          "diskGiB": 84.7,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-21 03:01:01",
+      "isNew": true
+    },
+    {
+      "id": "m-6714f621",
+      "order": 13,
       "title": "Inkling 2 Mini 未审查版",
       "titleEn": "Inkling 2 Mini Uncensored",
       "category": "llm",
@@ -1421,7 +1546,7 @@
     },
     {
       "id": "m-de555b14",
-      "order": 13,
+      "order": 14,
       "title": "Qwen 4 35B A3B",
       "titleEn": "Qwen 4 35B A3B",
       "category": "llm",
@@ -1570,7 +1695,7 @@
     },
     {
       "id": "m-db58a9e1",
-      "order": 14,
+      "order": 15,
       "title": "Qwen 4 35B A3B TP2",
       "titleEn": "Qwen 4 35B A3B TP2",
       "category": "llm",
@@ -1678,7 +1803,7 @@
     },
     {
       "id": "m-215120f9",
-      "order": 15,
+      "order": 16,
       "title": "Qwen3-30B-A3B-Instruct-2507-FP8",
       "titleEn": "Qwen3-30B-A3B-Instruct-2507-FP8",
       "category": "llm",
@@ -1820,7 +1945,7 @@
     },
     {
       "id": "m-f15b5a79",
-      "order": 16,
+      "order": 17,
       "title": "Qwen 3.8 27B 未审查版 DSpine",
       "titleEn": "Qwen 3.8 27B Uncensored DSpine",
       "category": "llm",
@@ -1959,7 +2084,7 @@
     },
     {
       "id": "m-3167b03a",
-      "order": 17,
+      "order": 18,
       "title": "Qwen 3.8 Flash Next",
       "titleEn": "Qwen 3.8 Flash Next",
       "category": "llm",
@@ -2098,7 +2223,7 @@
     },
     {
       "id": "m-3e412fb5",
-      "order": 18,
+      "order": 19,
       "title": "Qwen 3.8 Flash Next 未审查版",
       "titleEn": "Qwen 3.8 Flash Next Uncensored",
       "category": "llm",
@@ -2188,7 +2313,7 @@
     },
     {
       "id": "m-7349ccb7",
-      "order": 19,
+      "order": 20,
       "title": "Qwen 3.5 9B 未审查版",
       "titleEn": "Qwen 3.5 9B Uncensored",
       "category": "llm",
@@ -2342,7 +2467,7 @@
     },
     {
       "id": "m-663b5922",
-      "order": 20,
+      "order": 21,
       "title": "Dust Research v1 9B",
       "titleEn": "Dust Research v1 9B",
       "category": "llm",
@@ -2480,7 +2605,7 @@
     },
     {
       "id": "m-e9cf2067",
-      "order": 21,
+      "order": 22,
       "title": "Qwen 3.5 4B",
       "titleEn": "Qwen 3.5 4B",
       "category": "llm",
@@ -2622,7 +2747,7 @@
     },
     {
       "id": "m-962aeea6",
-      "order": 22,
+      "order": 23,
       "title": "Qwen3-VL",
       "titleEn": "Qwen3-VL",
       "category": "llm",
@@ -2760,7 +2885,7 @@
     },
     {
       "id": "m-71d58086",
-      "order": 23,
+      "order": 24,
       "title": "Flint",
       "titleEn": "Flint",
       "category": "llm",
@@ -2893,7 +3018,7 @@
     },
     {
       "id": "m-198f049f",
-      "order": 24,
+      "order": 25,
       "title": "LingSante 3.1 Air VL",
       "titleEn": "LingSante 3.1 Air VL",
       "category": "llm",
@@ -3039,7 +3164,7 @@
     },
     {
       "id": "m-b6643866",
-      "order": 25,
+      "order": 26,
       "title": "Gemma 4 31B IT Heretic",
       "titleEn": "Gemma 4 31B IT Heretic",
       "category": "llm",
@@ -3193,7 +3318,7 @@
     },
     {
       "id": "m-6a78f49d",
-      "order": 26,
+      "order": 27,
       "title": "Nemotron 3.5 Bolt E4B",
       "titleEn": "Nemotron 3.5 Bolt E4B",
       "category": "llm",
@@ -3337,7 +3462,7 @@
     },
     {
       "id": "m-da2872f8",
-      "order": 27,
+      "order": 28,
       "title": "MiniCPM5-2B",
       "titleEn": "MiniCPM5-2B",
       "category": "llm",
@@ -3473,7 +3598,7 @@
     },
     {
       "id": "m-c5499b25",
-      "order": 28,
+      "order": 29,
       "title": "MiniMax H3 Duo",
       "titleEn": "MiniMax H3 Duo",
       "category": "video",
@@ -3560,7 +3685,7 @@
     },
     {
       "id": "m-5fb6cf06",
-      "order": 29,
+      "order": 30,
       "title": "MiniMax H3",
       "titleEn": "MiniMax H3",
       "category": "video",
@@ -3699,7 +3824,7 @@
     },
     {
       "id": "m-9ae28a8b",
-      "order": 30,
+      "order": 31,
       "title": "MiniMax H3 Sol",
       "titleEn": "MiniMax H3 Sol",
       "category": "video",
@@ -3780,7 +3905,7 @@
     },
     {
       "id": "m-36e90f66",
-      "order": 31,
+      "order": 32,
       "title": "Pika H3 Flex Turbo",
       "titleEn": "Pika H3 Flex Turbo",
       "category": "video",
@@ -3919,7 +4044,7 @@
     },
     {
       "id": "m-97014364",
-      "order": 32,
+      "order": 33,
       "title": "ComfyUI 2",
       "titleEn": "ComfyUI 2",
       "category": "image",
@@ -4065,7 +4190,7 @@
     },
     {
       "id": "m-0836fc97",
-      "order": 33,
+      "order": 34,
       "title": "Ideogram 4.6 Dev",
       "titleEn": "Ideogram 4.6 Dev",
       "category": "image",
@@ -4204,7 +4329,7 @@
     },
     {
       "id": "m-2d7b0ec4",
-      "order": 34,
+      "order": 35,
       "title": "MiniMax-H3-Image",
       "titleEn": "MiniMax-H3-Image",
       "category": "image",
@@ -4346,7 +4471,7 @@
     },
     {
       "id": "m-131bc0c0",
-      "order": 35,
+      "order": 36,
       "title": "BEN3",
       "titleEn": "BEN3",
       "category": "image",
@@ -4482,7 +4607,7 @@
     },
     {
       "id": "m-40873021",
-      "order": 36,
+      "order": 37,
       "title": "Kandinsky ImageSR 2.0",
       "titleEn": "Kandinsky ImageSR 2.0",
       "category": "image",
@@ -4621,7 +4746,7 @@
     },
     {
       "id": "m-500a2f00",
-      "order": 37,
+      "order": 38,
       "title": "Nemotron-Labs-Image-30B-A3B",
       "titleEn": "Nemotron-Labs-Image-30B-A3B",
       "category": "image",
@@ -4750,7 +4875,7 @@
     },
     {
       "id": "m-8a5de8a1",
-      "order": 38,
+      "order": 39,
       "title": "Qwen Image 2.1 Turbo",
       "titleEn": "Qwen Image 2.1 Turbo",
       "category": "image",
@@ -4889,7 +5014,7 @@
     },
     {
       "id": "m-2435fce1",
-      "order": 39,
+      "order": 40,
       "title": "Qwen Image 2.1 Heretic",
       "titleEn": "Qwen Image 2.1 Heretic",
       "category": "image",
@@ -5028,7 +5153,7 @@
     },
     {
       "id": "m-97b09777",
-      "order": 40,
+      "order": 41,
       "title": "ERNIE Unlimited SVG",
       "titleEn": "ERNIE Unlimited SVG",
       "category": "image",
@@ -5167,7 +5292,7 @@
     },
     {
       "id": "m-f5f634ea",
-      "order": 41,
+      "order": 42,
       "title": "Firefox Translations 机器翻译",
       "titleEn": "Firefox Translations Neural MT",
       "category": "translation",
@@ -5308,7 +5433,7 @@
     },
     {
       "id": "m-db2e8f17",
-      "order": 42,
+      "order": 43,
       "title": "Confucius4-T3PO",
       "titleEn": "Confucius4-T3PO",
       "category": "translation",
@@ -5447,7 +5572,7 @@
     },
     {
       "id": "m-8b3eb687",
-      "order": 43,
+      "order": 44,
       "title": "Hy-MT3 翻译",
       "titleEn": "Hy-MT3 Translation",
       "category": "translation",
@@ -5578,7 +5703,7 @@
     },
     {
       "id": "m-602eccf0",
-      "order": 44,
+      "order": 45,
       "title": "Index Translate 翻译",
       "titleEn": "Index Translate",
       "category": "translation",
@@ -5707,7 +5832,7 @@
     },
     {
       "id": "m-4bad2023",
-      "order": 45,
+      "order": 46,
       "title": "Hy-SimulMT 语音翻译",
       "titleEn": "Hy-SimulMT Speech Translation",
       "category": "speechTranslation",
@@ -5852,7 +5977,7 @@
     },
     {
       "id": "m-009832f2",
-      "order": 46,
+      "order": 47,
       "title": "SenseVoiceSmall Q4_K",
       "titleEn": "SenseVoiceSmall Q4_K",
       "category": "asr",
@@ -5987,7 +6112,7 @@
     },
     {
       "id": "m-433aa524",
-      "order": 47,
+      "order": 48,
       "title": "Nemotron 3.5 Transcribe",
       "titleEn": "Nemotron 3.5 Transcribe",
       "category": "asr",
@@ -6126,7 +6251,7 @@
     },
     {
       "id": "m-71857922",
-      "order": 48,
+      "order": 49,
       "title": "Qwen3-ASR",
       "titleEn": "Qwen3-ASR",
       "category": "asr",
@@ -6261,7 +6386,7 @@
     },
     {
       "id": "m-f7c51325",
-      "order": 49,
+      "order": 50,
       "title": "Whisper Large V3 Turbo",
       "titleEn": "Whisper Large V3 Turbo",
       "category": "asr",
@@ -6405,7 +6530,7 @@
     },
     {
       "id": "m-f26e156b",
-      "order": 50,
+      "order": 51,
       "title": "Cohere Transcribe 2",
       "titleEn": "Cohere Transcribe 2",
       "category": "asr",
@@ -6534,7 +6659,7 @@
     },
     {
       "id": "m-e80a0380",
-      "order": 51,
+      "order": 52,
       "title": "Confucius4-R2T2",
       "titleEn": "Confucius4-R2T2",
       "category": "asr",
@@ -6670,7 +6795,7 @@
     },
     {
       "id": "m-d8581589",
-      "order": 52,
+      "order": 53,
       "title": "Fun-ASR-Nano-2512",
       "titleEn": "Fun-ASR-Nano-2512",
       "category": "asr",
@@ -6811,7 +6936,7 @@
     },
     {
       "id": "m-1c3ddada",
-      "order": 53,
+      "order": 54,
       "title": "Paraformer-zh",
       "titleEn": "Paraformer-zh",
       "category": "asr",
@@ -6952,7 +7077,7 @@
     },
     {
       "id": "m-c1a8e752",
-      "order": 54,
+      "order": 55,
       "title": "Wav2Vec2-XLSR-53 IPA",
       "titleEn": "Wav2Vec2-XLSR-53 IPA",
       "category": "asr",
@@ -7093,7 +7218,7 @@
     },
     {
       "id": "m-53a3b60d",
-      "order": 55,
+      "order": 56,
       "title": "Qwen3 ForcedAligner",
       "titleEn": "Qwen3 ForcedAligner",
       "category": "alignment",
@@ -7231,7 +7356,7 @@
     },
     {
       "id": "m-23f10645",
-      "order": 56,
+      "order": 57,
       "title": "Demucs",
       "titleEn": "Demucs",
       "category": "separation",
@@ -7370,7 +7495,7 @@
     },
     {
       "id": "m-59398dfc",
-      "order": 57,
+      "order": 58,
       "title": "Pyannote Segmentation 3.0",
       "titleEn": "Pyannote Segmentation 3.0",
       "category": "diarization",
@@ -7499,7 +7624,7 @@
     },
     {
       "id": "m-4724886a",
-      "order": 58,
+      "order": 59,
       "title": "CAM++",
       "titleEn": "CAM++",
       "category": "diarization",
@@ -7637,7 +7762,7 @@
     },
     {
       "id": "m-41c89cc5",
-      "order": 59,
+      "order": 60,
       "title": "Nemotron 3 Diarization",
       "titleEn": "Nemotron 3 Diarization",
       "category": "diarization",
@@ -7772,7 +7897,7 @@
     },
     {
       "id": "m-2e3e4d4a",
-      "order": 60,
+      "order": 61,
       "title": "Fun-CosyVoice3-0.5B",
       "titleEn": "Fun-CosyVoice3-0.5B",
       "category": "tts",
@@ -7914,7 +8039,7 @@
     },
     {
       "id": "m-e1e9fd2b",
-      "order": 61,
+      "order": 62,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -8055,7 +8180,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 62,
+      "order": 63,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -8188,7 +8313,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 63,
+      "order": 64,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -8330,7 +8455,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 64,
+      "order": 65,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -8471,7 +8596,7 @@
     },
     {
       "id": "m-947e63da",
-      "order": 65,
+      "order": 66,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "tts",
@@ -8606,7 +8731,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 66,
+      "order": 67,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "tts",
@@ -8741,7 +8866,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 67,
+      "order": 68,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -8880,7 +9005,7 @@
     },
     {
       "id": "m-3e80f6e2",
-      "order": 68,
+      "order": 69,
       "title": "ACE Music V1 Flash",
       "titleEn": "ACE Music V1 Flash",
       "category": "music",
@@ -9015,7 +9140,7 @@
     },
     {
       "id": "m-7ff856b7",
-      "order": 69,
+      "order": 70,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -9162,7 +9287,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 70,
+      "order": 71,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -9301,7 +9426,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 71,
+      "order": 72,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -9440,7 +9565,7 @@
     },
     {
       "id": "m-c7648048",
-      "order": 72,
+      "order": 73,
       "title": "PaddleOCR-VL 1.8",
       "titleEn": "PaddleOCR-VL 1.8",
       "category": "ocr",
@@ -9589,7 +9714,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 73,
+      "order": 74,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -9736,7 +9861,7 @@
     },
     {
       "id": "m-dcf6148f",
-      "order": 74,
+      "order": 75,
       "title": "YOLO26",
       "titleEn": "YOLO26",
       "category": "vision",
@@ -9877,7 +10002,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 75,
+      "order": 76,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -10014,7 +10139,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 76,
+      "order": 77,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -10145,7 +10270,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 77,
+      "order": 78,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -10286,7 +10411,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 78,
+      "order": 79,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -10433,7 +10558,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 79,
+      "order": 80,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -10570,7 +10695,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 80,
+      "order": 81,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -10715,7 +10840,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 81,
+      "order": 82,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -10853,7 +10978,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 82,
+      "order": 83,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -10988,7 +11113,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 83,
+      "order": 84,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -11129,6 +11254,32 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-21 03:01:01",
+      "appVersion": "2.3.529",
+      "prevAppVersion": "2.3.525",
+      "totalVisible": 84,
+      "added": [
+        {
+          "title": "Mistral 5 Nano 未审查版",
+          "titleEn": "Mistral 5 Nano Uncensored",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "updated": [
+        {
+          "title": "GLM 5.3 Flash",
+          "titleEn": "GLM 5.3 Flash",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 Flash TP4",
+          "titleEn": "GLM 5.3 Flash TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-20 16:27:01",
       "appVersion": "2.3.525",
@@ -12673,21 +12824,6 @@
         }
       ],
       "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-03 01:44:01",
-      "appVersion": "2.3.455",
-      "prevAppVersion": "2.3.452",
-      "totalVisible": 68,
-      "added": [],
-      "updated": [
-        {
-          "title": "MiniMax H3",
-          "titleEn": "MiniMax H3",
-          "categoryZh": "视频生成"
-        }
-      ],
       "removed": []
     }
   ]
