@@ -5,8 +5,8 @@
   "appName": "AI Pod",
   "appVersion": "2.3.523",
   "appUpdatedAt": "2026-12-20 03:00:09",
-  "syncedAt": "2026-12-20 03:01:08",
-  "syncedTs": 1797706868,
+  "syncedAt": "2026-12-20 13:46:08",
+  "syncedTs": 1797745568,
   "stats": {
     "visibleCount": 83,
     "totalCount": 83,
@@ -9011,7 +9011,7 @@
         }
       ],
       "firstSeenAt": "2026-12-13 13:46:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-7ff856b7",
