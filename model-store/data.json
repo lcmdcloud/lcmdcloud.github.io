@@ -5,8 +5,8 @@
   "appName": "AI Pod",
   "appVersion": "2.3.529",
   "appUpdatedAt": "2026-12-21 03:00:30",
-  "syncedAt": "2026-12-21 09:44:08",
-  "syncedTs": 1797817448,
+  "syncedAt": "2026-12-21 11:15:08",
+  "syncedTs": 1797822908,
   "stats": {
     "visibleCount": 84,
     "totalCount": 84,
@@ -258,6 +258,58 @@
         "zh": "VQ3B + FP8 + MXFP4",
         "en": "VQ3B + FP8 + MXFP4"
       },
+      "intro": {
+        "summary": {
+          "zh": "兼顾百万字超长记忆、图文视频理解与工具调用的旗舰全能大模型（双 X5 协同版）",
+          "en": "Flagship all-round LLM with 1M context, image/video understanding, and tool calling for dual X5 pods."
+        },
+        "overview": {
+          "zh": "DeepSeek V4.1 Flash（1214 最新版）是面向复杂编程、深度推理与多模态交互的旗舰大模型，去除了额外的拒答限制。它支持最高 100 万 Token 上下文，能一次性读完大型代码仓库或整套长篇资料，同时原生支持看图、看视频和精准的 Agent 工具调用；TP2 版本专为两台 X5 算力舱并联打造，在双机配置下即可获得约 100 字/秒的流畅响应。",
+          "en": "DeepSeek V4.1 Flash (1214 release) is an uncensored flagship model built for complex coding, deep reasoning, and multimodal interaction. Supporting up to a 1M-token context window alongside native image/video understanding and reliable agent tool calling, this TP2 edition runs across two linked X5 pods at around 100 tokens/s."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "大型代码库开发与重构",
+              "en": "Large Codebase Engineering"
+            },
+            "detail": {
+              "zh": "一次性载入跨多文件的大型项目代码，完成架构分析、Bug 定位、自动编写与连续工具调用。",
+              "en": "Load multi-file repositories at once for architecture analysis, bug fixing, code generation, and multi-turn agent workflows."
+            }
+          },
+          {
+            "title": {
+              "zh": "超长文档与整书深度研读",
+              "en": "Ultra-Long Document Analysis"
+            },
+            "detail": {
+              "zh": "同时上传数十份财报、合同、论文或长篇书籍，进行跨文档细节问答、对比归纳与摘要提炼。",
+              "en": "Ingest dozens of reports, contracts, papers, or full books for cross-document Q&A, comparison, and synthesis."
+            }
+          },
+          {
+            "title": {
+              "zh": "图文与视频内容理解",
+              "en": "Image & Video Understanding"
+            },
+            "detail": {
+              "zh": "结合截图、图表或视频片段进行问答，如界面报错排查、设计稿审查、视频内容总结。",
+              "en": "Analyze UI screenshots, charts, or video clips for troubleshooting, design review, and content summarization."
+            }
+          },
+          {
+            "title": {
+              "zh": "无限制创意写作与角色扮演",
+              "en": "Unrestricted Creative Writing"
+            },
+            "detail": {
+              "zh": "未审查策略不会频繁触发机械拒答，适合小说创作、剧本推演、安全研究与开放式头脑风暴。",
+              "en": "Uncensored alignment avoids unnecessary refusals during fiction writing, roleplay, red-team research, and brainstorming."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/deepseek-v41-tensorfold-C2K2UJZJ.webp",
@@ -352,6 +404,48 @@
         "orin": "",
         "zh": "EXL3 2.52bpw",
         "en": "EXL3 2.52bpw"
+      },
+      "intro": {
+        "summary": {
+          "zh": "高压缩比双 X5 部署的百万上下文未审查旗舰语言模型（1017 版）",
+          "en": "High-compression 1M-context uncensored flagship LLM (1017 release) for dual X5 pods."
+        },
+        "overview": {
+          "zh": "基于 DeepSeek V4.1 Flash（1017 版本）的高效量化版本，可在两台 X5 算力舱上稳定提供 100 万 Token 超长上下文。擅长代码编写、结构化 JSON 数据输出与开放式长文创作；如果你拥有双 X5 且希望体验更新的视觉能力与更高吞吐，可优先考虑 1214 TP2 版本，本版本适合已有 1017 工作流或偏重纯文本/结构化生成的场景。",
+          "en": "An efficiently quantized build of DeepSeek V4.1 Flash (1017 release) delivering a 1M-token context window across two X5 pods. It excels at coding, structured JSON generation, and uncensored long-form writing, ideal for pure-text and structured pipelines compatible with the 1017 checkpoint."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "结构化数据抽取与 JSON 生成",
+              "en": "Structured JSON Extraction"
+            },
+            "detail": {
+              "zh": "从杂乱的业务文本、日志或网页内容中高速提取标准 JSON 字段，供自动化流程直接消费。",
+              "en": "Turn unstructured business text, logs, or scraped articles into clean, schema-compliant JSON records."
+            }
+          },
+          {
+            "title": {
+              "zh": "全栈代码辅助编写",
+              "en": "Full-Stack Coding Assistant"
+            },
+            "detail": {
+              "zh": "辅助编写后端逻辑、脚本与前端组件，在多人共享并发请求下依然保持稳定吞吐。",
+              "en": "Write backend logic, automation scripts, and frontend components with steady multi-user throughput."
+            }
+          },
+          {
+            "title": {
+              "zh": "长篇小说与文案续写",
+              "en": "Long-Form Fiction & Copywriting"
+            },
+            "detail": {
+              "zh": "依托百万级上下文记住完整世界观、人物设定与前文伏笔，避免长篇创作前后矛盾。",
+              "en": "Maintain world-building, character arcs, and plot consistency across book-length manuscripts."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -463,6 +557,58 @@
         "zh": "FP8 + MXFP4",
         "en": "FP8 + MXFP4"
       },
+      "intro": {
+        "summary": {
+          "zh": "四台 X5 满血加速的超高速旗舰全能大模型，兼顾毫秒级首字、视觉视频与 Agent 能力",
+          "en": "Ultra-fast quad-X5 flagship multimodal LLM with sub-20ms TTFT, vision/video, and agentic tool calling."
+        },
+        "overview": {
+          "zh": "DeepSeek V4.1 Flash（1214 版）的四机并联巅峰性能版本。通过 4 台 X5 算力舱协同工作，单人对话生成速度高达 236 字/秒，多人并发总吞吐超过 540～840 字/秒，几乎实现“秒回”体验；完整支持图片与视频理解、100 万上下文、未审查输出和精准工具调用，是重度 AI Agent 自动化与多人团队共用的顶配主力模型。",
+          "en": "The peak-performance quad-X5 edition of DeepSeek V4.1 Flash (1214). Linking four X5 pods unlocks ~236 tokens/s single-stream speed and 540–840+ tokens/s concurrent throughput with instant ~18ms response, full image/video understanding, 1M context, uncensored generation, and rock-solid agent tool calling."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "高速自动化编程 Agent",
+              "en": "High-Speed Autonomous Coding Agents"
+            },
+            "detail": {
+              "zh": "驱动 Claude Code / Pi Agent 等多轮自主编程智能体，数十轮工具调用与代码生成一气呵成、无需漫长等待。",
+              "en": "Power multi-turn coding agents (like Pi Agent) through dozens of tool calls and file edits at near-instant speed."
+            }
+          },
+          {
+            "title": {
+              "zh": "团队级私有 ChatGPT 中枢",
+              "en": "Team-Wide Private AI Hub"
+            },
+            "detail": {
+              "zh": "供整个研发或业务团队同时高频调用，兼顾代码、写作、看图看视频与海量文档检索。",
+              "en": "Serve an entire engineering or business team concurrently for coding, writing, vision/video Q&A, and document analysis."
+            }
+          },
+          {
+            "title": {
+              "zh": "大批量结构化数据处理",
+              "en": "High-Throughput Structured Data Pipelines"
+            },
+            "detail": {
+              "zh": "以最高逾 800 TPS 的并发 JSON 输出能力，快速清洗、标注与结构化海量业务数据。",
+              "en": "Clean, label, and extract structured JSON across large datasets at hundreds of tokens per second."
+            }
+          },
+          {
+            "title": {
+              "zh": "百万字级知识库瞬时阅读",
+              "en": "Instant Massive-Document Reading"
+            },
+            "detail": {
+              "zh": "每秒预读上万 Token，数十万字的技术文档或法务卷宗在数秒内即可开始回答。",
+              "en": "Prefill over 12K–14K tokens/s so hundred-thousand-word dossiers and codebases can be queried in seconds."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/deepseek-v41-tensorfold-C2K2UJZJ.webp",
@@ -562,6 +708,48 @@
         "orin": "",
         "zh": "FP8 + MXFP4",
         "en": "FP8 + MXFP4"
+      },
+      "intro": {
+        "summary": {
+          "zh": "四台 X5 并联的高速百万上下文多模态未审查大模型（1017 版）",
+          "en": "High-speed quad-X5 1M-context multimodal uncensored LLM (1017 release)."
+        },
+        "overview": {
+          "zh": "DeepSeek V4.1 Flash（1017 版）的四机并联高速版本，支持图文与视频理解、100 万 Token 上下文和未审查输出，在单流 200+ TPS 与 8 并发高吞吐下适合多人共享与自动化 Agent 任务。若追求最新的工具调用语法约束优化和更高吞吐，推荐升级使用 1214 TP4 版本。",
+          "en": "Quad-X5 high-throughput build of DeepSeek V4.1 Flash (1017) with image/video understanding, 1M context, and uncensored generation at 200+ TPS single-stream speed—ideal for multi-user teams and agent pipelines pinned to the 1017 version."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "多成员并发代码与问答",
+              "en": "Concurrent Team Coding & Q&A"
+            },
+            "detail": {
+              "zh": "为多开发者提供低延迟的代码生成、Code Review 与日常技术答疑。",
+              "en": "Provide low-latency code generation, code reviews, and technical Q&A across multiple developers."
+            }
+          },
+          {
+            "title": {
+              "zh": "视频与图像内容批量审核分析",
+              "en": "Multimedia Content Analysis"
+            },
+            "detail": {
+              "zh": "结合视觉与视频理解能力，对本地多媒体素材进行内容摘要、标签提取与问答。",
+              "en": "Summarize, tag, and query local image and video assets privately on-premise."
+            }
+          },
+          {
+            "title": {
+              "zh": "长上下文 Agent 任务编排",
+              "en": "Long-Horizon Agent Orchestration"
+            },
+            "detail": {
+              "zh": "在超长历史记录与外部工具返回结果之间保持高速推理与稳定规划。",
+              "en": "Maintain fast planning and reasoning across long conversation histories and tool outputs."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -668,6 +856,48 @@
         "zh": "NVFP4 + DFly2",
         "en": "NVFP4 + DFly2"
       },
+      "intro": {
+        "summary": {
+          "zh": "支持深度思考、视觉理解与百万上下文的均衡多模态大模型（双 X5 版）",
+          "en": "Balanced multimodal LLM with chain-of-thought reasoning, vision, tool calling, and 1M context for dual X5 pods."
+        },
+        "overview": {
+          "zh": "Hy4 Flash 是一款总参数 220B 级的混合专家（MoE）多模态大模型，集成了思维链深度推理、高清图像理解、工具调用与 100 万 Token 长上下文能力。在两台 X5 算力舱上兼顾了高并发吞吐（8 并发逾 227 TPS）与出色的中文语义表达，非常适合国内办公写作、图文分析与复杂业务助手场景。",
+          "en": "Hy4 Flash is a 220B-parameter MoE multimodal LLM combining chain-of-thought reasoning, visual understanding, tool calling, and a 1M-token context window. Running on dual X5 pods, it delivers strong Chinese fluency and high multi-user throughput."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "中文公文与商业内容精写",
+              "en": "Chinese Business & Editorial Writing"
+            },
+            "detail": {
+              "zh": "地道流畅的中文语感，擅长撰写调研报告、产品方案、新媒体文案与商务沟通内容。",
+              "en": "Produce natural, polished research reports, product proposals, marketing copy, and business correspondence."
+            }
+          },
+          {
+            "title": {
+              "zh": "图文结合的复杂问题推理",
+              "en": "Visual Reasoning & Problem Solving"
+            },
+            "detail": {
+              "zh": "看懂复杂的拍题照片、财务报表截图或架构图，并通过思维链一步步给出推导过程。",
+              "en": "Read complex diagrams, financial tables, or problem photos and explain solutions step by step."
+            }
+          },
+          {
+            "title": {
+              "zh": "智能客服与企业知识助手",
+              "en": "Enterprise Assistant & Tool Calling"
+            },
+            "detail": {
+              "zh": "支持高并发多轮对话与外部 API 工具调用，可对接内部系统查询订单、文档与业务状态。",
+              "en": "Connect to internal APIs and knowledge bases to answer multi-turn business queries concurrently."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/hy4-flash-D84H7mis.webp",
@@ -767,6 +997,48 @@
         "orin": "",
         "zh": "MXFP4 4.25bpw",
         "en": "MXFP4 4.25bpw"
+      },
+      "intro": {
+        "summary": {
+          "zh": "中文理解与数理编程俱佳的智谱新一代百万上下文主力大模型（双 X5 版）",
+          "en": "Next-gen Zhipu 1M-context flagship LLM excelling at Chinese, math, coding, and agent tasks on dual X5 pods."
+        },
+        "overview": {
+          "zh": "GLM 5.3 Flash（320B 总参数 MoE）兼具深厚的中文语言功底与强劲的代码、数学推理及 Agent 工具调用能力，并采用原生未审查与零损耗语法约束引擎。配备超大 KV 缓存池与 100 万 Token 上下文，在两台 X5 上即可轻松承载多轮超长 Agent 会话与多人长文处理。",
+          "en": "GLM 5.3 Flash (320B MoE) pairs top-tier Chinese comprehension with strong coding, mathematical reasoning, and grammar-constrained tool calling. Backed by a massive 2.7M-token KV pool and 1M context on dual X5 pods, it handles heavy multi-turn agent sessions effortlessly."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "智能体（Agent）工作流中枢",
+              "en": "Reliable Agent & MCP Workflows"
+            },
+            "detail": {
+              "zh": "内置严格的语法约束状态机，调用外部工具、MCP 插件与数据库查询时格式稳定不出错。",
+              "en": "Built-in grammar constraints keep tool calls, MCP invocations, and structured API requests rock-solid."
+            }
+          },
+          {
+            "title": {
+              "zh": "中文长卷宗与学术文献精读",
+              "en": "Chinese Legal & Academic Review"
+            },
+            "detail": {
+              "zh": "深入分析数十万字的法律合同、政策文件、历史资料与中文学术论文，提炼关键条款与风险点。",
+              "en": "Analyze massive Chinese contracts, policy documents, and research papers to surface key clauses and risks."
+            }
+          },
+          {
+            "title": {
+              "zh": "算法推导与工程编程",
+              "en": "Math Reasoning & Software Development"
+            },
+            "detail": {
+              "zh": "在数学证明、数据处理脚本编写与复杂业务逻辑实现上提供清晰的思路与高质量代码。",
+              "en": "Solve mathematical problems, write data pipelines, and implement complex application logic."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -873,6 +1145,48 @@
         "zh": "MXFP4 4.25bpw",
         "en": "MXFP4 4.25bpw"
       },
+      "intro": {
+        "summary": {
+          "zh": "四台 X5 100GbE 光口并联的自研零 PyTorch 高速版 GLM 5.3 Flash，支持 16 并发、工具调用与原生未审查",
+          "en": "Quad-X5 100GbE zero-PyTorch native GLM 5.3 Flash with 139+ TPS single-stream, 16-way concurrency, tool calling, and native uncensored support."
+        },
+        "overview": {
+          "zh": "GLM 5.3 Flash 的四机 100GbE 四轨零拷贝 TMR + 原生 CUDA（TMA/tcgen05）旗舰加速版本。单流代码速度飙升至 139.1 TPS（JSON 159.5 TPS，首字延迟仅 66.7 ms），16 路并发吞吐高达 413～490+ TPS，冷 Prefill 突破 6328 TPS，并配备约 6.3M 超大分页 KV 缓存池、100 万上下文、严格工具调用语法约束与双语原生未审查能力，单机磁盘占用较旧版降低 77%。",
+          "en": "The flagship quad-X5 edition of GLM 5.3 Flash powered by a native zero-PyTorch C++/CUDA (TMA/tcgen05) + Rust engine over 4x25GbE 100GbE zero-copy TMR. It pushes single-stream code speed to 139.1 TPS (JSON 159.5 TPS, 66.7 ms TTFT), scales 16-way throughput to 413-490+ TPS with a 6.3M-token KV pool and 1M context, and cuts per-node disk usage by 77%."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "中大型研发团队高并发编码与问答中枢",
+              "en": "Team-Scale Coding & Multi-Agent Hub"
+            },
+            "detail": {
+              "zh": "支持 8～16 名工程师同时流畅运行多轮 Agent 编程、长代码库审阅与技术问答，首字响应低至 66.7 ms。",
+              "en": "Serve 8-16 developers simultaneously across multi-turn coding agents, repository audits, and Q&A with 66.7 ms TTFT."
+            }
+          },
+          {
+            "title": {
+              "zh": "百万上下文长代码库与卷宗秒级复用",
+              "en": "1M-Context Repository & Dossier Analysis"
+            },
+            "detail": {
+              "zh": "依托 6.3M 分页 KV 池与秒级热前缀缓存回放，对数十万字工程源码或业务卷宗进行连续多轮工具调用与深度推理。",
+              "en": "Leverage the 6.3M-token KV pool and instant prefix replay for multi-turn tool-assisted reasoning over massive codebases."
+            }
+          },
+          {
+            "title": {
+              "zh": "高频自动化 JSON 与结构化数据流水线",
+              "en": "High-Throughput Structured JSON Pipelines"
+            },
+            "detail": {
+              "zh": "利用高达 490+ TPS 的 16 并发结构化输出与严格语法约束能力，批量处理日志分析、数据抽取与内容打标。",
+              "en": "Process log triage, entity extraction, and batch classification in parallel at up to 490+ TPS with grammar-constrained JSON."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/glm53-flash-DX4e5jz_.webp",
@@ -963,6 +1277,48 @@
         "zh": "EXLR8 · INT4 KV",
         "en": "EXLR8 · INT4 KV"
       },
+      "intro": {
+        "summary": {
+          "zh": "744B 超大规模满血旗舰推理模型，双 X5 + SSD 协同即可运行重度复杂逻辑任务",
+          "en": "744B full-scale flagship reasoning LLM running on dual X5 pods via smart SSD offloading."
+        },
+        "overview": {
+          "zh": "GLM 5.3 Full 是总参数高达 744B（激活 40B）的重量级满血版本，相比 Flash 版拥有更深厚的知识储备与更严密的复杂推理上限。通过智能显存与高速 SSD 协同卸载技术，仅用两台 X5 算力舱即可在本地跑起这一巨型旗舰模型（支持 40K 上下文），适合追求回答深度与推理质量优先于极限速度的任务。",
+          "en": "GLM 5.3 Full is the heavyweight 744B-parameter (40B active) flagship model offering deeper world knowledge and a higher reasoning ceiling than Flash variants. Smart VRAM + SSD collaborative offloading lets you run this massive model locally on just two X5 pods."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "高难度逻辑与科研难题攻坚",
+              "en": "Hard Engineering & Research Problems"
+            },
+            "detail": {
+              "zh": "针对常规轻量模型难以答准的复杂架构设计、硬核算法推导与跨学科专业问题进行深度思考。",
+              "en": "Tackle intricate system architecture, advanced algorithm design, and specialized domain questions requiring maximum model depth."
+            }
+          },
+          {
+            "title": {
+              "zh": "高质量深度长文与方案评审",
+              "en": "High-Stakes Proposal & Code Critique"
+            },
+            "detail": {
+              "zh": "对重要商业计划书、技术白皮书或核心代码进行高标准的逻辑挑刺与专业级润色。",
+              "en": "Perform rigorous logical review and expert-level refinement on whitepapers, business plans, and critical code."
+            }
+          },
+          {
+            "title": {
+              "zh": "高隐私核心业务本地决策参谋",
+              "en": "Air-Gapped Strategic Advisory"
+            },
+            "detail": {
+              "zh": "在不联网、数据完全不出本地的前提下，获得接近云端超大模型的综合分析能力。",
+              "en": "Get frontier-class analytical depth completely offline without exposing sensitive data to external clouds."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/glm53-full-cover-DjXVLXz_.webp",
@@ -1052,6 +1408,48 @@
         "orin": "",
         "zh": "EXLR8 K4",
         "en": "EXLR8 K4"
+      },
+      "intro": {
+        "summary": {
+          "zh": "四台 X5 全显存加速的 744B 满血 GLM 5.3，速度翻倍并扩展至 44 万上下文",
+          "en": "Quad-X5 all-VRAM 744B full-scale GLM 5.3 with 2× faster generation and 442K context."
+        },
+        "overview": {
+          "zh": "将 744B 满血版 GLM 5.3 部署于四台 X5 算力舱上，无需依赖 SSD 卸载即可全显存高速运行：不仅生成速度提升至 60+ TPS，上下文窗口也从 40K 大幅扩展至 442K，让超大参数满血模型的深度智慧与数十万字长文档阅读兼得。",
+          "en": "Deploying the full 744B GLM 5.3 across four X5 pods keeps weights in unified memory without SSD offloading—doubling generation speed to 60+ TPS and expanding context from 40K to 442K tokens for deep reasoning over massive documents."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "大型工程与长篇专利深度审查",
+              "en": "Deep Audit of Large Specs & Patents"
+            },
+            "detail": {
+              "zh": "一次性装入数十万字的技术规范、专利交底书或核心模块源码，进行严密的逻辑一致性核查。",
+              "en": "Load hundred-thousand-word specifications, patent filings, or core modules for thorough consistency checks."
+            }
+          },
+          {
+            "title": {
+              "zh": "高规格企业研发与知识问答",
+              "en": "High-Accuracy Domain Knowledge Base"
+            },
+            "detail": {
+              "zh": "为对准确率要求极高的金融、法务、医药或硬科技团队提供主力私有大模型底座。",
+              "en": "Power private AI workflows in finance, legal, healthcare, or R&D where answer precision is paramount."
+            }
+          },
+          {
+            "title": {
+              "zh": "复杂代码架构设计与重构",
+              "en": "Complex System Refactoring & Migration"
+            },
+            "detail": {
+              "zh": "处理跨语言迁移、遗留系统改造等需要极强全局推理能力的软件工程任务。",
+              "en": "Guide cross-language migrations and legacy architecture overhauls demanding top-tier reasoning."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -1158,6 +1556,48 @@
         "zh": "1.21bpw + NVFP4",
         "en": "1.21bpw + NVFP4"
       },
+      "intro": {
+        "summary": {
+          "zh": "高达 2.78 万亿总参数的巨无霸多模态旗舰模型，专攻超长文本精读、视觉推理与复杂规划",
+          "en": "2.78-trillion-parameter frontier multimodal MoE model built for 1M-context mastery, vision, and deep reasoning on quad X5."
+        },
+        "overview": {
+          "zh": "Kimi K3.1 Pro TP4 是目前模型广场中参数规模最大的超旗舰模型（2.78T 总参数 / 106B 激活），需四台 X5 协同运行。它以极强的超长文本大海捞针能力、深邃的跨领域知识储备、原生多模态视觉理解与严谨的思维链著称，适合处理对理解深度、写作质感与复杂长文整合要求最高的任务。",
+          "en": "Kimi K3.1 Pro TP4 is the largest frontier model in the catalog (2.78T total / 106B active parameters), running across four X5 pods. Renowned for long-context mastery (1M tokens), encyclopedic knowledge, native MoonViT visual understanding, and deep chain-of-thought reasoning, it is built for your most demanding analytical and creative tasks."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "百万字级尽职调查与研报撰写",
+              "en": "1M-Token Due Diligence & Research"
+            },
+            "detail": {
+              "zh": "汇总海量行业报告、访谈纪要与财报图表，撰写逻辑严密、文笔老练的深度研究报告。",
+              "en": "Synthesize massive collections of industry reports, transcripts, and financial charts into publication-grade analyses."
+            }
+          },
+          {
+            "title": {
+              "zh": "高品味文学创作与深度长文",
+              "en": "Nuanced Editorial & Creative Writing"
+            },
+            "detail": {
+              "zh": "具备极佳的中文修辞质感与篇章结构把控力，适合严肃写作、深度评论与高级公关文稿。",
+              "en": "Deliver rich literary style, subtle tone control, and cohesive structure for essays, critiques, and executive communications."
+            }
+          },
+          {
+            "title": {
+              "zh": "复杂多步 Agent 与跨模态分析",
+              "en": "Multi-Step Multimodal Agent Tasks"
+            },
+            "detail": {
+              "zh": "结合图像识别、深度思考与工具调用，拆解并执行多步骤调研或复杂软件设计任务。",
+              "en": "Combine visual inspection, deep thinking, and tool calls to execute intricate research and software design plans."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/kimi-k31-pro-tp4-DV28jgaz.webp",
@@ -1257,6 +1697,48 @@
         "orin": "",
         "zh": "EXL3 + W8A16 + DSpark",
         "en": "EXL3 + W8A16 + DSpark"
+      },
+      "intro": {
+        "summary": {
+          "zh": "万亿级参数企业旗舰推理模型，擅长超长上下文精准检索、工具调用与严谨逻辑分析",
+          "en": "1.1-trillion-parameter enterprise flagship model excelling at 1M-context retrieval, tool calling, and analytical reasoning."
+        },
+        "overview": {
+          "zh": "Amazon Ergo TP4 是一款总参数达 1.1T（激活 55B）的企业级巨型混合专家模型，针对四台 X5 算力舱优化。它在数十万至百万 Token 超长文本中的信息定位极其精准（19.5 万 Token 大海捞针 100% 命中），在英文及多语种商业分析、严谨指令遵循、代码工程与多工具协同上表现尤为稳健。",
+          "en": "Amazon Ergo TP4 is a 1.1T-parameter (55B active) enterprise MoE model optimized for quad X5 pods. It delivers exceptional long-context retrieval accuracy across up to 1M tokens, strict instruction following, multilingual business analysis, and dependable tool calling."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "跨国企业合规与超长合同审计",
+              "en": "Cross-Border Contract & Compliance Audit"
+            },
+            "detail": {
+              "zh": "在数十万字的中英文合同、跨国法规或审计底稿中精准定位细微条款冲突与潜在风险。",
+              "en": "Pinpoint subtle clause conflicts and compliance risks buried inside massive multilingual legal and audit dossiers."
+            }
+          },
+          {
+            "title": {
+              "zh": "复杂企业工作流与 API 编排",
+              "en": "Enterprise Workflow & API Orchestration"
+            },
+            "detail": {
+              "zh": "严格遵循复杂的系统提示词与 JSON Schema，稳定串联企业内部多项业务工具接口。",
+              "en": "Follow complex system prompts and strict schemas to coordinate multi-tool enterprise workflows."
+            }
+          },
+          {
+            "title": {
+              "zh": "大型系统架构评审与根因分析",
+              "en": "Root-Cause Analysis & Architecture Review"
+            },
+            "detail": {
+              "zh": "结合海量运行日志、设计文档与源码片段，推理复杂线上故障的深层根因。",
+              "en": "Correlate huge log dumps, design docs, and source files to diagnose elusive production issues."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -1367,6 +1849,58 @@
         "orin": "",
         "zh": "MXFP4 + MXFP8 + DFlash2",
         "en": "MXFP4 + MXFP8 + DFlash2"
+      },
+      "intro": {
+        "summary": {
+          "zh": "单台 X5 即可原生运行的 95B 混合架构百万上下文未审查多模态大模型",
+          "en": "Single-pod X5 95B hybrid MoE multimodal uncensored LLM with 1M context, reasoning, and tool calling."
+        },
+        "overview": {
+          "zh": "Mistral 5 Nano 未审查版（NemoChonk-Nano-95B-A7B-Uncensored）采用 512 专家选 10 稀疏 MoE（95.2B 总参数 / 6.7B 激活）与 32 层 GDP 线性注意力 + 8 层 DSA 稀疏注意力 + 30 层 Pixtral 视觉编码的全新混合架构，去除了机械拒答限制。配合 DFlash2 块扩散投机解码、原位 1×32 MXFP8 双轨引擎与原生 SM110a 融合 Cake GDP（FP32 全精度状态），单台 128GB X5 算力舱即可实现最高 55.9 TPS 的流畅输出与最高 100 万 Token 超长记忆。",
+          "en": "Mistral 5 Nano Uncensored (NemoChonk-Nano-95B-A7B-Uncensored) combines a 512-expert top-10 sparse MoE backbone (95.2B total / 6.7B active) with 32 GDP linear-attention layers, 8 DSA sparse-attention layers, and a 30-layer Pixtral vision encoder without artificial refusal filters. Accelerated by DFlash2 block-diffusion speculative decoding, in-place 1x32 MXFP8, and native SM110a fused Cake GDP with FP32 state, a single 128 GB X5 pod delivers up to 55.9 TPS and up to a 1M-token context window."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "单机旗舰级代码开发与 Agent 工具调用",
+              "en": "Single-Pod Flagship Coding & Agents"
+            },
+            "detail": {
+              "zh": "无需多机并联，单台 X5 即可流畅驱动跨文件代码编写、复杂架构推理与结构化 OpenAI 工具调用。",
+              "en": "Run multi-file coding, deep reasoning, and structured OpenAI tool-calling workflows on a single X5 pod without multi-node clustering."
+            }
+          },
+          {
+            "title": {
+              "zh": "百万 Token 超长文档与代码库研读",
+              "en": "1M-Token Long-Context Analysis"
+            },
+            "detail": {
+              "zh": "依托 FP32 线性注意力状态与稀疏 KV 缓存（默认配置即含约 282 万 Token 缓存池），高效完成整套技术文档或长篇资料分析。",
+              "en": "Leverage FP32 linear-attention state and a ~2.82M-token sparse KV pool to analyze full documentation sets, books, or repositories."
+            }
+          },
+          {
+            "title": {
+              "zh": "图文多模态视觉问答",
+              "en": "Pixtral Multimodal Vision Q&A"
+            },
+            "detail": {
+              "zh": "内置 30 层 Pixtral 视觉编码器，支持上传界面截图、架构图、表格与照片进行精准图文交互理解。",
+              "en": "Built-in 30-layer Pixtral vision encoder analyzes UI screenshots, diagrams, charts, and photos in natural multi-turn chat."
+            }
+          },
+          {
+            "title": {
+              "zh": "开放式安全研究与创意写作",
+              "en": "Security Research & Creative Writing"
+            },
+            "detail": {
+              "zh": "去审查权重避免高频误判拒答，适合红蓝对抗安全教学（如漏洞原理解析）、深度剧本创作与多语种写作。",
+              "en": "Uncensored weights avoid false-positive refusals during cybersecurity education, red-team analysis, and unrestricted creative writing."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -1519,6 +2053,48 @@
         "zh": "NVFP4 / BF16 / NVFP4 + MXFP8",
         "en": "NVFP4 / BF16 / NVFP4 + MXFP8"
       },
+      "intro": {
+        "summary": {
+          "zh": "单台 X5 或 X3 即可畅跑的高速全能未审查大模型，单机支持百万上下文、视觉与工具调用",
+          "en": "Fast single-pod uncensored all-rounder with up to 1M context, vision, reasoning, and tool calling on X5 or X3."
+        },
+        "overview": {
+          "zh": "Inkling 2 Mini（26.4B 总参数 / 3.4B 激活 MoE）是单机性价比极高的全能型未审查模型：只需一台 X5 就能跑出约 100 TPS 的飞快速度并开启完整的 100 万 Token 上下文（一台 X3 也可支持 256K 上下文）。同时具备思维链推理、看图理解与工具调用能力，且无死板的拒答限制，是个人与小团队单机主力模型的理想选择。",
+          "en": "Inkling 2 Mini (26.4B total / 3.4B active MoE) packs flagship features onto a single pod: ~100 TPS with a full 1M-token context window on one X5 (or 256K context on one X3). With vision, chain-of-thought reasoning, tool calling, and uncensored alignment, it is an ideal everyday single-device daily driver."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "单机全能私人 AI 助手",
+              "en": "All-in-One Personal AI Assistant"
+            },
+            "detail": {
+              "zh": "一台设备即可包揽日常聊天问答、网页文章总结、图片解读、写代码与调用插件工具。",
+              "en": "Handle daily chat, article summarization, image reading, coding, and plugin tool calls on a single device."
+            }
+          },
+          {
+            "title": {
+              "zh": "长篇小说、剧本与角色扮演",
+              "en": "Immersive Roleplay & Long-Form Fiction"
+            },
+            "detail": {
+              "zh": "未审查特性配合单机超长上下文，非常适合沉浸式互动故事、游戏 NPC 对话与长篇自由创作。",
+              "en": "Combine uncensored responses with huge context memory for interactive storytelling, game NPCs, and creative writing."
+            }
+          },
+          {
+            "title": {
+              "zh": "单机本地超长资料库问答",
+              "en": "Single-Pod Long-Document Q&A"
+            },
+            "detail": {
+              "zh": "无需多机并联，在单台 X5 上即可直接塞入整本书籍或大型项目文档进行精准检索问答。",
+              "en": "Query full books or large project documentation on a single X5 without needing a multi-pod cluster."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/inkling-2-mini-uncensored-DEBvQRb0.webp",
@@ -1668,6 +2244,48 @@
         "zh": "NVFP4 + FP8 + DFlash2 / Q4_K_M + MTP",
         "en": "NVFP4 + FP8 + DFlash2 / Q4_K_M + MTP"
       },
+      "intro": {
+        "summary": {
+          "zh": "通义千问新一代高速主力模型，单机兼顾极速响应、图片与硬件视频理解、深度思考和工具调用",
+          "en": "Next-gen Qwen 4 single-pod workhorse combining ultra-fast generation, image/video understanding, reasoning, and tool calling."
+        },
+        "overview": {
+          "zh": "Qwen 4 35B A3B 采用先进的混合专家架构（总参数 35B、每次仅激活 3B），因此既有 30B 级大模型的聪明度，又有小模型般的飞快速度（X5 单流高达 187 TPS、X3 也达 60 TPS）。它原生支持看图片、读视频、思维链推理、结构化输出与工具调用，在单台 X5 或 X3 上都是综合体验最均衡的首选日常主力模型之一。",
+          "en": "Qwen 4 35B A3B uses a sparse MoE design (35B total, 3B active) to deliver 30B-class intelligence at small-model speeds (up to 187 TPS on X5 and 60 TPS on X3). With native image and hardware-accelerated video understanding, chain-of-thought reasoning, structured output, and tool calling, it is one of the best all-around single-pod models."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "日常主力对话、写作与办公",
+              "en": "Snappy Daily Chat & Productivity"
+            },
+            "detail": {
+              "zh": "70ms 级超快首字响应，无论是写邮件、改方案、翻译还是知识问答都干脆利落。",
+              "en": "Enjoy 70ms instant responses for drafting emails, polishing proposals, translating, and everyday Q&A."
+            }
+          },
+          {
+            "title": {
+              "zh": "视频片段与多图智能分析",
+              "en": "Video Clip & Multi-Image Analysis"
+            },
+            "detail": {
+              "zh": "支持直接传入视频文件或多张图片，自动总结视频事件脉络、识别画面细节或提取文字信息。",
+              "en": "Feed video clips or image sets directly to summarize events, inspect visual details, and extract key facts."
+            }
+          },
+          {
+            "title": {
+              "zh": "本地 Agent 与编程自动化",
+              "en": "Local Coding & Agent Automation"
+            },
+            "detail": {
+              "zh": "高速代码生成与超过 240 TPS 的结构化 JSON 输出，非常适合接入各类本地智能体与开发工具。",
+              "en": "Fast code generation and 240+ TPS structured output make it ideal for local coding assistants and agent tools."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen4-35b-a3b-DEb6djzd.webp",
@@ -1783,6 +2401,48 @@
         "orin": "",
         "zh": "满血 BF16 零量化",
         "en": "Full BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "零量化满血精度 + 300 万超长上下文的 Qwen 4 旗舰版（双 X5 协同）",
+          "en": "Zero-quantization full-BF16 Qwen 4 with an extraordinary 3M-token context window on dual X5 pods."
+        },
+        "overview": {
+          "zh": "这是 Qwen 4 35B A3B 的“100% 原始满血 BF16 精度”双机版本。相比单机量化版，它完全消除了量化带来的细微精度折损，并将最大上下文一举扩展到惊人的 300 万 Token（约数百万汉字），适合对输出细腻度要求极高、或需要一次性装入超大规模语料库的双 X5 用户。",
+          "en": "The 100% lossless full-precision BF16 edition of Qwen 4 35B A3B running across two X5 pods. It eliminates quantization loss entirely while expanding the context window to a massive 3M tokens—ideal when you need maximum nuance or multi-million-token corpus ingestion."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "超大规模档案与整套代码库分析",
+              "en": "Multi-Million-Token Corpus Analysis"
+            },
+            "detail": {
+              "zh": "300 万上下文可一次性容纳数十本书籍、全年会议记录或完整中大型软件源码，实现全局贯通理解。",
+              "en": "Fit dozens of books, a full year of transcripts, or entire software suites into the 3M-token window at once."
+            }
+          },
+          {
+            "title": {
+              "zh": "零精度妥协的图文与逻辑推理",
+              "en": "Lossless Multimodal & Logical Reasoning"
+            },
+            "detail": {
+              "zh": "满血 BF16 权重保留最完整的数理推理、细微图像识别与多轮工具调用稳定性。",
+              "en": "Full BF16 precision preserves subtle visual details, mathematical accuracy, and multi-turn tool reliability."
+            }
+          },
+          {
+            "title": {
+              "zh": "团队高并发高标准知识服务",
+              "en": "High-Fidelity Team AI Service"
+            },
+            "detail": {
+              "zh": "8 并发超过 325 TPS 的满血吞吐，为团队提供不打折的高品质私有大模型体验。",
+              "en": "Deliver over 325 TPS across 8 concurrent streams without sacrificing an ounce of model precision."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -1917,6 +2577,48 @@
         "orin": "严格 FP8 零降精度",
         "zh": "FP8 + BF16 KV / 严格 FP8 零降精度",
         "en": "FP8 + BF16 KV / Strict FP8"
+      },
+      "intro": {
+        "summary": {
+          "zh": "成熟稳健、高性价比的严格 FP8 指令遵循与工具调用模型，自带超快前缀缓存加速",
+          "en": "Battle-tested strict-FP8 instruction and tool-calling LLM with 10×–13× prefix-cache acceleration on X5 and X3."
+        },
+        "overview": {
+          "zh": "Qwen3-30B-A3B-Instruct（2507 增强版）是一款专注于精准指令遵循与纯文本推理的经典混合专家模型。在 X5 和 X3 上均采用严格 FP8 高精度运行（显存仅需约 37 GiB），并对重复系统提示词提供高达 10～13 倍的前缀缓存加速，非常适合连接固定知识库、客服话术或标准化业务 Agent。",
+          "en": "Qwen3-30B-A3B-Instruct (2507) is a proven text MoE model tuned for faithful instruction following and tool calling. Running in strict lossless-grade FP8 (~37 GiB VRAM on both X5 and X3) with 10×–13× prefix caching, it excels at workflows with shared system prompts or knowledge contexts."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "固定背景知识的连续问答",
+              "en": "Cached Knowledge-Base Q&A"
+            },
+            "detail": {
+              "zh": "前缀缓存让共享同一份长系统设定或参考文档的后续提问延迟骤降 10 倍以上。",
+              "en": "Prefix caching slashes response latency over 10× across repeated queries sharing a long system prompt or reference doc."
+            }
+          },
+          {
+            "title": {
+              "zh": "标准化业务指令与插件调用",
+              "en": "Strict Instruction & Function Calling"
+            },
+            "detail": {
+              "zh": "严格遵循格式要求完成客服回复生成、工单分派、SQL 生成与函数调用。",
+              "en": "Reliably follow formatting rules for customer replies, ticket routing, SQL generation, and API calls."
+            }
+          },
+          {
+            "title": {
+              "zh": "显存友好的高品质日常主力",
+              "en": "Co-Resident RAG Backbone"
+            },
+            "detail": {
+              "zh": "仅占用约 37 GiB 显存，方便在同一台算力舱上与语音、OCR 或向量检索模型同时常驻协同。",
+              "en": "At ~37 GiB memory, it easily co-exists on the same pod alongside ASR, OCR, or embedding services for full RAG stacks."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -2057,6 +2759,48 @@
         "zh": "NVFP4 / AWQ INT4",
         "en": "NVFP4 / AWQ INT4"
       },
+      "intro": {
+        "summary": {
+          "zh": "单台 X5 超 200 TPS、最高 90 万上下文的稠密 27B 高速未审查创作与代码模型",
+          "en": "Dense 27B uncensored LLM hitting 200+ TPS and 900K context on a single X5 (256K on X3)."
+        },
+        "overview": {
+          "zh": "Qwen 3.8 27B 未审查版（DSpine 引擎深度加速）是一款全参数激活的 27B 稠密大模型。与稀疏 MoE 模型不同，它的 270 亿参数在生成每个字时全部参与运算，文风扎实厚重；经过 DSpine 专属加速后，单台 X5 单流突破 202 TPS、8 并发高达 725 TPS，且支持最高 900K 超长上下文，兼具开放未审查表达与惊人吞吐。",
+          "en": "Qwen 3.8 27B Uncensored (DSpine-accelerated) is a dense 27B model where every parameter participates in every token, yielding rich prose and solid knowledge density. With DSpine optimization, a single X5 reaches 202 TPS single-stream and 725 TPS at 8-way concurrency with up to 900K context."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "高质感长篇小说与文学创作",
+              "en": "Rich Long-Form Creative Writing"
+            },
+            "detail": {
+              "zh": "27B 稠密参数带来更连贯饱满的文笔，配合未审查特性与 90 万上下文，轻松驾驭超长篇剧情。",
+              "en": "Dense 27B weights deliver expressive, cohesive prose across massive 900K-token story worlds without artificial refusals."
+            }
+          },
+          {
+            "title": {
+              "zh": "极速交互式代码编写",
+              "en": "Instant Interactive Coding"
+            },
+            "detail": {
+              "zh": "在 X5 上超过 200 字/秒的输出让整段代码几乎瞬间刷出，显著提升改代码与写测试的节奏。",
+              "en": "Over 200 TPS on X5 renders entire functions and test files nearly instantaneously."
+            }
+          },
+          {
+            "title": {
+              "zh": "高并发批量文本生成与改写",
+              "en": "High-Throughput Text Generation"
+            },
+            "detail": {
+              "zh": "8 并发超 700 TPS 的超高吞吐，适合批量翻译润色、数据合成与多角色模拟对话。",
+              "en": "Over 700 TPS aggregate throughput handles batch rewriting, synthetic data generation, and multi-agent simulations."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen38-27b-BiaUuUKM.webp",
@@ -2196,6 +2940,48 @@
         "zh": "NVFP4 / E8P-HQ v3",
         "en": "NVFP4 / E8P-HQ v3"
       },
+      "intro": {
+        "summary": {
+          "zh": "176B 大总参稀疏架构的单机多模态高速模型，兼顾大模型的渊博知识与 147 TPS 飞快响应",
+          "en": "176B-total (6B-active) sparse multimodal LLM delivering broad world knowledge at 147 TPS on a single pod."
+        },
+        "overview": {
+          "zh": "Qwen 3.8 Flash Next 拥有高达 176B 的总参数规模（知识面远超普通中小模型），但每次推理仅精准激活 6B 参数，因此单台 X5 或 X3 即可流畅运行！不仅单流速度高达 147 TPS（X5），还自带图文视觉识别与 256K 长上下文，适合既想要百亿/千亿级知识广度、又只有单台算力舱的用户。",
+          "en": "Qwen 3.8 Flash Next packs 176B total parameters of broad world knowledge while activating just 6B per token, letting it run swiftly on a single X5 (147 TPS) or X3 (48.6 TPS). Complete with native vision and 256K context, it brings big-model breadth to single-pod setups."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "跨领域百科问答与深度咨询",
+              "en": "Broad-Knowledge Q&A & Advisory"
+            },
+            "detail": {
+              "zh": "176B 总参数带来更丰富的冷门知识与行业术语储备，减少中小模型常见的幻觉。",
+              "en": "Leverage 176B total parameters for richer domain terminology, niche facts, and lower hallucination rates."
+            }
+          },
+          {
+            "title": {
+              "zh": "图文结合的文档与屏幕识别",
+              "en": "Multi-Image & Spatial Vision Q&A"
+            },
+            "detail": {
+              "zh": "支持多图对比、空间位置理解与截图文字提取，轻松解读复杂页面或实拍图。",
+              "en": "Compare multiple images, understand spatial layouts, and read text directly from screenshots or photos."
+            }
+          },
+          {
+            "title": {
+              "zh": "高响应速度的日常写作与编程",
+              "en": "High-Speed Daily Writing & Coding"
+            },
+            "detail": {
+              "zh": "单机即可获得超百字/秒的流畅输出体验，适合高频日常交互。",
+              "en": "Enjoy 100+ TPS responsiveness on a single X5 for rapid drafting, translation, and coding."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen38-flash-next-CqWL9x0Z.webp",
@@ -2293,6 +3079,48 @@
         "orin": "",
         "zh": "NVFP4 + FP8",
         "en": "NVFP4 + FP8"
+      },
+      "intro": {
+        "summary": {
+          "zh": "176B 大总参 Qwen 3.8 Flash Next 的未审查开放版本（X5 专享，320K 上下文）",
+          "en": "Uncensored 320K-context edition of the 176B-total Qwen 3.8 Flash Next model for X5 pods."
+        },
+        "overview": {
+          "zh": "在 Qwen 3.8 Flash Next（176B-A6B）广博知识面的基础上解除了额外内容审查限制，并将上下文窗口扩展至 320K。适合在单台 X5 上进行题材不受限的深度写作、角色扮演、安全分析与长篇素材整合。",
+          "en": "Builds on the 176B-A6B Qwen 3.8 Flash Next foundation with uncensored alignment and an extended 320K context window on a single X5 pod—ideal for unrestricted creative writing, roleplay, and security research."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "博学型角色扮演与世界观构建",
+              "en": "Knowledge-Rich Roleplay & Worldbuilding"
+            },
+            "detail": {
+              "zh": "兼具 176B 的历史文化知识储备与未审查自由度，塑造真实立体的架空或历史人物对话。",
+              "en": "Combine 176B cultural and historical breadth with uncensored freedom for lifelike characters and worlds."
+            }
+          },
+          {
+            "title": {
+              "zh": "敏感业务与网络安全研究",
+              "en": "Security & Risk Text Analysis"
+            },
+            "detail": {
+              "zh": "在本地分析漏洞利用逻辑、反诈话术样本或舆情风险文本，不会因触发关键词被拦截。",
+              "en": "Analyze vulnerability logic, scam transcripts, or sensitive compliance cases without false-positive refusals."
+            }
+          },
+          {
+            "title": {
+              "zh": "32 万字级长文续写与汇编",
+              "en": "320K-Context Manuscript Development"
+            },
+            "detail": {
+              "zh": "依托大上下文处理长篇书稿、剧本杀全套设定或多章节资料整合。",
+              "en": "Develop multi-chapter manuscripts, tabletop campaign books, and long research compilations."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -2440,6 +3268,48 @@
         "zh": "Q4_K_M + MTP",
         "en": "Q4_K_M + MTP"
       },
+      "intro": {
+        "summary": {
+          "zh": "仅需约 12 GiB 显存的轻量全能未审查模型，兼具看图、深度思考与 256K 长上下文",
+          "en": "Compact ~12 GiB uncensored 9B multimodal LLM with vision, reasoning, tool calling, and 256K context."
+        },
+        "overview": {
+          "zh": "Qwen 3.5 9B 未审查版是一款“小身材、全功能”的轻量级多模态大模型：显存占用仅约 12 GiB，可与其他各类 AI 模型轻松同机共存，却完整具备看图理解、思维链推理、工具调用、256K 长上下文以及未审查自由表达能力，在 X5 和 X3 上都能流畅运行。",
+          "en": "Qwen 3.5 9B Uncensored packs full multimodal capabilities into a ~12 GiB memory footprint so it can easily co-reside alongside other AI services. Despite its compact size, it supports image understanding, reasoning, tool calling, 256K context, and uncensored responses on both X5 and X3."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "多服务共存时的常驻聊天与创意助手",
+              "en": "Always-On Co-Resident Creative Assistant"
+            },
+            "detail": {
+              "zh": "低显存占用让算力舱同时跑着生图、语音、OCR 模型时，依然能常驻一个聪明的未审查对话模型。",
+              "en": "Keep a capable uncensored chat and vision model resident alongside image, speech, and OCR models without memory pressure."
+            }
+          },
+          {
+            "title": {
+              "zh": "自由题材故事写作与互动对话",
+              "en": "Expressive Storytelling & Interactive Chat"
+            },
+            "detail": {
+              "zh": "针对创意叙事与角色互动做过优化，文风生动自然且无机械说教。",
+              "en": "Tuned for vivid narrative prose and character interaction without preachy refusals."
+            }
+          },
+          {
+            "title": {
+              "zh": "轻量看图问答与工具自动化",
+              "en": "Lightweight Vision Q&A & Automation"
+            },
+            "detail": {
+              "zh": "日常识别图片内容、提取小票/截图信息或驱动轻量级自动化脚本。",
+              "en": "Inspect everyday photos, receipts, and screenshots or run lightweight tool-calling scripts."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen35-9b-wxQyeeH6.webp",
@@ -2577,6 +3447,48 @@
         "orin": "Q4_K_M",
         "zh": "Q4_K_M",
         "en": "Q4_K_M"
+      },
+      "intro": {
+        "summary": {
+          "zh": "专精 3D 建模代码与 CAD 脚本生成的多模态模型，让文字或参考图直接变成可编辑 3D 模型",
+          "en": "Specialized 9B multimodal model that turns text prompts, CAD sketches, or reference images into executable 3D/CAD code."
+        },
+        "overview": {
+          "zh": "Dust Research v1 9B 是一款面向三维设计与工程制造的垂直领域多模态大模型（集成 Sand3D 能力）。它能看懂产品草图、工程照片或自然语言描述，并直接生成规范的参数化 3D 建模代码与 CAD 脚本，显存占用仅约 12 GiB，方便与本地设计工具链无缝联动。",
+          "en": "Dust Research v1 9B is a domain-specialized multimodal model (powered by Sand3D) built for 3D design and CAD engineering. Given a text description, technical sketch, or reference photo, it generates parametric 3D modeling and CAD code in a compact ~12 GiB footprint."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "一句话或一张图生成 3D 打印零件",
+              "en": "Text/Image to Parametric 3D Parts"
+            },
+            "detail": {
+              "zh": "描述尺寸结构或上传零件参考图，生成可直接在 CAD / Blender / OpenSCAD 等环境中修改的参数化代码。",
+              "en": "Describe dimensions or upload a part photo to generate editable parametric CAD/3D scripts for 3D printing."
+            }
+          },
+          {
+            "title": {
+              "zh": "工业设计与机械原型快速迭代",
+              "en": "Rapid Mechanical Prototyping"
+            },
+            "detail": {
+              "zh": "通过自然语言对话快速调整孔位、倒角、壁厚等几何参数，加速硬件与结构件打样。",
+              "en": "Iterate on mounting holes, fillets, and wall thicknesses conversationally to speed up hardware prototyping."
+            }
+          },
+          {
+            "title": {
+              "zh": "三维场景与数字资产代码辅助",
+              "en": "Procedural 3D Asset Scripting"
+            },
+            "detail": {
+              "zh": "辅助游戏、仿真或建筑可视化开发者批量编写程序化三维几何生成脚本。",
+              "en": "Help game, simulation, and visualization developers write procedural 3D geometry scripts."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -2720,6 +3632,48 @@
         "zh": "IQ4_NL",
         "en": "IQ4_NL"
       },
+      "intro": {
+        "summary": {
+          "zh": "超低显存占用（约 5 GiB）的极速图文小模型，适合高频轻量问答、网页总结与后台常驻",
+          "en": "Ultra-light ~5 GiB multimodal 4B model delivering instant responses for web summarization, vision, and background tasks."
+        },
+        "overview": {
+          "zh": "Qwen 3.5 4B 是一款极致轻巧的多模态图文模型，仅占用约 5 GiB 显存，首字延迟低至 64ms（X5），单流速度近 120 TPS。非常适合作为浏览器插件划词总结、桌面快捷问答、图片快速识读等需要“随时待命、零等待、几乎不占资源”的常驻底座模型。",
+          "en": "Qwen 3.5 4B is a featherweight multimodal model using only ~5 GiB of memory while responding in ~64ms at nearly 120 TPS on X5. It is perfect as an always-on background engine for browser extensions, instant pop-up Q&A, and quick image reading."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "浏览器插件网页速读与划词解释",
+              "en": "Instant Browser Page Summarization"
+            },
+            "detail": {
+              "zh": "浏览长文章或外文资料时瞬间生成要点摘要与术语解释，几乎零等待。",
+              "en": "Summarize web articles and explain highlighted terms instantaneously via browser extensions."
+            }
+          },
+          {
+            "title": {
+              "zh": "后台自动化分类与轻量图文打标",
+              "en": "Automated Note, Mail & Photo Tagging"
+            },
+            "detail": {
+              "zh": "对本地相册图片、笔记、邮件或通知消息进行自动分类、提取标题和打标签。",
+              "en": "Classify incoming emails, notes, and local photos automatically with minimal GPU overhead."
+            }
+          },
+          {
+            "title": {
+              "zh": "资源受限环境下的常驻辅助模型",
+              "en": "Low-Overhead Companion Model"
+            },
+            "detail": {
+              "zh": "在运行大型主力模型的同时保留一个极低开销的“快问快答”副模型分担简单任务。",
+              "en": "Run alongside heavy models to offload simple routing, rewriting, and quick Q&A tasks."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen35-4b-CMF3Ai1Y.webp",
@@ -2858,6 +3812,48 @@
         "zh": "Online FP8 W8A8 / FP8 Marlin W8A16",
         "en": "Online FP8 W8A8 / FP8 Marlin W8A16"
       },
+      "intro": {
+        "summary": {
+          "zh": "专精看图理解与画面目标框定位（Bounding Box）的高吞吐视觉语言模型（内置 4B / 8B 双规格）",
+          "en": "High-throughput vision-language model (4B & 8B) specialized in visual Q&A and precise bounding-box object grounding."
+        },
+        "overview": {
+          "zh": "Qwen3-VL 专注于精准的图像视觉理解与空间定位，提供 4B（极速轻量）与 8B（更强细节理解）两档规格可选。除了常规看图问答与图文提取外，它还擅长在画面中找出指定物体并输出精确的坐标边界框（bbox），非常适合视觉自动化、桌面/网页 GUI Agent 与安防巡检分析。",
+          "en": "Qwen3-VL specializes in visual comprehension and spatial grounding, offering selectable 4B (ultra-fast) and 8B (finer detail) sizes. Beyond rich image Q&A, it accurately locates multiple objects with bounding-box coordinates—ideal for GUI automation, visual inspection, and smart monitoring."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "画面物体识别与精确坐标定位",
+              "en": "Visual Object Grounding & Auto-Labeling"
+            },
+            "detail": {
+              "zh": "不仅回答图里有什么，还能框出指定目标在画面中的准确位置，供下游程序裁剪或标注。",
+              "en": "Detect requested objects and return bounding-box coordinates for automated cropping or dataset labeling."
+            }
+          },
+          {
+            "title": {
+              "zh": "屏幕界面理解与 GUI 自动化辅助",
+              "en": "Screen & GUI Agent Grounding"
+            },
+            "detail": {
+              "zh": "看懂软件或网页截图中按钮、输入框和图标的位置与含义，辅助自动化脚本操作。",
+              "en": "Locate buttons, inputs, and icons on app screenshots to drive automated UI testing and agents."
+            }
+          },
+          {
+            "title": {
+              "zh": "监控抓拍与相册多图批量语义检索",
+              "en": "High-Concurrency Visual Scene Inspection"
+            },
+            "detail": {
+              "zh": "高并发（8 并发可达 230～370 TPS）批量分析抓拍画面，识别异常场景或生成结构化描述。",
+              "en": "Analyze batches of camera snapshots or photo libraries concurrently to flag events and generate structured descriptions."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen3-vl-D3oYoTuw.webp",
@@ -2990,6 +3986,48 @@
         "orin": "Q4_1",
         "zh": "Q4_1",
         "en": "Q4_1"
+      },
+      "intro": {
+        "summary": {
+          "zh": "主打超高速纯文本生成的轻量稀疏大模型，单台 X5 可达 231 TPS、X3 可达 125 TPS",
+          "en": "Speed-focused sparse text LLM delivering blistering 231 TPS on X5 and 125 TPS on X3 with 256K context."
+        },
+        "overview": {
+          "zh": "Flint（39.8B 总参数 / 2.5B 激活）以“极致解码速度 + 低显存占用”为核心亮点：显存预算仅约 27 GiB，却能在单台 X5 上飙出 231.5 TPS 的单流生成速度（在 X3 上也超过 125 TPS），同时支持 256K 长上下文。如果你最看重纯文本对话、代码草拟和批量文本处理的绝对速度，Flint 是极爽快的加速器。",
+          "en": "Flint (39.8B total / 2.5B active) is engineered for raw text generation speed in a modest ~27 GiB memory footprint, hitting 231.5 TPS on a single X5 and 125.4 TPS on X3 with a 256K context window—built for users who want instant, lag-free text output."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "行云流水的实时编程与文案草拟",
+              "en": "Zero-Wait Coding & Copy Drafting"
+            },
+            "detail": {
+              "zh": "每秒两百余字的输出让大段代码、长篇大纲与改写版本在眨眼间完成，思路完全不被打断。",
+              "en": "At 230+ tokens/s, full code files, outlines, and multiple draft variations appear almost instantly."
+            }
+          },
+          {
+            "title": {
+              "zh": "大批量文档清洗、摘要与改写",
+              "en": "Bulk Document Cleaning & Summarization"
+            },
+            "detail": {
+              "zh": "在 X5/X3 上以高并发吞吐快速处理成百上千篇笔记、资讯文章、会议草稿的整理归档。",
+              "en": "Crunch through hundreds of articles, notes, and raw transcripts quickly on a single pod."
+            }
+          },
+          {
+            "title": {
+              "zh": "X3 算力舱上的高速长上下文主力",
+              "en": "High-Speed 256K LLM for X3 Pods"
+            },
+            "detail": {
+              "zh": "在 64GB 的 X3 上也能轻松突破 125 TPS 并支持 256K 上下文，兼顾速度与长文阅读。",
+              "en": "Get 125+ TPS and full 256K context even on a single 64GB X3 pod."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "contain",
@@ -3136,6 +4174,48 @@
         "orin": "IQ2_M",
         "zh": "MXFP4 + NVFP4 + MTP / IQ2_M",
         "en": "MXFP4 + NVFP4 + MTP / IQ2_M"
+      },
+      "intro": {
+        "summary": {
+          "zh": "125B 大总参的跨档位多模态推理模型，支持单机 X3/X5 到双机 X5 弹性扩展",
+          "en": "125B-total multimodal reasoning LLM scaling flexibly from a single X3 or X5 up to dual-X5 clusters."
+        },
+        "overview": {
+          "zh": "LingSante 3.1 Air VL（124.8B 总参数 / 5.5B 激活）集成了视觉图像理解、深度思维链推理、工具调用与 128K～256K 长上下文。它对不同硬件做了自适应分级：单台 X5 可高速流畅运行，两台 X5 并联可进一步解锁 16 并发 515 TPS 超高吞吐，而在 64GB 的 X3 上也会自动切换高压缩档位运行。",
+          "en": "LingSante 3.1 Air VL (124.8B total / 5.5B active) unites visual understanding, chain-of-thought reasoning, tool calling, and 128K–256K context. It adapts smoothly across hardware tiers—from automatic compact quantization on 64GB X3 to fast single-X5 serving and 515 TPS 16-way concurrency on dual X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "复杂图表与工程图纸推理问答",
+              "en": "Complex Diagram & Data Reasoning"
+            },
+            "detail": {
+              "zh": "结合百亿级知识底蕴与思维链能力，解读多步逻辑图表、技术架构图与实验数据截图。",
+              "en": "Combine 125B-scale knowledge with chain-of-thought reasoning to analyze technical diagrams and experimental plots."
+            }
+          },
+          {
+            "title": {
+              "zh": "弹性扩容的团队多模态 Agent 服务",
+              "en": "Scalable Team Multimodal Agent"
+            },
+            "detail": {
+              "zh": "单机即可起步使用，后续增加第二台 X5 时可直接无缝升级为 16 并发高吞吐团队服务。",
+              "en": "Start on a single pod and scale out to dual-X5 16-way concurrency as team demand grows."
+            }
+          },
+          {
+            "title": {
+              "zh": "长篇图文报告综合助理",
+              "en": "Long-Context Visual Research Assistant"
+            },
+            "detail": {
+              "zh": "在 128K～256K 上下文中结合多张参考图与长文本背景，完成调研归纳与结构化输出。",
+              "en": "Synthesize multiple reference images and long background texts into structured reports."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -3291,6 +4371,48 @@
         "zh": "NVFP4 / Q4_K_M",
         "en": "NVFP4 / Q4_K_M"
       },
+      "intro": {
+        "summary": {
+          "zh": "基于 Google Gemma 4 31B 稠密架构的全功能未审查多模态模型，擅长多语种写作、思考与看图",
+          "en": "Dense 31B uncensored multimodal model based on Google Gemma 4 with vision, reasoning, tool calling, and 256K context."
+        },
+        "overview": {
+          "zh": "Gemma 4 31B IT Heretic 基于 Google 新一代 310 亿稠密参数模型打造，去除了原版过于保守的安全拒答限制（Heretic 未审查调优），同时完整保留了原生看图理解、深度思考推理、工具调用与最高 256K 长上下文能力。在多语种表达、创意文风与细腻图文推理上独具特色。",
+          "en": "Built on Google's dense 31B Gemma 4 architecture with Heretic uncensored tuning, this model removes overly rigid refusals while preserving native image understanding, chain-of-thought reasoning, tool calling, and up to 256K context—excelling at multilingual nuance and creative prose."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "多语种文学翻译与地道外文写作",
+              "en": "Multilingual Creative & Idiomatic Writing"
+            },
+            "detail": {
+              "zh": "继承 Gemma 系列扎实的多语言语料优势，在英文、日文、欧洲语种及跨文化创意写作上文风自然地道。",
+              "en": "Deliver natural, idiomatic writing and literary translation across English, European languages, Japanese, and Chinese."
+            }
+          },
+          {
+            "title": {
+              "zh": "无审查限制的图文分析与深度推理",
+              "en": "Unrestricted Visual & Analytical Reasoning"
+            },
+            "detail": {
+              "zh": "自由分析艺术作品、医学/安全参考图或敏感讨论议题，结合思维链给出客观详尽的解答。",
+              "en": "Analyze artwork, research imagery, or sensitive topics objectively with step-by-step reasoning."
+            }
+          },
+          {
+            "title": {
+              "zh": "单机稠密大模型独立思考对比",
+              "en": "Second-Opinion Reasoning & Critique"
+            },
+            "detail": {
+              "zh": "与 Qwen、DeepSeek 系列形成互补视角，适合在重要决策、代码评审或头脑风暴时交叉验证观点。",
+              "en": "Provide a distinct architectural perspective alongside Qwen and DeepSeek models for cross-checking ideas and code."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/gemma4-31b-heretic-DfHEppRt.webp",
@@ -3435,6 +4557,48 @@
         "zh": "Q4_K_M",
         "en": "Q4_K_M"
       },
+      "intro": {
+        "summary": {
+          "zh": "NVIDIA 出品的轻量高响应 Agent 模型，仅约 8.5 GiB 显存即支持可控思考、工具调用与 256K 上下文",
+          "en": "NVIDIA lightweight ~8.5 GiB agentic LLM offering controllable reasoning, tool calling, and 256K context at ~100 TPS."
+        },
+        "overview": {
+          "zh": "Nemotron 3.5 Bolt E4B 是由 NVIDIA 针对高效推理与智能体场景设计的轻量级语言模型。它仅需约 8.5 GiB 显存，在 X5（108 TPS）和 X3（86 TPS）上都能飞快运行，却同时支持“按需开关的可控深度思考”、规范的工具函数调用以及高达 256K 的长上下文，是构建低资源占用本地 Agent 的利器。",
+          "en": "Nemotron 3.5 Bolt E4B is NVIDIA's compact efficiency-first LLM built for fast chat and agentic workflows. Using just ~8.5 GiB of memory, it runs at 86–108 TPS across X3 and X5 while supporting controllable thinking, reliable tool calling, and a 256K context window."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "轻量常驻智能家居与个人自动化 Agent",
+              "en": "Always-On Voice & Automation Agent"
+            },
+            "detail": {
+              "zh": "极低显存开销可 24 小时常驻后台，快速响应语音助手指令并调用日程、设备控制或搜索工具。",
+              "en": "Stay resident 24/7 with minimal memory use to handle voice commands, calendar actions, and smart workflows."
+            }
+          },
+          {
+            "title": {
+              "zh": "快慢双模式弹性问答",
+              "en": "On-Demand Fast vs. Deep Thinking"
+            },
+            "detail": {
+              "zh": "简单问题关闭思考瞬间秒回，遇到逻辑计算或规划难题开启思考链确保准确度。",
+              "en": "Toggle thinking off for instant everyday answers or turn it on for multi-step logic and planning."
+            }
+          },
+          {
+            "title": {
+              "zh": "长篇日志与文档低成本快速检索归纳",
+              "en": "Low-Footprint 256K Log & Doc Triage"
+            },
+            "detail": {
+              "zh": "利用 256K 长上下文在小显存预算下处理长篇运行日志、技术文档或聊天记录总结。",
+              "en": "Summarize lengthy server logs, chat histories, and docs within a tiny memory budget."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/nemotron35-bolt-cover-CHBCXaZJ.webp",
@@ -3571,6 +4735,48 @@
         "zh": "Q8_0",
         "en": "Q8_0"
       },
+      "intro": {
+        "summary": {
+          "zh": "仅需约 3 GiB 显存的超袖珍高速中文对话模型，支持 128K 长上下文",
+          "en": "Pocket-sized ~3 GiB Chinese-fluent chat LLM supporting 128K context with snappy response speeds."
+        },
+        "overview": {
+          "zh": "MiniCPM5-2B 是目前模型广场中最轻巧的语言模型之一，显存占用仅约 3 GiB 左右，在任何算力舱的剩余零碎显存中都能轻松塞下。虽然体积只有 2B，但在中文日常问答、文本改写、摘要提炼上依然干净利落，并支持高达 128K 的长上下文窗口。",
+          "en": "MiniCPM5-2B is one of the smallest chat LLMs in the store, requiring only ~3 GiB of memory so it fits into leftover headroom on any pod. Despite its 2B size, it handles everyday Chinese chat, rewriting, and summarization briskly with a 128K context window."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "零负担后台文本润色与翻译改写",
+              "en": "Zero-Burden Writing & Input Polishing"
+            },
+            "detail": {
+              "zh": "作为输入法增强、笔记润色、标题生成等高频小工具的本地后端，几乎不占算力资源。",
+              "en": "Power input enhancement, note polishing, and headline generation with negligible memory impact."
+            }
+          },
+          {
+            "title": {
+              "zh": "多模型流水线中的高速预处理路由",
+              "en": "Fast Intent Routing & Pre-Processing"
+            },
+            "detail": {
+              "zh": "在大工作流前端负责意图识别、关键词提取或初步筛选，再把复杂问题转交给大模型。",
+              "en": "Classify user intent, extract keywords, and triage requests ahead of larger downstream models."
+            }
+          },
+          {
+            "title": {
+              "zh": "满载算力舱上的应急常驻对话助手",
+              "en": "Ultra-Compact Fallback Chat Assistant"
+            },
+            "detail": {
+              "zh": "当显存几乎被大型视频/生图模型占满时，仍能并行保留一个响应迅速的 128K 文本助手。",
+              "en": "Keep a responsive 128K-context text assistant running even when heavy video or image models fill most of your VRAM."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/mini-cpm5-2b-cover-DHHcKk3u.webp",
@@ -3665,6 +4871,48 @@
         "orin": "",
         "zh": "BF16",
         "en": "BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "双台 X5 协同满精度有声视频生成模型，约半分钟即可生成音画同步的动态短片",
+          "en": "Full-BF16 dual-X5 video-and-audio generation model producing synchronized clips in ~36 seconds."
+        },
+        "overview": {
+          "zh": "MiniMax H3 Duo 是专为两台 X5 算力舱并联打造的高品质音视频联合生成版本。采用零降精度的满血 BF16 20 步精细采样，不仅能根据提示词生成自然流畅的动态视频画面，还能同步合成与之匹配的环境音或音效，约 36 秒即可产出一支高质感有声短片。",
+          "en": "MiniMax H3 Duo is a dual-X5 collaborative video-and-audio generation model running in full BF16 precision with 20-step sampling. It synthesizes smooth motion video together with synchronized ambient audio or sound effects in roughly 36 seconds per clip."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "音画一体的短视频素材快速创作",
+              "en": "Synchronized Video + Audio Clips"
+            },
+            "detail": {
+              "zh": "无需后期单独配音效，直接输入画面与声音描述即可生成带配套声效的视频镜头。",
+              "en": "Generate dynamic video shots with matching ambient sound effects directly from a prompt without manual foley."
+            }
+          },
+          {
+            "title": {
+              "zh": "广告创意分镜与动态视觉预演",
+              "en": "Rapid Storyboard & Ad Pre-Visualization"
+            },
+            "detail": {
+              "zh": "半分钟级的出片速度让导演和设计师可以现场快速尝试多种运镜、光影与氛围方案。",
+              "en": "Iterate on camera movement, lighting, and mood concepts in ~36 seconds per shot during creative reviews."
+            }
+          },
+          {
+            "title": {
+              "zh": "社交媒体动态封面与吸睛动效",
+              "en": "Original Social Media Motion Assets"
+            },
+            "detail": {
+              "zh": "为文章、播客、电商展示页制作独一无二的本地原创动态短片。",
+              "en": "Create original animated headers, product atmosphere clips, and social posts privately on-premise."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -3797,6 +5045,48 @@
         "zh": "MXFP8 + FP8 + INT8 / INT8",
         "en": "MXFP8 + FP8 + INT8 / INT8"
       },
+      "intro": {
+        "summary": {
+          "zh": "支持多达 9 张参考图混合驱动的多模态生视频主力模型，单台 X5 或 X3 均可运行",
+          "en": "Versatile single-pod video generation model supporting text-to-video and up to 9-image reference-driven video on X5 and X3."
+        },
+        "overview": {
+          "zh": "MiniMax H3 是功能最全面的单机视频生成版本，兼容 X5 与 X3 算力舱。除了文生视频和首尾帧生视频外，它最大的特色是支持“多图多素材参考生视频”（最多可同时传入 9 张参考图片/角色与道具素材），让生成视频中的人物长相、服装和场景风格保持高度一致，最高支持 1344×768 高清画幅。",
+          "en": "MiniMax H3 is a full-featured single-pod video generator running on both X5 and X3. Beyond text-to-video and first/last-frame control, it supports multi-reference generation (up to 9 reference images/assets) at resolutions up to 1344×768 to keep characters, outfits, and scenes consistent across shots."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "角色与商品一致的连续短剧分镜",
+              "en": "Character-Consistent Story Shots"
+            },
+            "detail": {
+              "zh": "上传主角定妆照、服装图与背景图作为多图参考，让不同镜头里的同一个角色不“变脸”。",
+              "en": "Supply character portraits, props, and backgrounds together so subjects stay consistent from shot to shot."
+            }
+          },
+          {
+            "title": {
+              "zh": "电商静态商品图转动态展示视频",
+              "en": "Static Product Photo to Motion Video"
+            },
+            "detail": {
+              "zh": "基于实拍商品图片生成模特展示、光影流转或场景互动视频，提升商品详情页转化率。",
+              "en": "Turn still product photos into dynamic lifestyle or showcase videos for e-commerce listings."
+            }
+          },
+          {
+            "title": {
+              "zh": "首尾帧可控转场动画",
+              "en": "First-to-Last Frame Transitions"
+            },
+            "detail": {
+              "zh": "指定起始画面与结束画面，自动补全中间平滑自然的运动过渡镜头。",
+              "en": "Provide start and end keyframes to synthesize smooth, natural motion transitions between scenes."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/minimax-h3-CK1Wm2Fq.webp",
@@ -3885,6 +5175,48 @@
         "orin": "",
         "zh": "FP8 + NVFP4",
         "en": "FP8 + NVFP4"
+      },
+      "intro": {
+        "summary": {
+          "zh": "专为单台 X5 深度瘦身提速的视频生成版本，兼顾 28 秒快速出片与最长 15 秒长镜头",
+          "en": "Speed- and memory-optimized single-X5 video generator producing 5s clips in ~28s and supporting up to 15s shots."
+        },
+        "overview": {
+          "zh": "MiniMax H3 Sol（Solo 单机极速版）针对单台 X5 算力舱做了大幅显存瘦身与两阶段加速：1 秒短预览仅需约 5 秒，5 秒标准视频仅需约 28 秒，比常规单机版快近一倍，且支持生成最长 15 秒、最高 1344×768 分辨率的连贯视频，非常适合在单台 X5 上高频试错出片。",
+          "en": "MiniMax H3 Sol is a streamlined single-X5 edition engineered for fast turnaround and lower memory pressure: ~5s for a 1s preview and ~28s for a 5s clip, while supporting continuous shots up to 15 seconds and 1344×768 resolution."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "5 秒极速样片草稿预览",
+              "en": "5-Second Rapid Draft Previews"
+            },
+            "detail": {
+              "zh": "先用数秒时间快速验证提示词构图与动作方向，确认满意后再渲染高清长片段。",
+              "en": "Validate composition and motion direction in seconds before committing to longer HD renders."
+            }
+          },
+          {
+            "title": {
+              "zh": "最长 15 秒的一镜到底动态画面",
+              "en": "Extended Up-to-15s Continuous Shots"
+            },
+            "detail": {
+              "zh": "突破常规 4～5 秒短视频限制，生成叙事更完整、动作更舒展的 10～15 秒长镜头。",
+              "en": "Generate longer 10–15 second continuous takes with fuller action arcs and atmosphere."
+            }
+          },
+          {
+            "title": {
+              "zh": "单机高频短视频内容生产",
+              "en": "High-Cadence Solo Video Creation"
+            },
+            "detail": {
+              "zh": "半分钟一张 5 秒成片的效率，满足自媒体创作者在单台 X5 上批量制作配画素材。",
+              "en": "Produce B-roll and visual backgrounds rapidly on a single X5 pod."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -4016,6 +5348,48 @@
         "orin": "BF16",
         "zh": "NVFP4 / FP8 USP / BF16",
         "en": "NVFP4 / FP8 USP / BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "集视频生成、智能拆词、TTS 语音配音与自动烧录字幕于一体的一站式成片模型（双 X5 可开真 2K）",
+          "en": "All-in-one video production model combining video generation, prompt expansion, TTS voiceover, and burned-in subtitles (up to native 2K on dual X5)."
+        },
+        "overview": {
+          "zh": "Pika H3 Flex Turbo 不只是生视频模型，更是一套本地“一句话出成片”流水线：它内置轻量大模型自动扩写分镜提示词，支持文生视频、图生视频与参考生视频，并能用内置 TTS 自动配音、叠加上多档样式字幕！单台 X3（480p）、单台 X5（768p）均可运行，双台 X5 并联更能独家解锁 2560×1440 真 2K 超清画质。",
+          "en": "Pika H3 Flex Turbo is a complete prompt-to-finished-video pipeline: it expands prompts automatically, supports text/image/reference-to-video, and adds synchronized TTS voiceover plus styled subtitles. It scales from X3 (480p) and single X5 (768p) up to native 2560×1440 2K on dual X5 pods."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "一句话生成带配音和字幕的解说短片",
+              "en": "One-Prompt Narrated & Subtitled Videos"
+            },
+            "detail": {
+              "zh": "输入简单创意即可自动完成画面生成、旁白朗读与字幕排版，直接导出可发布的完整短视频。",
+              "en": "Turn a brief idea into a finished clip complete with motion visuals, spoken narration, and styled captions."
+            }
+          },
+          {
+            "title": {
+              "zh": "双 X5 真 2K 超清宣传片镜头制作",
+              "en": "Native 2K Ultra-HD Showcase Shots"
+            },
+            "detail": {
+              "zh": "在双机 X5 模式下直接输出 2560×1440 高清画质，满足大屏展播、企业宣传与精细视觉创作需求。",
+              "en": "Render crisp 2560×1440 2K footage on dual X5 pods for large displays and premium promotional videos."
+            }
+          },
+          {
+            "title": {
+              "zh": "照片复活与参考角色配音演绎",
+              "en": "Reference Image to Talking/Narrated Clips"
+            },
+            "detail": {
+              "zh": "上传人物或产品参考图，生成带台词配音与对应字幕的生动演绎视频。",
+              "en": "Animate reference photos or characters alongside matching voiceover dialogue and captions."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -4180,6 +5554,48 @@
         "zh": "随工作流模型",
         "en": "Workflow-defined"
       },
+      "intro": {
+        "summary": {
+          "zh": "专业级可视化节点式 AI 绘画与视频工作流平台，自由拖拽拼装无限创意管线",
+          "en": "Node-based visual AI workflow studio for building custom image and video generation pipelines with built-in file management."
+        },
+        "overview": {
+          "zh": "ComfyUI 2 不是单一固定模型，而是业内最强大的“乐高式”可视化 AI 图像与视频创作工作台。你可以通过连线节点自由组合各类底模、LoRA 风格插件、ControlNet 姿态控制、局部重绘与高清放大流程，并内置直观的模型与输出文件管理器，支持灵活部署到指定的 X5 或 X3 算力舱。",
+          "en": "ComfyUI 2 is a visual node-graph studio rather than a single fixed model. Wire together custom checkpoints, LoRAs, ControlNet guides, inpainting, and upscaling nodes into reusable image/video pipelines—complete with a built-in file manager for models and outputs on X5 or X3."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "高度可控的商业视觉与海报设计",
+              "en": "Precision Controlled Design Workflows"
+            },
+            "detail": {
+              "zh": "结合线稿控制、姿势绑定、风格 LoRA 与多步精修，精确控制构图的每一处细节。",
+              "en": "Combine sketch guides, pose control, style LoRAs, and multi-pass refinement for exact creative control."
+            }
+          },
+          {
+            "title": {
+              "zh": "导入社区成熟工作流一键复现批量出图",
+              "en": "Reusable Batch Production Pipelines"
+            },
+            "detail": {
+              "zh": "直接拖入现成的 JSON 工作流模板，在本地私有算力舱上无限量批量跑图。",
+              "en": "Import community workflow graphs and run unlimited batch image/video jobs locally."
+            }
+          },
+          {
+            "title": {
+              "zh": "自定义模型与私有 LoRA 实验室",
+              "en": "Custom Checkpoint & Private LoRA Studio"
+            },
+            "detail": {
+              "zh": "通过内置文件管理器上传企业或个人训练的专属模型权重，搭建内部定制视觉生产线。",
+              "en": "Upload custom weights and proprietary LoRAs via the built-in file manager for bespoke asset production."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/comfyui-banner-DIYH9zBQ.webp",
@@ -4301,6 +5717,48 @@
         "orin": "INT8 W8A8",
         "zh": "NVFP4 + FA4 / INT8 W8A8",
         "en": "NVFP4 + FA4 / INT8 W8A8"
+      },
+      "intro": {
+        "summary": {
+          "zh": "以“图片内精准中英文字排版”与局部改图见长的平面设计级文生图模型",
+          "en": "Design-grade image generation and inpainting model renowned for crisp, accurate embedded typography and layouts."
+        },
+        "overview": {
+          "zh": "传统生图模型在画海报标题、招牌文字时经常出现乱码拼错，而 Ideogram 4.6 Dev 的拿手绝活正是“精准文字渲染与平面排版美学”，同时具备 Snapback 局部涂抹编辑能力。在 X5 上仅需约 4 秒即可生成一张 1024×1024 高清设计图，是做海报、Logo 灵感、电商横幅和带字封面图的神器。",
+          "en": "While most diffusion models garble text inside images, Ideogram 4.6 Dev excels at rendering crisp, accurately spelled typography alongside strong graphic design aesthetics and localized editing—generating a 1024×1024 image in ~4.2s on X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "直接带标语文字的海报、封面与 Banner",
+              "en": "Posters, Covers & Banners with Live Text"
+            },
+            "detail": {
+              "zh": "一句提示词同时生成精美画面与排版考究、拼写准确的标题字样，省去大量后期加字排版工夫。",
+              "en": "Generate complete posters, video thumbnails, and banners with clean, accurately rendered headlines built right in."
+            }
+          },
+          {
+            "title": {
+              "zh": "品牌 Logo、徽章与包装视觉提案",
+              "en": "Logo, Badge & Packaging Concepts"
+            },
+            "detail": {
+              "zh": "快速探索字体艺术、扁平插画、潮牌印花与产品外包装的多种视觉设计方向。",
+              "en": "Explore lettering styles, vector-like emblems, apparel graphics, and packaging mockups rapidly."
+            }
+          },
+          {
+            "title": {
+              "zh": "局部涂抹改字与画面元素替换",
+              "en": "Localized Text & Element Editing"
+            },
+            "detail": {
+              "zh": "对已有图片中的文字标牌、背景装饰或局部物品进行精准重绘修改，保持周围光影自然融合。",
+              "en": "Modify signs, replace props, or retouch specific regions of an image seamlessly."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -4444,6 +5902,48 @@
         "zh": "NVFP4 + MXFP8 / W8A8 / W4A16",
         "en": "NVFP4 + MXFP8 / W8A8 / W4A16"
       },
+      "intro": {
+        "summary": {
+          "zh": "原生直出 2048×2048（2K 超清）摄影级画质并支持参考图编辑的旗舰图像生成模型",
+          "en": "Flagship native 2K (2048×2048) photorealistic image generation and reference-guided editing model."
+        },
+        "overview": {
+          "zh": "MiniMax-H3-Image 是一款参数规模高达 33.1B 的重量级旗舰生图模型，原生支持 2048×2048（400 万像素真 2K）超清分辨率直出，仅需 6 步采样在 X5 上约 6.6 秒即可出图（X3 亦稳定支持无爆显存）。它在真实人像质感、复杂光影构图以及基于参考图的 2K 图像编辑上表现极为出色。",
+          "en": "MiniMax-H3-Image is a 33.1B-parameter flagship diffusion model generating native 2048×2048 (4MP 2K) images in just 6 steps (~6.6s on X5, with stable zero-OOM 2K support on X3). It delivers standout photorealism, cinematic lighting, and high-resolution reference-image editing."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "2K 商业摄影级人像与产品大片",
+              "en": "Native 2K Commercial Photography"
+            },
+            "detail": {
+              "zh": "无需额外超分放大即可直接获得皮肤纹理、织物细节与金属反光清晰锐利的 2048×2048 大图。",
+              "en": "Produce razor-sharp 2048×2048 portraits and product visuals with lifelike textures and lighting out of the box."
+            }
+          },
+          {
+            "title": {
+              "zh": "基于参考图的换装、换景与改图",
+              "en": "2K Reference-Guided Image Editing"
+            },
+            "detail": {
+              "zh": "保持主体特征不变，根据指令自然替换背景环境、服装材质、光影时段或季节氛围。",
+              "en": "Preserve subject identity while changing backgrounds, outfits, lighting conditions, or artistic styles at 2K resolution."
+            }
+          },
+          {
+            "title": {
+              "zh": "影视概念美术与高清壁纸创作",
+              "en": "Concept Art & High-Res Key Visuals"
+            },
+            "detail": {
+              "zh": "用强大的语义理解还原复杂的多主体交互场景与史诗级画面构图。",
+              "en": "Render complex multi-subject compositions and rich atmospheric concept art faithfully."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/minimax-h3-CK1Wm2Fq.webp",
@@ -4579,6 +6079,48 @@
         "orin": "Outlier-BF16 + FP16",
         "zh": "TensorRT FP16 / Outlier-BF16 + FP16",
         "en": "TensorRT FP16 / Outlier-BF16 + FP16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "毫秒级高精度图片与视频自动抠图（去背景）工具，发丝边缘细腻并支持保留视频原音轨",
+          "en": "Millisecond-fast high-precision background removal and matting model for both images and videos with audio preservation."
+        },
+        "overview": {
+          "zh": "BEN3 是专精于“自动背景移除（抠图）”的高速视觉工具模型，不仅能处理单张图片（X5 上 1080p 抠图仅需约 30 毫秒），还能直接对整段视频逐帧精准抠像并保留原始音轨！无论是人物发丝、半透明边缘还是商品轮廓都能干净分离，直接输出透明通道 PNG 或绿幕/抠像视频。",
+          "en": "BEN3 is a dedicated high-speed foreground matting and background removal engine for both still images (~30ms per 1080p frame on X5) and video clips (preserving audio tracks). It cleanly isolates fine hair strands, product contours, and complex edges into transparent cutouts."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "电商商品白底图与透明素材批量制作",
+              "en": "Batch E-Commerce Product Cutouts"
+            },
+            "detail": {
+              "zh": "一秒钟可处理数十张商品实拍图，瞬间去掉杂乱背景生成透明 PNG，直接用于详情页拼版。",
+              "en": "Strip cluttered backgrounds from dozens of product photos per second to create clean transparent PNGs."
+            }
+          },
+          {
+            "title": {
+              "zh": "无绿幕口播与短视频人像抠像",
+              "en": "Green-Screen-Free Video Matting"
+            },
+            "detail": {
+              "zh": "普通房间拍摄的人物视频也能一键抠除背景并保留人声音轨，方便后期自由替换虚拟演播室背景。",
+              "en": "Remove backgrounds from talking-head or creator videos while keeping original audio intact for easy compositing."
+            }
+          },
+          {
+            "title": {
+              "zh": "证件照换底色与设计贴纸提取",
+              "en": "ID Photos & Design Sticker Extraction"
+            },
+            "detail": {
+              "zh": "精准抠出人像、宠物或手绘物体，快速更换红/蓝/白证件底色或制作聊天表情贴纸。",
+              "en": "Isolate portraits, pets, or objects cleanly for ID photo background swaps and graphic stickers."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -4719,6 +6261,48 @@
         "zh": "MXFP8 + SDPA / INT8 + FP16",
         "en": "MXFP8 + SDPA / INT8 + FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "AI 图像超分辨率画质增强模型，将模糊小图或低分生成图一键 2 倍清晰放大",
+          "en": "4B AI image super-resolution model that upscales low-resolution photos and AI art 2× with crisp detail restoration."
+        },
+        "overview": {
+          "zh": "Kandinsky ImageSR 2.0（4B 参数）不是从零画图的模型，而是专门把低清图片“变清晰、变大图”的 AI 超分辨率放大器。它能将 512×512 或 1024×1024 的图片长宽各放大 2 倍（总像素提升 4 倍），在放大的同时智能消除锯齿与噪点、补充真实自然的纹理细节，在 X5 上最快不到 1 秒即可完成。",
+          "en": "Kandinsky ImageSR 2.0 (4B) is a dedicated AI super-resolution upscaler rather than a text-to-image generator. It doubles width and height (4× total pixels) on 512px or 1024px images—removing compression artifacts and reconstructing natural fine details in under a second on X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "老照片、表情包与网图高清修复放大",
+              "en": "Old Photo & Compressed Image Restoration"
+            },
+            "detail": {
+              "zh": "把分辨率不足的历史照片、压缩失真的网络配图或手机远景裁切图恢复成清晰大图。",
+              "en": "Sharpen and enlarge low-res photos, cropped shots, and compressed web images cleanly."
+            }
+          },
+          {
+            "title": {
+              "zh": "AI 生图“先快画草图、再超分出高清大图”",
+              "en": "2K Print Upscaling for AI Artwork"
+            },
+            "detail": {
+              "zh": "配合快速文生图模型先生成 512/1024 图，再用本模型几秒内放大至 2K 打印级清晰度。",
+              "en": "Pair fast 512/1024 image generation with 2× super-resolution to reach crisp 2048px print quality."
+            }
+          },
+          {
+            "title": {
+              "zh": "宣传印刷与大屏展板素材提质",
+              "en": "Print & Presentation Asset Enhancement"
+            },
+            "detail": {
+              "zh": "在印刷画册、易拉宝或高清 PPT 前，对客户提供的低像素 Logo 和配图做无损级放大。",
+              "en": "Upgrade low-resolution client assets and illustrations before large-format printing or 4K presentations."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/kandinsky-image-sr2-DVULkv-0.webp",
@@ -4847,6 +6431,48 @@
         "orin": "FP8 + Marlin W8A16",
         "zh": "FP8 + SDPA / FP8 + Marlin W8A16",
         "en": "FP8 + SDPA / FP8 + Marlin W8A16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "采用大模型自回归架构的 30B 级高语义理解生图模型，擅长精准还原复杂长提示词构图",
+          "en": "30B-A3B autoregressive image generation model built for deep prompt comprehension and complex multi-object scenes."
+        },
+        "overview": {
+          "zh": "Nemotron-Labs-Image-30B-A3B 采用与传统扩散模型不同的“30B 大语言模型级自回归”生图路线。得益于强大的语言模型主干，它对包含复杂空间方位（如“左边穿红衣的人递给右边蓝桌上的猫一本书”）、多重属性约束的长提示词理解非常透彻，适合攻克常规生图模型容易画错关系的复杂构图。",
+          "en": "Nemotron-Labs-Image-30B-A3B uses an LLM-backed 30B-A3B autoregressive image generation architecture. Its language-model backbone gives it unusually strong obedience to intricate spatial relationships, multi-object attribute bindings, and detailed narrative prompts."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "复杂空间关系与多主体精准构图",
+              "en": "Complex Spatial & Multi-Subject Prompts"
+            },
+            "detail": {
+              "zh": "严格按照长段描述中的左右位置、数量、颜色搭配与动作交互生成画面，减少属性串色与漏画。",
+              "en": "Follow detailed instructions specifying exact counts, positions, colors, and interactions across multiple objects."
+            }
+          },
+          {
+            "title": {
+              "zh": "故事绘本插图与分镜精确还原",
+              "en": "Storybook & Script Scene Illustration"
+            },
+            "detail": {
+              "zh": "将小说段落或精细分镜脚本忠实转化为符合剧情逻辑的 1024×1024 插画。",
+              "en": "Translate detailed story paragraphs and screenplay beats into faithful 1024×1024 visual illustrations."
+            }
+          },
+          {
+            "title": {
+              "zh": "创意概念探索与风格对比",
+              "en": "Narrative Visual Concept Exploration"
+            },
+            "detail": {
+              "zh": "与传统扩散生图模型形成独特审美互补，为艺术创作提供更具叙事感的画面表达。",
+              "en": "Complement standard diffusion models with distinct autoregressive composition and aesthetic character."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -4987,6 +6613,48 @@
         "zh": "INT8",
         "en": "INT8"
       },
+      "intro": {
+        "summary": {
+          "zh": "8 步极速出图并支持图片编辑的轻量通用生图模型，在 X5 上最快 1.8 秒一张",
+          "en": "Fast 8-step text-to-image and image-editing model generating 512px images in ~1.8s and 1024px in ~7.4s on X5."
+        },
+        "overview": {
+          "zh": "Qwen Image 2.1 Turbo（7B）主打“中文提示词友好 + 8 步极速出图 + 支持图片修改”。无需编写繁琐的英文咒语，直接输入自然的中文描述即可在数秒内生成配图，同时支持在已有图片基础上按文字指令做编辑调整，是日常最高效省心的轻量级通用配图工具。",
+          "en": "Qwen Image 2.1 Turbo (7B) combines native Chinese/English prompt fluency, 8-step rapid generation, and instruction-based image editing. Generate 512×512 drafts in ~1.8s (or 1024×1024 in ~7.4s) on X5 without convoluted prompt engineering."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "公众号、文章与 PPT 秒级配图",
+              "en": "Instant Blog, Slide & Social Illustrations"
+            },
+            "detail": {
+              "zh": "直接用一句中文描述文章主题，几秒钟就能刷出多张贴合意境的原创无版权配图。",
+              "en": "Describe your topic naturally to produce royalty-free illustrations for articles and slides in seconds."
+            }
+          },
+          {
+            "title": {
+              "zh": "自然语言对话式改图",
+              "en": "Instruction-Based Image Editing"
+            },
+            "detail": {
+              "zh": "上传现有照片或草图，用直白指令修改画面细节、增删元素或切换绘画风格。",
+              "en": "Upload an existing image and adjust details, swap elements, or restyle it via plain-text instructions."
+            }
+          },
+          {
+            "title": {
+              "zh": "灵感草图高频快速抽卡",
+              "en": "Rapid Visual Brainstorming"
+            },
+            "detail": {
+              "zh": "1～7 秒的极速响应非常适合连续批量尝试不同构图、配色和创意方向。",
+              "en": "Iterate quickly across dozens of compositions and color palettes with minimal wait time."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen-image-heretic-3EQYzn6p.webp",
@@ -5126,6 +6794,48 @@
         "zh": "W4A8 / NVFP4 / BF16 / W4A8 / BF16 / GGUF",
         "en": "W4A8 / NVFP4 / BF16 / W4A8 / BF16 / GGUF"
       },
+      "intro": {
+        "summary": {
+          "zh": "解除额外内容过滤限制的 20～25 步精细采样生图模型，适合自由艺术创作",
+          "en": "Uncensored 20–25 step fine-sampling edition of Qwen Image 2.1 for unrestricted artistic and creative illustration."
+        },
+        "overview": {
+          "zh": "Qwen Image 2.1 Heretic 基于 Qwen Image 2.1（7B）采用完整的 20～25 步精细采样，并移除了过度敏感的提示词拦截过滤（未审查版）。支持中英文自然语言描述与最高 1024×1024 画幅，适合对艺术题材自由度、暗黑奇幻美术或写实细节层次有更高要求的创作者。",
+          "en": "Qwen Image 2.1 Heretic runs full 20–25 step fine sampling on the 7B Qwen Image 2.1 backbone with uncensored prompt handling. Supporting natural Chinese/English prompts up to 1024×1024, it caters to unrestricted artistic themes and richer shading detail."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "无题材束缚的独立游戏与小说插画",
+              "en": "Unrestricted Game & Fiction Art"
+            },
+            "detail": {
+              "zh": "自由绘制奇幻战斗、暗黑哥特、复古电影感等容易被常规平台误杀拦截的艺术画面。",
+              "en": "Create dark fantasy, battle scenes, mature drama, and avant-garde art without false-positive safety blocks."
+            }
+          },
+          {
+            "title": {
+              "zh": "20～25 步完整采样质感打磨",
+              "en": "Fine-Grained 25-Step Shading & Texture"
+            },
+            "detail": {
+              "zh": "相比极速蒸馏步数，更多采样步数能呈现更柔和的光影过渡与画面肌理。",
+              "en": "Full multi-step sampling yields smoother lighting gradients and richer surface textures than distilled 4–8 step runs."
+            }
+          },
+          {
+            "title": {
+              "zh": "本地完全私密的个人视觉创作",
+              "en": "100% Private Local Art Creation"
+            },
+            "detail": {
+              "zh": "所有提示词与生成图片 100% 留存在你自己的算力舱内，保障创作隐私。",
+              "en": "Keep every prompt and generated artwork completely private on your own hardware."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen-image-heretic-3EQYzn6p.webp",
@@ -5264,6 +6974,48 @@
         "orin": "SGLang INT8",
         "zh": "SGLang FP8 / SGLang INT8",
         "en": "SGLang FP8 / SGLang INT8"
+      },
+      "intro": {
+        "summary": {
+          "zh": "直接生成无限放大不失真的矢量图形（SVG 代码）模型，1 秒内产出图标、插画与流程图",
+          "en": "Fast vector graphics model that generates infinitely scalable, editable SVG icons and illustrations in ~1 second."
+        },
+        "overview": {
+          "zh": "ERNIE Unlimited SVG 与所有输出像素位图（JPG/PNG）的生图模型截然不同——它直接输出标准的 `.svg` 矢量图形代码！在 X5 上不到 0.8 秒（X3 约 1.2 秒）即可生成一张完整矢量图，无论放大多少倍边缘都绝对锐利，而且可以直接放进网页前端、Figma 或 Illustrator 中逐个路径改颜色和形状。",
+          "en": "Unlike pixel-based image generators, ERNIE Unlimited SVG outputs clean `.svg` vector code directly in ~0.74s on X5 (~1.19s on X3). Every output scales infinitely without blur and can be edited path-by-path or restyled in Figma, Illustrator, or web code."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "网页与 App UI 矢量图标即时定制",
+              "en": "Custom UI Icons & Frontend Assets"
+            },
+            "detail": {
+              "zh": "输入功能含义与风格要求，1 秒生成可直接嵌入前端代码或设计系统的纯净 SVG 图标。",
+              "en": "Generate lightweight, clean SVG icons ready to paste straight into web/mobile apps or Figma."
+            }
+          },
+          {
+            "title": {
+              "zh": "扁平风矢量插画、徽标与贴纸设计",
+              "en": "Editable Vector Illustrations & Emblems"
+            },
+            "detail": {
+              "zh": "生成可任意调整配色方案与节点形状的矢量扁平插画、空状态配图与品牌图形草稿。",
+              "en": "Create flat illustrations, empty-state graphics, and emblem concepts with editable paths and colors."
+            }
+          },
+          {
+            "title": {
+              "zh": "技术示意图与信息图表元素生成",
+              "en": "Crisp Diagrams & Print-Ready Graphics"
+            },
+            "detail": {
+              "zh": "快速制作干净利落的几何图形、简易示意图与高分辨率印刷不模糊的标识素材。",
+              "en": "Produce resolution-independent vector elements for slides, technical docs, and print materials."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -5406,6 +7158,48 @@
         "zh": "INT8",
         "en": "INT8"
       },
+      "intro": {
+        "summary": {
+          "zh": "仅占数百兆内存、毫秒级响应的超高速离线机器翻译引擎，最适合整页网页实时秒翻",
+          "en": "Ultra-lightweight CPU-based offline machine translation engine delivering sub-millisecond latency for instant web page translation."
+        },
+        "overview": {
+          "zh": "Firefox Translations 基于开源本地神经机器翻译技术，纯 CPU 运行即可在 X5 上实现 0.86 毫秒延迟、每秒近 2000 句的惊人吞吐，且完全不占用宝贵的 GPU 显存！当你同时打开几十个外文网页想要“整页瞬间双语翻译”、且后台还在跑其他大型 AI 模型时，它是最轻快零负担的选择。",
+          "en": "Firefox Translations is an ultra-compact CPU-only neural translation service achieving 0.86ms latency and nearly 2,000 sentences/s on X5 while consuming zero GPU VRAM. It is unbeatable for instant full-webpage translation while your GPU runs heavy models."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "浏览器外文网页整页瞬间翻译",
+              "en": "Instant Full-Webpage Browser Translation"
+            },
+            "detail": {
+              "zh": "打开英文技术文档、新闻或论坛时整页百余段落毫秒级刷出译文，丝滑如原生中文网页。",
+              "en": "Translate hundreds of paragraphs across foreign web pages instantaneously as you scroll."
+            }
+          },
+          {
+            "title": {
+              "zh": "零 GPU 占用的 24 小时常驻翻译底座",
+              "en": "Zero-VRAM Always-On Translation Service"
+            },
+            "detail": {
+              "zh": "仅占用极少 CPU 内存，绝不挤占大模型或生图模型的显存空间。",
+              "en": "Keep offline translation running 24/7 on CPU without touching GPU memory reserved for LLMs."
+            }
+          },
+          {
+            "title": {
+              "zh": "海量文本词条与日志超高吞吐批译",
+              "en": "Massive-Scale High-Speed Batch Translation"
+            },
+            "detail": {
+              "zh": "每秒数百至上千条的吞吐能力，适合对大规模数据集、商品标题或日志做快速离线初翻。",
+              "en": "Translate tens of thousands of log lines, product titles, or dataset entries in seconds."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "contain",
       "image": "./covers/firefox-translations-KMUoHBEf.webp",
@@ -5545,6 +7339,48 @@
         "zh": "FP8 / INT4 + BF16",
         "en": "FP8 / INT4 + BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "专攻中英双语实时同传字幕的 14B 翻译大模型，兼顾低延迟与专业上下文信达雅",
+          "en": "14B Chinese–English live simultaneous text translation model balancing sub-second latency with contextual fluency."
+        },
+        "overview": {
+          "zh": "Confucius4-T3PO（14B）是专门针对“中英实时同传与流式字幕翻译”训练的专业翻译大模型。相比传统小机器翻译，14B 参数让它能准确理解上下文语境、专业术语和口语倒装句；相比通用聊天大模型，它针对同传流式断句做了专门调优，在 X5 上单句仅需约 0.67 秒即可输出地道译文。",
+          "en": "Confucius4-T3PO (14B) is purpose-trained for live Chinese–English simultaneous text translation. Unlike tiny MT engines, its 14B backbone handles idioms, technical jargon, and conversational fragments naturally, outputting polished translations in ~0.67s on X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "在线会议、直播与外语视频实时双语字幕",
+              "en": "Live Meeting, Stream & Video Subtitles"
+            },
+            "detail": {
+              "zh": "配合语音识别（ASR）组件，将实时转写出的英/中文语音流快速翻译成自然顺畅的同传字幕。",
+              "en": "Pair with an ASR model to turn live spoken English/Chinese streams into fluent simultaneous captions."
+            }
+          },
+          {
+            "title": {
+              "zh": "口语化访谈与播客记录高质量互译",
+              "en": "Podcast & Interview Transcript Translation"
+            },
+            "detail": {
+              "zh": "擅长处理口语省略、停顿与长难句重排，译文读起来自然通顺不生硬。",
+              "en": "Smoothly handle colloquial speech, sentence fragments, and idiomatic expressions."
+            }
+          },
+          {
+            "title": {
+              "zh": "商务即时通讯与跨国协作互译",
+              "en": "Real-Time Cross-Border Business Chat"
+            },
+            "detail": {
+              "zh": "为跨境沟通邮件、即时聊天消息提供准确得体的中英双向翻译。",
+              "en": "Deliver accurate, context-aware Chinese–English translation for team messaging and emails."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/t3po-cover-BvDaQlPg.webp",
@@ -5676,6 +7512,48 @@
         "zh": "W4A16 + FP8 / MXFP4 / FP8",
         "en": "W4A16 + FP8 / MXFP4 / FP8"
       },
+      "intro": {
+        "summary": {
+          "zh": "腾讯混元新一代专业翻译模型，内置 1.8B / 7B / 30B 三档规格按需兼顾极速与出版级译文质量",
+          "en": "Tencent Hunyuan MT3 neural translation suite offering selectable 1.8B, 7B, and 30B-A3B tiers from ultra-fast to publication grade."
+        },
+        "overview": {
+          "zh": "Hy-MT3 翻译是专为高质量多语种文本互译打造的最新一代翻译家族，一套应用内置三档规格：1.8B 极速轻量档（适合日常网页与划词秒翻）、7B 均衡档（适合办公文档）、30B-A3B 旗舰混合专家档（兼具高速度与媲美专业译员的学术/文学翻译准确度），可根据你的显存预算与质量要求灵活选择。",
+          "en": "Hy-MT3 is a dedicated neural translation family bundling three model tiers in one package: 1.8B for ultra-fast everyday web/selection translation, 7B for balanced document work, and 30B-A3B MoE for near-human technical and literary quality at high speed."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "浏览器划词翻译与沉浸式外刊精读",
+              "en": "Immersive Web, Paper & E-Book Translation"
+            },
+            "detail": {
+              "zh": "30 毫秒级首字响应与超 160 TPS 生成速度，阅读外文论文、资讯与电子书时体验流畅自然。",
+              "en": "Enjoy ~32ms first-token latency and 130–160+ TPS for seamless bilingual reading of papers, news, and books."
+            }
+          },
+          {
+            "title": {
+              "zh": "技术文档、合同与学术论文专业精译",
+              "en": "Technical Manual & Academic Paper Translation"
+            },
+            "detail": {
+              "zh": "开启 7B 或 30B-A3B 档位，精准保持专业术语统一、长句逻辑严密与段落语气贴切。",
+              "en": "Select the 7B or 30B-A3B tier to preserve terminology accuracy and complex clause logic."
+            }
+          },
+          {
+            "title": {
+              "zh": "多用户共享的高并发企业翻译网关",
+              "en": "Private Enterprise Translation Gateway"
+            },
+            "detail": {
+              "zh": "本地私有部署替代付费翻译 API，商业机密文档与内部代码注释翻译完全不出内网。",
+              "en": "Replace paid cloud translation APIs so confidential specs and internal documents never leave your network."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/hy-mt3-YNJFhFvi.webp",
@@ -5804,6 +7682,48 @@
         "orin": "INT4",
         "zh": "NVFP4 / INT4",
         "en": "NVFP4 / INT4"
+      },
+      "intro": {
+        "summary": {
+          "zh": "支持 2B / 9B / 35B 三档规格的多语种大模型翻译引擎，特别擅长文学台词、游戏本地化与语境润色",
+          "en": "Multi-tier LLM translation engine (2B / 9B / 35B-A3B) excelling at nuanced literary, subtitle, and localization translation."
+        },
+        "overview": {
+          "zh": "Index Translate 提供 2B（极速轻量）、9B（均衡精译）和 35B-A3B（旗舰高水准）三档翻译模型。它在多语种特别是中、英、日等语言的文化语境还原、影视动漫字幕、小说文风保留以及地道口语表达上表现亮眼，既能胜任毫秒级网页快翻，也能做高品质文化作品本地化。",
+          "en": "Index Translate bundles 2B (high-speed), 9B (balanced), and 35B-A3B (flagship MoE) translation models. It shines at preserving tone, cultural nuance, and natural dialogue across Chinese, English, Japanese, and more—from fast web reading to media localization."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "影视字幕、动漫轻小说与游戏文本本地化",
+              "en": "Subtitle, Fiction & Game Localization"
+            },
+            "detail": {
+              "zh": "告别生硬的“机翻腔”，自然还原人物口吻、双关梗与上下文情绪。",
+              "en": "Eliminate stiff machine-ese by preserving character voice, idioms, and emotional tone."
+            }
+          },
+          {
+            "title": {
+              "zh": "多档位按需切换的文档与网页互译",
+              "en": "Flexible Speed-vs-Quality Document MT"
+            },
+            "detail": {
+              "zh": "日常浏览用 2B 享受 169 TPS 飞快译速，重要稿件切到 9B/35B 获得精雕细琢的译文。",
+              "en": "Use the 2B tier at 169 TPS for rapid browsing or switch to 9B/35B for polished final drafts."
+            }
+          },
+          {
+            "title": {
+              "zh": "跨境电商详情与多语种营销文案翻译",
+              "en": "Cross-Border E-Commerce & Marketing Copy"
+            },
+            "detail": {
+              "zh": "生成符合目标市场母语阅读习惯的商品卖点描述与宣传文案。",
+              "en": "Produce native-sounding product listings and marketing copy tailored to overseas readers."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -5950,6 +7870,48 @@
         "zh": "Q4_K_M",
         "en": "Q4_K_M"
       },
+      "intro": {
+        "summary": {
+          "zh": "端到端“直接听外语语音、实时输出译文”的中英流式语音同传模型",
+          "en": "End-to-end streaming speech translation model that translates live spoken English/Chinese audio directly without intermediate pipelines."
+        },
+        "overview": {
+          "zh": "Hy-SimulMT 语音翻译（30B-A3B）无需你手动拼接“语音识别 + 文本翻译”两个独立模型，它直接接收英语或中文语音音频流，边听边输出目标语言译文！端到端架构避免了传统串联方案中语音识别听错一词导致后续翻译全错的级联误差，一分钟的英文演讲在 X5 上约 11 秒即可译完。",
+          "en": "Hy-SimulMT (30B-A3B) translates spoken Chinese and English audio streams directly end-to-end without chaining separate ASR and MT services—preventing transcription errors from cascading and translating a 66-second speech in ~11.6s on X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "国际线上会议与英文公开课实时同传",
+              "en": "Live International Meetings & Lectures"
+            },
+            "detail": {
+              "zh": "边收听英文演讲、技术发布会或网课音频，边获得低延迟、贴合语境的中文流式译文。",
+              "en": "Follow English keynotes, webinars, and lectures in real time with streaming Chinese translation."
+            }
+          },
+          {
+            "title": {
+              "zh": "无字幕生肉外语视频与播客直译",
+              "en": "Raw Foreign Video & Podcast Translation"
+            },
+            "detail": {
+              "zh": "直接导入外语视频音轨或播客录音，一步生成地道的目标语言翻译稿。",
+              "en": "Feed unsubtitled foreign video audio or podcasts directly to generate fluent translated scripts in one step."
+            }
+          },
+          {
+            "title": {
+              "zh": "口音与口语语境高鲁棒语音互译",
+              "en": "Context-Aware Spoken Audio Translation"
+            },
+            "detail": {
+              "zh": "直接从声音语调与上下文联合理解语义，减少同音词误听造成的错译。",
+              "en": "Leverage acoustic context directly to avoid homophone mistranslations common in two-stage ASR+MT."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/hy-simulmt-CSHwchxV.webp",
@@ -6084,6 +8046,48 @@
         "orin": "Q4_K + NEON",
         "zh": "Q4_K / Q4_K + NEON",
         "en": "Q4_K / Q4_K + NEON"
+      },
+      "intro": {
+        "summary": {
+          "zh": "快到无感的超轻量语音转文字首选：显存仅占约 2 GiB，17 秒录音 0.02 秒瞬间出字",
+          "en": "Blazingly fast, ultra-light (~2 GiB) speech-to-text model transcribing a 17-second clip in ~24 milliseconds (700× real-time)."
+        },
+        "overview": {
+          "zh": "SenseVoiceSmall Q4_K 是日常中文及多语种（中/英/粤/日/韩）语音识别的“速度之王”：仅占约 2 GiB 显存，短语音 6～9 毫秒即可出字，17 秒长语音也只需 20～30 毫秒（高达 500～700 倍实时速度！），完全兼容标准 OpenAI 语音转写接口，非常适合作为 24 小时常驻的语音输入与实时转写底座。",
+          "en": "SenseVoiceSmall Q4_K is a speed champion for Chinese, English, Cantonese, Japanese, and Korean speech recognition. Requiring only ~2 GiB of memory, it transcribes short utterances in 6–9ms and 17s clips in ~24ms (up to 715× real-time) with full OpenAI ASR API compatibility."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "零延迟语音输入法与语音控制 AI",
+              "en": "Instant Voice Typing & AI Voice Input"
+            },
+            "detail": {
+              "zh": "说完话松手瞬间文字即刻上屏，作为语音对话助手的“耳朵”几乎不增加任何感知等待。",
+              "en": "Turn spoken commands and dictation into text the instant you finish speaking with near-zero latency."
+            }
+          },
+          {
+            "title": {
+              "zh": "小时级会议录音与课程音频秒级转写",
+              "en": "Seconds-Fast Hour-Long Recording Transcription"
+            },
+            "detail": {
+              "zh": "数十分钟的会议或讲座录音在几秒钟内即可全部转写成带标点的文字稿。",
+              "en": "Transcribe entire hour-long meetings, interviews, or lectures into text in just a few seconds."
+            }
+          },
+          {
+            "title": {
+              "zh": "高并发多路客服与语音消息批量转文字",
+              "en": "High-Concurrency Voice Message Processing"
+            },
+            "detail": {
+              "zh": "单机 8 并发每秒可处理 200+ 条短语音请求，轻松应对海量音频批处理。",
+              "en": "Handle over 200 short audio requests per second across 8 streams on a single pod."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -6224,6 +8228,48 @@
         "zh": "IQ4_NL / IQ4_NL + MTP",
         "en": "IQ4_NL / IQ4_NL + MTP"
       },
+      "intro": {
+        "summary": {
+          "zh": "30B 大模型级高精度语音转写引擎，借助语言大模型底座精准攻克专业术语、口音与长难句",
+          "en": "30B-A4B LLM-powered speech transcription model delivering superior accuracy on technical jargon, accents, and complex long-form audio."
+        },
+        "overview": {
+          "zh": "Nemotron 3.5 Transcribe（30B-A4B）与传统几百兆的小语音模型不同——它直接内置了 300 亿参数规模的混合专家大模型来理解声音语义！虽然速度不如极轻量小模型夸张（仍达 9～19 倍实时速度），但凭借强大的上下文常识，它在嘈杂环境、同音专业词汇、中英夹杂说话等高难度录音上的准确率优势显著。",
+          "en": "Unlike compact acoustic-only recognizers, Nemotron 3.5 Transcribe embeds a 30B-A4B MoE language backbone to understand context while transcribing at 9×–25× real-time. Its deep linguistic knowledge dramatically reduces homophone and jargon errors in challenging audio."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "夹杂大量英文缩写与技术黑话的研发会议",
+              "en": "Technical & Bilingual Jargon-Heavy Meetings"
+            },
+            "detail": {
+              "zh": "依靠 30B 语言理解力准确写出专业名词、代码术语与行业专有词汇，大幅减少人工校对工作量。",
+              "en": "Accurately transcribe mixed Chinese–English discussions, acronyms, and domain terminology."
+            }
+          },
+          {
+            "title": {
+              "zh": "重要访谈、医疗/法务口述等高准确度归档",
+              "en": "High-Accuracy Executive, Legal & Research Dictation"
+            },
+            "detail": {
+              "zh": "在对错别字容忍度极低的严肃场景中，利用上下文语义自动纠偏同音易错字。",
+              "en": "Use deep contextual understanding to resolve ambiguous homophones in high-stakes recordings."
+            }
+          },
+          {
+            "title": {
+              "zh": "远场拾音或带口音的复杂录音精转",
+              "en": "Challenging Accent & Far-Field Audio"
+            },
+            "detail": {
+              "zh": "当普通轻量语音识别听不清或频频写错词时，作为高规格精转模型兜底。",
+              "en": "Recover clean, coherent transcripts from accented or acoustically imperfect recordings."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/nemotron35-cover-D9f4XoEM.webp",
@@ -6358,6 +8404,48 @@
         "orin": "Marlin INT4",
         "zh": "满精度 BF16 / Marlin INT4",
         "en": "Full BF16 / Marlin INT4"
+      },
+      "intro": {
+        "summary": {
+          "zh": "通义千问新一代高精度语音识别模型（内置 0.6B / 1.7B 双档），中英及多方言标点断句自然准确",
+          "en": "Qwen3 speech-to-text suite (0.6B & 1.7B) combining fast latency with natural punctuation and strong Chinese/multilingual accuracy."
+        },
+        "overview": {
+          "zh": "Qwen3-ASR 提供 0.6B（超快轻量）与 1.7B（更高识别精度）两档规格，融合了千问新一代语义理解优势，在中文普通话、中英混说、常见方言口音以及自动标点断句的准确度上非常均衡。短语音仅需约 80～134ms，既能做实时语音助手听写，也能做高质量播客字幕转写。",
+          "en": "Qwen3-ASR offers 0.6B (lightweight fast) and 1.7B (high-accuracy) models built on Qwen3's linguistic foundation. With ~80–134ms short-utterance latency, it delivers well-punctuated, accurate transcripts across Mandarin, mixed Chinese–English, accents, and major languages."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "中英混说日常办公听写与会议记录",
+              "en": "Mixed Chinese–English Dictation & Notes"
+            },
+            "detail": {
+              "zh": "自然处理日常交谈中的中英文混杂词汇，输出标点规范、直接可读的会议文字。",
+              "en": "Handle code-switching speech smoothly and produce cleanly punctuated, readable transcripts."
+            }
+          },
+          {
+            "title": {
+              "zh": "短视频与播客精确字幕底稿生成",
+              "en": "Podcast & Video Subtitle Transcription"
+            },
+            "detail": {
+              "zh": "1.7B 档位对长句连读和口语语气词处理细腻，配合对齐工具即可生成高品质视频字幕。",
+              "en": "Use the 1.7B model for clean phrasing on conversational podcasts and creator videos."
+            }
+          },
+          {
+            "title": {
+              "zh": "智能语音交互前端识别组件",
+              "en": "Real-Time Conversational Voice Bots"
+            },
+            "detail": {
+              "zh": "0.6B 档位在 X3/X5 上均具备极快响应与低显存占用，适合接入实时对话机器人。",
+              "en": "Deploy the snappy 0.6B tier for low-latency voice chat interfaces on X3 or X5."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -6503,6 +8591,48 @@
         "zh": "满精度 FP16 / FP16 + INT4",
         "en": "Full FP16 / FP16 + INT4"
       },
+      "intro": {
+        "summary": {
+          "zh": "覆盖全球 100 种语言的通用语音识别标杆，外语小语种与跨国音频转写首选",
+          "en": "Industry-standard multilingual speech-to-text model supporting 100 world languages at 46×–172× real-time speed."
+        },
+        "overview": {
+          "zh": "OpenAI Whisper Large V3 Turbo 是全球应用最广泛的开源多语种语音识别标杆的极速进化版：保留了 Large V3 对全球多达 100 种语言的广泛覆盖与抗噪能力，同时推理速度大幅跃升（X5 单路 72 倍实时、4 并发高达 172 倍实时）。只要你需要识别英语、日语、法语、德语、西语或各类小语种音频，选它最稳妥。",
+          "en": "Whisper Large V3 Turbo pairs Whisper Large V3's renowned noise robustness and 100-language global coverage with dramatically faster decoding (72× real-time single-stream and 172× at 4-way concurrency on X5). It is the go-to choice for foreign and multi-language audio."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "百种外语及小语种视频/课程字幕提取",
+              "en": "100-Language Foreign Media Transcription"
+            },
+            "detail": {
+              "zh": "无论是美剧公开课、日韩综艺还是法德西俄语资料，都能自动识别语种并快速转写文字。",
+              "en": "Automatically detect and transcribe audio across English, Japanese, Korean, European, and dozens of other languages."
+            }
+          },
+          {
+            "title": {
+              "zh": "跨国会议与外贸客户语音录音归档",
+              "en": "Global Client Calls & International Meetings"
+            },
+            "detail": {
+              "zh": "准确转写不同国家客户的英语口音与母语语音留言，便于后续交给翻译模型处理。",
+              "en": "reliably transcribe diverse global accents and foreign voice notes for archiving or downstream translation."
+            }
+          },
+          {
+            "title": {
+              "zh": "带背景音乐或环境杂音的录音识别",
+              "en": "Noise-Resilient Field & Media Audio"
+            },
+            "detail": {
+              "zh": "Whisper 架构对户外环境音、轻微背景配乐具备出色的抗干扰稳健性。",
+              "en": "Maintain solid transcription quality even when recordings contain background ambiance or light music."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/whisper-large-v3-turbo-cover-7T_ZJHSN.webp",
@@ -6631,6 +8761,48 @@
         "orin": "FP16 / BF16",
         "zh": "FP16 / BF16",
         "en": "FP16 / BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "兼顾数百倍实时极速与高准确率的 14 语种企业级语音转写模型（含 2B 旗舰与 450M Nano 双档）",
+          "en": "Enterprise 14-language ASR suite offering 2B high-accuracy and 450M Nano ultra-fast tiers (up to 800× real-time)."
+        },
+        "overview": {
+          "zh": "Cohere Transcribe 2 是面向海量音频处理与多语种企业场景打造的高性能语音识别套装，内置 2.0（2B 高精度版）与 Nano（450M 极速版，8 并发高达 800 倍实时速度！）两个档位，覆盖中、英、日、韩、法、德、西、阿等 14 种主流商业语言，在转写准确度、数字格式规范与吞吐效率之间取得了极佳平衡。",
+          "en": "Cohere Transcribe 2 delivers enterprise-grade transcription across 14 major business languages with two built-in tiers: 2.0 (2B) for maximum accuracy and Nano (450M) reaching up to 801× real-time throughput across 8 streams—ideal for both live dictation and massive audio archives."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "海量历史录音库与播客资料极速索引",
+              "en": "Bulk Audio Archive Indexing"
+            },
+            "detail": {
+              "zh": "开启 Nano 或 2B 并发模式，数小时的多语种音频档案几秒钟即可全部转为可全文搜索的文本。",
+              "en": "Convert hours of multilingual audio archives into searchable text within seconds at hundreds-of-times real-time speed."
+            }
+          },
+          {
+            "title": {
+              "zh": "多语种商务电话与跨国客服质检",
+              "en": "14-Language Business Call Analytics"
+            },
+            "detail": {
+              "zh": "覆盖 14 种核心国际贸易语种，数字、金额、专有名词书写规范整洁。",
+              "en": "Transcribe international sales and support calls with clean formatting for numbers, dates, and entities."
+            }
+          },
+          {
+            "title": {
+              "zh": "超低延迟实时字幕流前端（18ms 级短音频）",
+              "en": "Ultra-Low-Latency Live Captioning"
+            },
+            "detail": {
+              "zh": "10 秒音频仅需 18～39ms 即可识别完毕，轻松支撑高并发实时语音流应用。",
+              "en": "Process 10-second audio chunks in just 18–39ms on X5 for lag-free live captioning services."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -6767,6 +8939,48 @@
         "orin": "BF16",
         "zh": "BF16",
         "en": "BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "专注中文同传与流式对话场景的 1.8B 语音转文字模型，与 T3PO 翻译天然绝配",
+          "en": "1.8B Chinese speech-to-text model tailored for live conversational transcription and simultaneous interpretation pipelines."
+        },
+        "overview": {
+          "zh": "Confucius4-R2T2（1.8B）是与 Confucius4-T3PO 同源打造的中文语音识别模型。它针对真实的口语演讲、课堂授课与多人交谈语速做了专门优化，文字输出断句连贯、语义准确，既可单独用作中文会议录音转写，也特别适合与 T3PO 串联组成“中文语音→英文实时同传字幕”流水线。",
+          "en": "Confucius4-R2T2 (1.8B) is a conversational speech recognizer built alongside Confucius4-T3PO. Tuned for natural spoken Mandarin lectures, talks, and dialogues, it works great standalone for meeting notes or paired with T3PO for live speech-to-text simultaneous translation."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "中文演讲与线上研讨会实时字幕",
+              "en": "Live Chinese Lecture & Webinar Captions"
+            },
+            "detail": {
+              "zh": "精准捕捉自然的演讲断句与口语表达，实时生成通顺可读的现场字幕。",
+              "en": "Capture natural spoken phrasing accurately for live event and webinar captioning."
+            }
+          },
+          {
+            "title": {
+              "zh": "搭配 T3PO 组建中英同传工作流",
+              "en": "Paired Live Interpretation Pipeline"
+            },
+            "detail": {
+              "zh": "R2T2 负责将语音高准度转成文本，无缝喂给同系列的 T3PO 输出地道双语同传。",
+              "en": "Combine seamlessly with Confucius4-T3PO for end-to-end live Chinese-to-English interpretation."
+            }
+          },
+          {
+            "title": {
+              "zh": "访谈与口述笔记精准转写",
+              "en": "Interview & Voice Memo Dictation"
+            },
+            "detail": {
+              "zh": "1.8B 规模兼顾适中显存占用与扎实的中文词汇纠错能力。",
+              "en": "Turn spoken interviews and voice memos into clean, accurate Chinese text."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -6909,6 +9123,48 @@
         "zh": "TRT BF16 + vLLM FP8 / TRT BF16 + BF16 LLM",
         "en": "TRT BF16 + vLLM FP8 / TRT BF16 + BF16 LLM"
       },
+      "intro": {
+        "summary": {
+          "zh": "阿里 FunASR 家族新一代 0.8B 轻量多语种大模型语音识别，兼顾小体积与强语义纠错",
+          "en": "Alibaba FunASR 0.8B compact LLM-based multilingual speech recognizer balancing small footprint with contextual accuracy."
+        },
+        "overview": {
+          "zh": "Fun-ASR-Nano-2512（0.8B）将声学编码器与轻量语言模型解码器巧妙结合，仅需约 6～8 GiB 显存预算，就能提供比传统纯声学小模型更聪明的上下文词汇识别与标点恢复能力，同时在 X5 和 X3（含 JP6/JP7）上保持 27～150 倍实时的快捷转写速度。",
+          "en": "Fun-ASR-Nano-2512 (0.8B) pairs a TensorRT acoustic encoder with a compact LLM decoder in a modest memory footprint, delivering smarter contextual word accuracy and punctuation than purely acoustic mini-models at 27×–152× real-time speed."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "日常中文及多语种录音高质量转文字",
+              "en": "Context-Smart Everyday Transcription"
+            },
+            "detail": {
+              "zh": "借助内置轻量 LLM 解码器减少同音字误写，输出语句通顺的转写文本。",
+              "en": "Leverage LLM-assisted decoding for fewer homophone mistakes in daily Chinese and multilingual audio."
+            }
+          },
+          {
+            "title": {
+              "zh": "本地知识库音视频资料自动入库",
+              "en": "Audio/Video Ingestion for Knowledge Bases"
+            },
+            "detail": {
+              "zh": "批量将培训视频、语音备忘录转成规范文本并送入本地 RAG 知识库检索。",
+              "en": "Convert training videos and voice notes into clean text ready for local RAG indexing."
+            }
+          },
+          {
+            "title": {
+              "zh": "X3（JP6/JP7）与 X5 全兼容语音服务",
+              "en": "Cross-Pod Universal ASR Service"
+            },
+            "detail": {
+              "zh": "对新旧系统固件兼容性极佳，适合在各类算力舱上稳定充当通用语音接口。",
+              "en": "Run reliably across X5 and X3 (both JetPack 6 and 7) as a dependable speech API."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/funasr-nano-cover-BeD7sjMB.webp",
@@ -7049,6 +9305,48 @@
         "orin": "Split TRT BF16",
         "zh": "Split TRT BF16",
         "en": "Split TRT BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "针对中文普通话深度优化的非自回归极速语音识别经典模型，准确稳健且速度高达 300+ 倍实时",
+          "en": "Classic non-autoregressive Mandarin speech recognizer delivering rock-solid Chinese accuracy at ~300× real-time speed."
+        },
+        "overview": {
+          "zh": "Paraformer-zh 是工业界广泛验证的中文语音识别标杆模型。它采用独特的“非自回归一次性并行出字”架构（不逐字排队生成），因此既没有大模型偶发的重复幻觉问题，速度又极快（17 秒中文音频仅需约 50 毫秒，达 290～368 倍实时！），显存占用仅约 3 GiB，是纯中文语音转写最稳、最省资源的常青树。",
+          "en": "Paraformer-zh is a battle-tested industrial standard for Mandarin Chinese ASR. Its non-autoregressive parallel architecture outputs entire utterances at once—eliminating hallucination loops while transcribing 17s of Chinese speech in ~50ms (290×–368× real-time) within ~3 GiB of memory."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "大批量中文会议、课堂与客服录音稳健转写",
+              "en": "Hallucination-Free Mandarin Transcription"
+            },
+            "detail": {
+              "zh": "绝不产生大模型式的扩写或循环幻觉，忠实还原录音中的每一句中文原话。",
+              "en": "Produce faithful verbatim Chinese transcripts for meetings, lectures, and call centers without generative drift."
+            }
+          },
+          {
+            "title": {
+              "zh": "低开销实时中文语音指令与字幕",
+              "en": "Always-On Real-Time Mandarin Dictation"
+            },
+            "detail": {
+              "zh": "约 30ms 的短句延迟与极小显存占用，适合长期挂在后台处理所有中文语音流。",
+              "en": "Keep running 24/7 with ~30ms short-clip latency and minimal GPU footprint."
+            }
+          },
+          {
+            "title": {
+              "zh": "配合 CAM++ 与 Pyannote 组建多人会议纪要系统",
+              "en": "Multi-Speaker Meeting Minute Pipelines"
+            },
+            "detail": {
+              "zh": "与说话人分段、声纹聚类模型轻量同机部署，自动生成“谁在什么时候说了什么话”的完整纪要。",
+              "en": "Co-deploy effortlessly with Pyannote and CAM++ to build complete speaker-attributed meeting transcripts."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -7191,6 +9489,48 @@
         "zh": "TRT FP16",
         "en": "TRT FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "不转汉字和单词、而是直接听音标出国际音标（IPA 音素）的发音评测与语音学专用模型",
+          "en": "Specialized multilingual phoneme recognizer outputting 392 International Phonetic Alphabet (IPA) symbols directly from speech."
+        },
+        "overview": {
+          "zh": "Wav2Vec2-XLSR-53 IPA 是一款专门用于“听辨真实发音细节”的音素级识别模型：它不会根据上下文去猜你“想说哪个词”，而是忠实记录嘴巴实际发出的每一个元音、辅音国际音标（支持多达 392 种 IPA 音素，速度超 300～500 倍实时）。它是做外语口语发音纠错、方言语音学研究和口型动画驱动的专属利器。",
+          "en": "Rather than guessing words from context, Wav2Vec2-XLSR-53 IPA transcribes the exact acoustic pronunciation spoken into 392 International Phonetic Alphabet (IPA) phonemes at 300×–500× real-time—purpose-built for pronunciation scoring, linguistics, and lip-sync pipelines."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "外语口语练习与逐音素发音纠错",
+              "en": "Language Learning & Pronunciation Scoring"
+            },
+            "detail": {
+              "zh": "精准揪出英语、法语、日语学习者把哪个元音或辅音发偏了，而不会被普通 ASR 自动“脑补纠正”掩盖问题。",
+              "en": "Pinpoint exact mispronounced vowels or consonants without word-level ASR auto-correct masking learner mistakes."
+            }
+          },
+          {
+            "title": {
+              "zh": "数字人/2D/3D 角色精准口型同步（Lip-Sync）",
+              "en": "Avatar & Character Lip-Sync Animation"
+            },
+            "detail": {
+              "zh": "毫秒级提取语音对应的真实音素序列，驱动虚拟形象做出精准匹配发音的嘴型动画。",
+              "en": "Extract frame-accurate phoneme sequences to drive realistic viseme and mouth animations."
+            }
+          },
+          {
+            "title": {
+              "zh": "方言采集、小语种记音与言语康复评估",
+              "en": "Dialect Phonetics & Speech Therapy Analysis"
+            },
+            "detail": {
+              "zh": "对缺乏标准文字系统的方言土语或构音障碍训练音频进行客观的国际音标注音分析。",
+              "en": "Provide objective IPA phonetic transcription for dialect documentation and articulation assessment."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/wav2vec2-espeak-cover-JxcAkaGJ.webp",
@@ -7328,6 +9668,48 @@
         "orin": "INT8 W8A8",
         "zh": "BF16 / INT8 W8A8",
         "en": "BF16 / INT8 W8A8"
+      },
+      "intro": {
+        "summary": {
+          "zh": "把现成文字稿与录音逐字逐词精准卡点对齐，毫秒级生成卡拉 OK / 短视频精确时间轴字幕",
+          "en": "High-speed forced alignment model producing exact word- and character-level timestamps across 11 languages."
+        },
+        "overview": {
+          "zh": "当你手里已经有录音和对应的文稿（或刚用 ASR 转写出的文字），想知道“每个字、每个词究竟是从第几秒第几毫秒开始读到第几毫秒结束”时，就需要 Qwen3 ForcedAligner。它支持中、英、日、韩等 11 种语言、最长 5 分钟单段音频，10 秒录音仅需约 14 毫秒即可算出毫厘不差的字词级时间戳。",
+          "en": "Given an audio clip and its transcript, Qwen3 ForcedAligner pinpoints the exact start and end millisecond of every single word or character across 11 languages (clips up to 300s)—processing 11 seconds of audio in just ~14ms on X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "短视频逐字高亮字幕与卡拉 OK 歌词制作",
+              "en": "Word-by-Word Highlighted Video Subtitles & Lyrics"
+            },
+            "detail": {
+              "zh": "自动生成精确到每个字跳动变色的 LRC / SRT / ASS 动态字幕轴，告别手工拉时间轴。",
+              "en": "Generate precise word-level karaoke lyrics and dynamic social-video captions without manual timeline scrubbing."
+            }
+          },
+          {
+            "title": {
+              "zh": "有声书与外语精听“点字跳读”同步",
+              "en": "Read-Along Audiobook & Language Player Sync"
+            },
+            "detail": {
+              "zh": "实现电子书边听边高亮当前朗读字词、点击任意句子精准跳转到对应音频毫秒位置。",
+              "en": "Enable synchronized word highlighting and click-word-to-seek playback in audiobooks and study apps."
+            }
+          },
+          {
+            "title": {
+              "zh": "播客与视频按文稿粗剪（删字即删音）",
+              "en": "Text-Based Audio & Video Editing"
+            },
+            "detail": {
+              "zh": "将文字与音频时间轴绑定后，只需在文稿中删掉口误或废话段落，即可自动精准裁切对应音视频。",
+              "en": "Map every word to audio timestamps so deleting filler words in text automatically cuts the exact audio segments."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -7468,6 +9850,48 @@
         "zh": "FP32 / FP16",
         "en": "FP32 / FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "专业级音乐分轨与人声伴奏分离神器，不到半秒即可把一首歌拆成清唱人声、纯伴奏、鼓和贝斯四条独立音轨",
+          "en": "Studio-quality audio source separation model splitting songs into clean vocals, instrumental, drums, and bass stems in sub-second time."
+        },
+        "overview": {
+          "zh": "Demucs（HTDemucs）是音频处理领域口碑极佳的音乐源分离模型。把任意一首混合好的歌曲或带背景音乐的视频音轨传给它，只需 0.2～0.4 秒（30 秒片段），就能干净利落地分离出 44.1kHz 高保真的“纯净人声、纯伴奏、鼓组、贝斯”四条独立 WAV 音轨，伪影极少、音质清澈。",
+          "en": "Demucs (HTDemucs) is a gold-standard music source separation model. Upload any mixed song or video soundtrack (up to 180s) and in ~0.2–0.4 seconds it cleanly isolates 44.1kHz WAV stems for vocals, instrumental accompaniment, drums, and bass."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "一键提取歌曲纯伴奏用于翻唱与 K 歌",
+              "en": "Instant Karaoke & Instrumental Backing Tracks"
+            },
+            "detail": {
+              "zh": "任何找不到官方伴奏的冷门歌曲或现场演出，都能瞬间剥离原唱人声得到高质量伴奏带。",
+              "en": "Create clean instrumental backing tracks from any song when official instrumentals aren't available."
+            }
+          },
+          {
+            "title": {
+              "zh": "影视解说与外语视频配音保留背景音乐",
+              "en": "Dialogue Removal for Video Dubbing"
+            },
+            "detail": {
+              "zh": "把原片中的人声对白去掉、完整保留背景配乐与环境音效，方便重新录制中文配音。",
+              "en": "Strip original spoken dialogue while keeping background music and sound effects intact for localized dubbing."
+            }
+          },
+          {
+            "title": {
+              "zh": "乐器扒谱练习与音乐 Remix 二创",
+              "en": "Music Practice, Transcription & Remixing"
+            },
+            "detail": {
+              "zh": "单独提取清唱人声做混音，或单独放大/静音鼓组与贝斯轨方便乐手听音扒谱跟练。",
+              "en": "Solo or mute drum, bass, or vocal stems for ear training, transcription, and creative remixes."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/demucs-BzL-cOhB.webp",
@@ -7596,6 +10020,48 @@
         "orin": "FP32 / TF32",
         "zh": "FP32 / FP32 / TF32",
         "en": "FP32 / FP32 / TF32"
+      },
+      "intro": {
+        "summary": {
+          "zh": "毫秒级音频语音活动检测与“说话人切换/抢话重叠”时间轴切分组件",
+          "en": "Ultra-fast audio segmentation model detecting voice activity (VAD), speaker change points, and overlapping speech."
+        },
+        "overview": {
+          "zh": "Pyannote Segmentation 3.0 是专业多人语音处理流水线中的“精准剪刀手”：它体积极其袖珍（仅约 1.5M 参数），30 秒录音不到 50 毫秒即可扫描完毕，精准标出“哪几秒有人在说话、哪一刻换了另一个人开口、哪几秒有两个人同时抢话重叠”。常作为长录音送入 ASR 转写或 CAM++ 声纹识别前的分段预处理神器。",
+          "en": "Pyannote Segmentation 3.0 is a tiny (1.5M), blazingly fast audio pre-processor (~46ms per 30s clip on X5) that pinpoints active speech regions (VAD), exact speaker turn boundaries, and overlapping cross-talk before ASR transcription or speaker clustering."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "长录音静音剔除与按说话人轮次精准切片",
+              "en": "Silence Trimming & Speaker-Turn Slicing"
+            },
+            "detail": {
+              "zh": "在语音识别前先切掉漫长的空白静音段并按换人节点分段，既提速又避免长音频串句。",
+              "en": "Strip dead air and slice long recordings cleanly at speaker turn boundaries prior to ASR."
+            }
+          },
+          {
+            "title": {
+              "zh": "搭配 CAM++ 构建高精度多人会议说话人区分",
+              "en": "Front-End for Speaker Diarization Pipelines"
+            },
+            "detail": {
+              "zh": "先由本模型找出每段干净的单人发言区间，再交由 CAM++ 提取声纹归类，准确区分每位参会者。",
+              "en": "Pair with CAM++ embeddings to isolate clean single-speaker segments and label each participant."
+            }
+          },
+          {
+            "title": {
+              "zh": "客服通话与访谈中的插话/抢话重叠检测",
+              "en": "Cross-Talk & Overlap Detection"
+            },
+            "detail": {
+              "zh": "自动定位录音中双方同时说话的冲突片段，辅助通话质检或精细音频处理。",
+              "en": "Automatically flag overlapping speech moments in customer calls, debates, and interviews."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -7735,6 +10201,48 @@
         "zh": "FP32 / FP16",
         "en": "FP32 / FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "几毫秒提取说话人“声音指纹”（声纹向量），用于判断两段录音是不是同一个人、或对多人发言自动归类",
+          "en": "Millisecond speaker-embedding model extracting 192-D voiceprints for speaker verification and multi-speaker clustering."
+        },
+        "overview": {
+          "zh": "CAM++ 是一款高效精准的声纹特征提取模型：它不负责把语音转成文字，而是从一段几秒到几十秒的说话声音中提取出 192 维的独特“声音指纹”（30 秒音频在 X5 上仅需 7 毫秒！），并支持多段录音批量聚类，从而自动识别出“片段 1、4、7 是张三说的，片段 2、5 是李四说的”。",
+          "en": "CAM++ extracts a compact 192-dimensional voiceprint (speaker embedding) rather than text—processing 30 seconds of speech in just ~7ms on X5 and supporting batch clustering to identify which audio clips belong to the same person."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "多人会议与圆桌访谈“按人分角色”自动归档",
+              "en": "Multi-Speaker Meeting Clustering"
+            },
+            "detail": {
+              "zh": "将切分好的发言片段按声纹相似度自动聚类，给会议纪要准确打上“发言人 A / 发言人 B”标签。",
+              "en": "Group speech segments by voice similarity to label transcripts cleanly as Speaker A, Speaker B, and so on."
+            }
+          },
+          {
+            "title": {
+              "zh": "已知人员声纹库匹配认人",
+              "en": "Known-Speaker Voice Identification"
+            },
+            "detail": {
+              "zh": "预先录入团队成员几秒钟的声音模板，后续会议录音可直接自动匹配出每位同事的真实姓名。",
+              "en": "Match incoming speech clips against enrolled team voiceprints to tag speakers by their real names."
+            }
+          },
+          {
+            "title": {
+              "zh": "家庭智能语音助手“听声辨人”个性化响应",
+              "en": "Personalized Smart Assistant Voice Verification"
+            },
+            "detail": {
+              "zh": "区分当前开口说话的是哪位家庭成员，从而提供对应的个人日程或偏好设置。",
+              "en": "Recognize which household or team member is speaking to tailor responses and permissions."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/campplus-cover-da3hVxAx.webp",
@@ -7869,6 +10377,48 @@
         "orin": "FP16 / Q8_0",
         "zh": "Q8_0 / FP16 / Q8_0",
         "en": "Q8_0 / FP16 / Q8_0"
+      },
+      "intro": {
+        "summary": {
+          "zh": "开箱即用的端到端“说话人分离”模型，一步直接标出整段录音里每位说话人的起止时间",
+          "en": "End-to-end NVIDIA speaker diarization model labeling 'who spoke when' across multi-speaker recordings up to 480× real-time."
+        },
+        "overview": {
+          "zh": "如果不想自己手动拼接“语音分段 + 声纹提取聚类”两个步骤，Nemotron 3 Diarization 就是一步到位的端到端说话人分离方案：直接传入一段多人交谈录音（1 分钟录音在 X5 上仅需 0.15 秒，并发高达 480 倍实时速度！），它就能直接输出每位说话人各自在哪些时间段发言，极适合配合任意 ASR 生成分角色会议记录。",
+          "en": "Nemotron 3 Diarization offers a turnkey end-to-end 'who spoke when' solution without wiring separate segmentation and clustering services. It processes 1 minute of multi-speaker audio in ~156ms on X5 (up to 480× real-time at 4-way concurrency)."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "一步到位生成分角色会议与庭审访谈时间轴",
+              "en": "Turnkey Multi-Speaker Transcript Attribution"
+            },
+            "detail": {
+              "zh": "输入整段多人讨论音频，直接拿到每位参与者的发言起止时间表，与 ASR 转写文字轻松合并。",
+              "en": "Get complete speaker turn timelines from raw meeting or interview recordings in a single API call."
+            }
+          },
+          {
+            "title": {
+              "zh": "双声道混音播客与电话录音角色拆分",
+              "en": "Podcast Host & Guest Separation"
+            },
+            "detail": {
+              "zh": "把混在同一条音轨里的主持人与嘉宾对话精准区分开，方便按角色摘要或单独剪辑。",
+              "en": "Separate host and guest turns inside single-track podcast or phone recordings for per-speaker summaries."
+            }
+          },
+          {
+            "title": {
+              "zh": "大批量历史录音档案高速角色标注",
+              "en": "High-Speed Bulk Call & Archive Diarization"
+            },
+            "detail": {
+              "zh": "数百倍实时的处理速度可在几秒内完成数小时多人录音的角色切分。",
+              "en": "Diarize hours of recorded calls and group discussions in seconds."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -8012,6 +10562,48 @@
         "zh": "vLLM FP16 + TRT BF16 / FP16 + TRT BF16",
         "en": "vLLM FP16 + TRT BF16 / FP16 + TRT BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "只需几秒参考录音即可复刻任意人声的零样本语音克隆与自然语音合成模型",
+          "en": "0.5B zero-shot voice cloning and natural text-to-speech model supporting MP3/Opus/AAC output."
+        },
+        "overview": {
+          "zh": "Fun-CosyVoice3-0.5B 是一款表现力极佳的新一代语音合成（TTS）与声音克隆模型。你既可以使用自然富有感情的预设音色把文字变成语音，也可以仅上传短短几秒钟的参考音频（零样本克隆），就让它用高度相似的嗓音和韵律朗读任意中英文稿件，并直接输出标准 MP3/Opus/AAC 音频格式。",
+          "en": "Fun-CosyVoice3-0.5B delivers expressive bilingual text-to-speech and zero-shot voice cloning in a compact 0.5B model. Supply just a few seconds of reference audio to clone a voice's timbre and prosody across Chinese and English, exporting directly to MP3, Opus, or AAC."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "几秒录音定制专属个人数字分身配音",
+              "en": "Personal Voice Clone for Video Narration"
+            },
+            "detail": {
+              "zh": "录一段自己的声音，即可让 AI 用你的嗓音为短视频、课件或播客自动念稿，免去反复重录。",
+              "en": "Record a short voice sample once and narrate videos, tutorials, or podcasts in your own voice automatically."
+            }
+          },
+          {
+            "title": {
+              "zh": "有声书、故事与多角色对话配音",
+              "en": "Audiobook & Multi-Character Storytelling"
+            },
+            "detail": {
+              "zh": "自然流畅的呼吸停顿与语调起伏，可为不同小说角色分配不同参考音色演绎广播剧。",
+              "en": "Assign distinct reference voices to different characters for expressive audiobooks and audio dramas."
+            }
+          },
+          {
+            "title": {
+              "zh": "标准 OpenAI TTS 接口无缝替换",
+              "en": "Drop-In OpenAI-Compatible TTS Backend"
+            },
+            "detail": {
+              "zh": "完整支持常见压缩音频格式直出，可直接接入各类阅读器、聊天前端实现自然语音朗读。",
+              "en": "Connect directly to chat clients and e-readers expecting standard OpenAI TTS audio formats."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/cosyvoice3-cover-DpBZFTb8.webp",
@@ -8153,6 +10745,48 @@
         "zh": "FP32 / FP16 / FP32",
         "en": "FP32 / FP16 / FP32"
       },
+      "intro": {
+        "summary": {
+          "zh": "仅 82M 参数却音色自然悦耳的超轻量中英双语 TTS，26 毫秒瞬间发声、几乎不占资源",
+          "en": "Featherweight 82M bilingual (Chinese & English) text-to-speech model delivering natural voices with ~27ms synthesis latency."
+        },
+        "overview": {
+          "zh": "Kokoro-82M v1.1-zh 是开源社区大受欢迎的“小奇迹”语音合成模型：参数量仅有 82M（显存仅占 1～2 GiB），合成一句中英文短句在 X5 上只需 26～30 毫秒，4 并发每秒能合成 44 句以上，而且吐字清晰、韵律自然好听！如果你不需要复杂的声音克隆，只想找一个“最快、最轻、长期常驻”的高品质朗读引擎，选它准没错。",
+          "en": "Kokoro-82M v1.1-zh packs natural, pleasant Chinese and English speech synthesis into a tiny 82M footprint (~1–2 GiB memory). Synthesizing short sentences in ~27–31ms on X5 (44+ requests/s at 4-way concurrency), it is the ideal lightweight, always-on voice engine."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "AI 聊天助手的零等待实时语音播报",
+              "en": "Zero-Lag Voice Replies for AI Chatbots"
+            },
+            "detail": {
+              "zh": "大模型每吐出一句话，Kokoro 几十毫秒内即可无缝朗读出来，对话体验干脆利落不卡顿。",
+              "en": "Speak LLM responses aloud within milliseconds as sentences stream out."
+            }
+          },
+          {
+            "title": {
+              "zh": "电子书、长文章与新闻资讯随身听书",
+              "en": "Fast Article & E-Book Audio Reading"
+            },
+            "detail": {
+              "zh": "以极高速度将整篇长文或网页批量转成自然流畅的中英双语朗读音频。",
+              "en": "Convert long articles, RSS feeds, and e-book chapters into pleasant bilingual audio in moments."
+            }
+          },
+          {
+            "title": {
+              "zh": "桌面通知提醒与无障碍语音辅助",
+              "en": "Always-On Notifications & Accessibility TTS"
+            },
+            "detail": {
+              "zh": "超小资源开销可全天候常驻算力舱，随时为各类本地应用提供即时语音播报。",
+              "en": "Stay resident 24/7 with negligible memory overhead for app alerts and screen-reading tools."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/kokoro-82m-CiqpdRlP.webp",
@@ -8285,6 +10919,48 @@
         "orin": "INT8 + BF16 + FP16",
         "zh": "BF16 + FP32 / INT8 + BF16 + FP16",
         "en": "BF16 + FP32 / INT8 + BF16 + FP16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "既能从文字快速合成中英语音，又能对已有录音“局部改词重录”而不露痕迹的语音生成与编辑模型",
+          "en": "3B bilingual speech generation and localized audio editing model that can seamlessly replace words inside existing recordings."
+        },
+        "overview": {
+          "zh": "AuK（3B）除了具备快速自然的中英文语音合成（短句仅 0.34～0.41 秒）能力外，最独特的功能是支持“语音局部编辑”：当一段已经录好的配音里念错了一个数字、人名或想临时改几个词时，无需整段重新录制，AuK 可以只无缝替换被修改的那几个词，并自动保持前后一致的说话人嗓音与环境韵律！",
+          "en": "Beyond fast Chinese/English text-to-speech (~0.34–0.41s for short clips on X5), AuK (3B) features localized speech editing: fix a misspoken number, name, or phrase inside an existing voice recording while seamlessly matching the original speaker's voice and cadence."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "视频配音与播客口误“无痕补丁修复”",
+              "en": "Seamless Voiceover Typo & Flub Patching"
+            },
+            "detail": {
+              "zh": "录好的长段干音里说错一个价格或日期，直接用文字编辑替换该词，省去重新搭麦重录的麻烦。",
+              "en": "Fix a mispronounced name, price, or date inside a recorded voiceover without re-recording the whole take."
+            }
+          },
+          {
+            "title": {
+              "zh": "个性化批量语音模板微调",
+              "en": "Dynamic Personalized Audio Templates"
+            },
+            "detail": {
+              "zh": "同一段标准欢迎词或通知录音，仅局部动态替换不同客户姓名或参数，听感依旧自然连贯。",
+              "en": "Swap personalized names or details inside a master voice recording naturally."
+            }
+          },
+          {
+            "title": {
+              "zh": "高品质中英双语长短句语音合成",
+              "en": "Expressive Bilingual Speech Synthesis"
+            },
+            "detail": {
+              "zh": "8 秒长句在 X5 上仅需约 0.73 秒即可合成完毕，兼顾细腻音质与高效率。",
+              "en": "Generate natural 8-second Chinese or English spoken lines in under a second on X5."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -8428,6 +11104,48 @@
         "zh": "FP16 / FP32 / BF16 + Triton",
         "en": "FP16 / FP32 / BF16 + Triton"
       },
+      "intro": {
+        "summary": {
+          "zh": "高还原度中英多语种音色克隆与表现力配音模型，不到半秒即可用目标音色合成短句",
+          "en": "0.8B high-fidelity multilingual voice cloning TTS model delivering fast sub-second short-utterance synthesis."
+        },
+        "overview": {
+          "zh": "IndexTTS 2.5（0.8B）专注于“高音色相似度 + 强情感表现力 + 快速推理”的多语种声音克隆。在 X5 上合成一句克隆音色的中文短句仅需 0.49 秒、英文短句 0.60 秒，对参考音色的音质细节、咬字习惯和跨语种发音迁移还原度很高，非常适合对配音角色质感和出音速度都有要求的创作者。",
+          "en": "IndexTTS 2.5 (0.8B) focuses on high-similarity multilingual voice cloning with brisk synthesis speeds (~0.49s for Chinese and ~0.60s for English short utterances on X5). It captures vocal timbre and expressive delivery faithfully across languages."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "跨语种本人音色配音（中文音色说地道英文）",
+              "en": "Cross-Lingual Voice Cloning for Global Videos"
+            },
+            "detail": {
+              "zh": "上传一段中文原声样本，即可让同一个人的嗓音流利朗读英文解说词，助力出海视频创作。",
+              "en": "Use a Chinese voice sample to narrate fluent English scripts (or vice versa) in the same creator's voice."
+            }
+          },
+          {
+            "title": {
+              "zh": "游戏 NPC、动漫二创与精品有声剧角色配音",
+              "en": "Character Acting for Games & Audio Dramas"
+            },
+            "detail": {
+              "zh": "高度保留参考音频的独特声线质感与情绪张力，且长句生成速度高达 3.5～4.6 倍加速。",
+              "en": "Preserve distinctive character timbres and emotional nuance across long dialogue scripts."
+            }
+          },
+          {
+            "title": {
+              "zh": "低延迟定制音色语音助手",
+              "en": "Custom-Voice Interactive Assistants"
+            },
+            "detail": {
+              "zh": "半秒级的短句克隆合成延迟，让你用喜欢的专属定制音色与本地 AI 实时畅聊。",
+              "en": "Sub-second short-sentence synthesis makes custom cloned voices practical for live conversational bots."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/indextts25-cover-BSW6zAHK.webp",
@@ -8569,6 +11287,48 @@
         "zh": "BF16 / W4/W8 + BF16",
         "en": "BF16 / W4/W8 + BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "首音延迟低至 0.1 秒的流式语音合成与声音克隆模型，边生成边播放无需等待整句结束",
+          "en": "0.6B streaming text-to-speech and voice cloning model with ultra-low ~100ms time-to-first-audio."
+        },
+        "overview": {
+          "zh": "Qwen3-TTS 0.6B 主打“流式极速首音（TTFA）+ 声音克隆”：在 X5 上最快 0.1 秒（X3 约 0.3 秒）就能吐出第一帧声音开始播放，不需要等整段长句子全部算完才出声！同时支持零样本音色克隆与多路并发，显存占用轻量，是打造实时语音通话体验的优秀 TTS 组件。",
+          "en": "Qwen3-TTS 0.6B is built for real-time streaming playback and voice cloning: audio starts playing in just ~100ms on X5 (~300ms on X3) without waiting for the entire paragraph to finish generating, while supporting multi-stream concurrency in a compact footprint."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "边想边说的流式实时 AI 语音对话",
+              "en": "Streaming Real-Time Voice Conversations"
+            },
+            "detail": {
+              "zh": "配合流式大模型输出，100ms 级首音延迟让语音助手像真人接话一样即时开口。",
+              "en": "Start audio playback within 100–300ms so voice assistants reply naturally without awkward pauses."
+            }
+          },
+          {
+            "title": {
+              "zh": "长篇文本即点即播与专属音色朗读",
+              "en": "Instant-Play Long-Article Voice Cloning"
+            },
+            "detail": {
+              "zh": "点开万字长文无需漫长预渲染等待，立刻用你喜欢的克隆音色流式开读。",
+              "en": "Begin listening to long articles immediately in a custom cloned voice via streaming synthesis."
+            }
+          },
+          {
+            "title": {
+              "zh": "多用户并发语音播报服务",
+              "en": "Concurrent Voice Playback Service"
+            },
+            "detail": {
+              "zh": "轻量 0.6B 架构支持多路并发合成，适合团队内部应用或客服播报共享调用。",
+              "en": "Serve multiple simultaneous streaming TTS requests efficiently on a single pod."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/qwen3-tts-B5I7A6Q_.webp",
@@ -8704,6 +11464,48 @@
         "zh": "FP8 + BF16 / FP8 + W8",
         "en": "FP8 + BF16 / FP8 + W8"
       },
+      "intro": {
+        "summary": {
+          "zh": "32B 大模型原生的端到端“全双工实时语音对话”旗舰模型，能听懂语气并直接开口对答",
+          "en": "32B end-to-end full-duplex voice conversation model uniting deep thinking and natural spoken responses in one pipeline."
+        },
+        "overview": {
+          "zh": "Sophon-Realtime 32B 集成了“32B 思考大脑（Thinker）+ 语音表达（Talker）+ 声码器”三合一全双工架构，不再是传统的“语音转字→文字聊天→文字转音”机械拼接。320 亿参数赋予了它深厚的知识底蕴、高情商沟通能力与自然的口语语气词反馈，支持随时打断与双向实时语音交流。",
+          "en": "Sophon-Realtime 32B integrates a 32B Thinker brain, Talker, and neural vocoder into a unified full-duplex speech-to-speech pipeline. Rather than stitching rigid text tools together, its 32B intelligence delivers knowledgeable, emotionally natural spoken dialogue with live barge-in support."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "像打电话一样自然的深度语音头脑风暴",
+              "en": "Natural Phone-Like Brainstorming"
+            },
+            "detail": {
+              "zh": "直接戴上耳机与 32B 大模型进行有来有回、随时可插话打断的复杂问题探讨与方案构思。",
+              "en": "Hold fluid, interruptible spoken discussions on complex topics backed by 32B-class intelligence."
+            }
+          },
+          {
+            "title": {
+              "zh": "高拟真外语口语陪练与模拟面试官",
+              "en": "Realistic Mock Interviews & Language Coaching"
+            },
+            "detail": {
+              "zh": "不仅能纠正表达内容，还能以极其自然的人类口语节奏和语调进行多轮追问互动。",
+              "en": "Practice job interviews, sales pitches, or foreign languages with lifelike conversational pacing."
+            }
+          },
+          {
+            "title": {
+              "zh": "高智商数字人及情感陪伴语音交互",
+              "en": "Intelligent Digital Human & Companion Voice"
+            },
+            "detail": {
+              "zh": "摆脱传统语音助手一问一答的机械感，提供有温度、懂上下文的拟人化语音陪伴。",
+              "en": "Power digital avatars and voice companions that respond with genuine context awareness and warmth."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/sophon-realtime-D4I0ThWM.webp",
@@ -8838,6 +11640,48 @@
         "orin": "Marlin INT4 + BF16",
         "zh": "BF16 / Marlin INT4 + BF16",
         "en": "BF16 / Marlin INT4 + BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "首音仅需 0.26 秒的超低延迟轻量全双工实时语音对话模型，对答如流零卡顿",
+          "en": "Ultra-low-latency 4B full-duplex voice conversation model responding with spoken audio in ~0.26–0.37 seconds."
+        },
+        "overview": {
+          "zh": "如果说 Sophon-Realtime 32B 主打“高智商深度交谈”，那么 Sophon-Realtime 4B Flash 则把“开口反应速度与显存轻量化”推到了极致：在 X5 和 X3 上首音延迟仅需 0.26～0.37 秒（接近人类真实面对面抢答的反应速度！），显存预算也大幅降低至 21～24 GiB，极其适合高频日常闲聊、儿童伴读与即时语音交互。",
+          "en": "While Sophon-Realtime 32B maximizes deep knowledge, Sophon-Realtime 4B Flash prioritizes human-speed spoken reflexes (~0.26s time-to-first-audio on X5 and ~0.37s on X3) in a much lighter 21–24 GiB memory budget—making back-and-forth voice chat feel genuinely instant."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "零等待日常随口问答与生活语音助手",
+              "en": "Zero-Pause Everyday Spoken Assistant"
+            },
+            "detail": {
+              "zh": "0.3 秒级的开口速度彻底消除等待焦虑，问百科、聊日常、练口语都像真人秒接话。",
+              "en": "Sub-400ms spoken response times make casual voice Q&A and daily banter feel effortless."
+            }
+          },
+          {
+            "title": {
+              "zh": "X3 算力舱或单机多服务并存时的全双工语音方案",
+              "en": "Lightweight Full-Duplex Voice on X3 & X5"
+            },
+            "detail": {
+              "zh": "仅占 20 余 GiB 显存预算，在 64GB 的 X3 上也能享受丝滑的全双工语音通话。",
+              "en": "Run smooth full-duplex spoken conversations on 64GB X3 pods or alongside other resident services."
+            }
+          },
+          {
+            "title": {
+              "zh": "互动故事伴读与敏捷语音客服原型",
+              "en": "Interactive Voice Demos & Story Companions"
+            },
+            "detail": {
+              "zh": "支持双路更高吞吐并发与随时打断接话，适合打造高响应度的实时语音互动体验。",
+              "en": "Build snappy, barge-in-capable voice experiences for interactive learning and customer reception."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -8978,6 +11822,48 @@
         "zh": "BF16",
         "en": "BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "两三秒即可凭空创作一首 60 秒 48kHz 立体声原创音乐的极速 AI 作曲模型",
+          "en": "Ultra-fast 4B DiT music generation model composing a full 60-second 48kHz stereo track in just ~2.5 seconds on X5."
+        },
+        "overview": {
+          "zh": "ACE-Step 1.5 XL-Turbo（4B）是一款速度惊人的本地 AI 音乐创作模型：只需输入曲风流派、情绪氛围、乐器配置或歌词提示，在 X5 上仅需 1.66 秒就能生成 30 秒音乐，生成整整 1 分钟的 48kHz 立体声高品质曲目也只需 2.5 秒（X3 仅需约 5.7 秒），让你随时拥有取之不尽的免版权原创配乐库。",
+          "en": "ACE-Step 1.5 XL-Turbo (4B) generates full 48kHz stereo music tracks at breathtaking speed: ~1.66s for 30 seconds of music and ~2.5s for a 60-second composition on X5 (~5.7s on X3) from genre, mood, instrument, or lyric prompts."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "短视频、Vlog 与企业宣传片免版权 BGM 定制",
+              "en": "Royalty-Free Vlog & Commercial BGM"
+            },
+            "detail": {
+              "zh": "按画面节奏生成专属背景音乐，彻底告别各大视频平台的配乐版权侵权下架烦恼。",
+              "en": "Generate custom background music tailored to your video's pacing without copyright takedown worries."
+            }
+          },
+          {
+            "title": {
+              "zh": "独立游戏场景配乐与播客片头曲批量创作",
+              "en": "Indie Game Soundtracks & Podcast Intros"
+            },
+            "detail": {
+              "zh": "几秒一首的速度可一口气试听几十种赛博朋克、古风、爵士或交响氛围小样。",
+              "en": "Audition dozens of ambient, electronic, jazz, or orchestral theme variations in under a minute."
+            }
+          },
+          {
+            "title": {
+              "zh": "音乐人旋律灵感碰撞与编曲 Demo",
+              "en": "Songwriting & Arrangement Sketchpad"
+            },
+            "detail": {
+              "zh": "快速把脑海中的风格关键词转化为可听的和弦走向与配器小样，激发创作灵感。",
+              "en": "Turn style keywords and lyric ideas into instant playable demos to kickstart music production."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/acestep-BzGE-Oyu.webp",
@@ -9112,6 +11998,48 @@
         "orin": "W4A16 + BF16",
         "zh": "W4A16 + MXFP8 / W4A16 + BF16",
         "en": "W4A16 + MXFP8 / W4A16 + BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "既能编曲又能“张口唱歌”的端到端 AI 歌曲创作模型，8～15 秒生成带逼真人声演唱的完整歌曲",
+          "en": "End-to-end 48kHz stereo song generator excelling at both expressive vocal singing from lyrics and rich instrumental arrangements."
+        },
+        "overview": {
+          "zh": "ACE Music V1 Flash（4.5B）不仅擅长纯音乐编曲，更进一步强化了“语言模型词曲规划 + 逼真人声演唱”的一体化能力。输入一段原创歌词与曲风描述（如民谣女声、摇滚男声、电子流行），在 X5 上约 8 秒（X3 约 15 秒）就能生成一首咬字清晰、旋律悦耳、伴奏丰富的 30 秒 48kHz 立体声人声歌曲或纯乐曲。",
+          "en": "ACE Music V1 Flash (4.5B) pairs a musical language planner with a stereo diffusion acoustic engine to compose and sing full 48kHz songs. Provide custom lyrics and a genre prompt to generate a 30-second vocal song (or instrumental) in ~8.3s on X5 (~15s on X3)."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "写词即成歌：把定制歌词直接变成人声演唱单曲",
+              "en": "Custom Lyrics to Full Vocal Songs"
+            },
+            "detail": {
+              "zh": "为生日祝福、品牌口号、活动主题歌或个人诗作一键谱曲并生成自然动听的歌手演唱。",
+              "en": "Turn original lyrics, brand jingles, or personalized greetings into fully sung stereo tracks."
+            }
+          },
+          {
+            "title": {
+              "zh": "多种曲风与男女声演绎小样对比",
+              "en": "Multi-Genre Vocal Demo Exploration"
+            },
+            "detail": {
+              "zh": "同一段歌词快速尝试抒情流行、R&B、国风或轻快纯音乐版本，直观挑选最佳曲风。",
+              "en": "Test the same lyrics across pop, R&B, folk, or rock vocal styles in seconds."
+            }
+          },
+          {
+            "title": {
+              "zh": "游戏主题曲与创意短片专属配歌",
+              "en": "Original Theme Songs for Games & Shorts"
+            },
+            "detail": {
+              "zh": "本地离线无限量生成高质量原创人声插曲与高潮副歌片段。",
+              "en": "Produce custom vocal insert songs and catchy chorus hooks completely offline."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -9260,6 +12188,48 @@
         "zh": "FP16",
         "en": "FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "11 毫秒精准拆解复杂文档页面结构，自动框出正文、标题、表格、公式与插图区域及阅读顺序",
+          "en": "11ms document layout analyzer that detects text blocks, headings, tables, formulas, figures, and reading order."
+        },
+        "overview": {
+          "zh": "在解析双栏论文、报纸杂志或复杂财报时，如果直接做普通文字识别，左右两栏文字经常会串行乱掉。PP-DocLayoutV3（33M 轻量模型）专门负责“先看清页面排版骨架”：单页在 X5 上仅需 11 毫秒，就能准确框出标题、段落、表格、插图、页眉页脚的位置与正确阅读顺序，是高质量文档解析流水线的开路先锋。",
+          "en": "Directly OCR-ing multi-column papers, magazines, or financial reports often scrambles columns together. PP-DocLayoutV3 (33M) solves the layout skeleton first in ~11.4ms per page on X5—detecting headings, paragraphs, tables, figures, and natural reading order."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "双栏/多栏论文与报刊的正确阅读顺序还原",
+              "en": "Multi-Column Paper & Magazine Layout Recovery"
+            },
+            "detail": {
+              "zh": "精准区分左右分栏、侧边批注与页眉页脚，避免提取文本时出现跨栏串行。",
+              "en": "Separate multi-column text, sidebars, headers, and footers cleanly so extracted text follows true reading order."
+            }
+          },
+          {
+            "title": {
+              "zh": "文档内表格与配图自动批量抠取",
+              "en": "Automated Table & Figure Cropping from PDFs"
+            },
+            "detail": {
+              "zh": "从成百上千页 PDF 扫描件中自动定位并单独裁剪出所有数据表格和插图保存。",
+              "en": "Locate and crop out every chart, table, and illustration across large batches of scanned documents."
+            }
+          },
+          {
+            "title": {
+              "zh": "RAG 文档入库前的结构化分块预处理",
+              "en": "Layout-Aware Chunking for RAG Pipelines"
+            },
+            "detail": {
+              "zh": "按真实的标题层级和版面区块做语义切片，显著提升知识库检索准确度。",
+              "en": "Split documents along real section, table, and paragraph boundaries before vector indexing."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/pp-doclayout-v3-CKUN_O5K.webp",
@@ -9399,6 +12369,48 @@
         "zh": "AWQ W4A16 + FP8 / MXFP4-H32",
         "en": "AWQ W4A16 + FP8 / MXFP4-H32"
       },
+      "intro": {
+        "summary": {
+          "zh": "把复杂 PDF、学术论文、跨页表格与数学公式一键转换为整洁 Markdown 的王牌文档解析模型",
+          "en": "1.2B flagship PDF and document parser converting complex pages, tables, and math formulas directly into clean Markdown."
+        },
+        "overview": {
+          "zh": "MinerU2.5（1.2B）是目前处理复杂 PDF 转结构化文本最受欢迎的全能选手之一：无论是多栏排版论文、密密麻麻的财务表格，还是复杂的 LaTeX 数学公式，它都能在单页 1.8 秒（10 页 PDF 约 5 秒，X5）内精准转换为层次分明的标准 Markdown，直接喂给大模型阅读或存入 Obsidian / 本地知识库。",
+          "en": "MinerU2.5 (1.2B) is a go-to document intelligence engine that turns complex PDFs—including multi-column layouts, intricate tables, and mathematical formulas—into clean, structured Markdown in ~1.8s per page (~4.9s for a 10-page PDF on X5)."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "科研论文、教材与理工科公式无损转 Markdown",
+              "en": "Academic Papers & Math Formulas to Markdown"
+            },
+            "detail": {
+              "zh": "把满是上下标、积分矩阵公式的 PDF 论文自动转为可编辑的 Markdown + LaTeX 公式格式。",
+              "en": "Convert formula-heavy STEM papers and textbooks into clean Markdown with intact LaTeX equations."
+            }
+          },
+          {
+            "title": {
+              "zh": "企业财报、招股书与合同表格结构化提取",
+              "en": "Financial Report & Contract Table Extraction"
+            },
+            "detail": {
+              "zh": "精准还原复杂表格的行列结构，方便大模型直接做数据核算或导入电子表格。",
+              "en": "Preserve complex row-and-column table structures from scanned reports and legal filings."
+            }
+          },
+          {
+            "title": {
+              "zh": "构建高质量本地 RAG 私有知识库",
+              "en": "High-Quality PDF Ingestion for Local RAG"
+            },
+            "detail": {
+              "zh": "将堆积如山的 PDF 历史档案批量转化为干净 Markdown，让知识库问答准确率大幅跃升。",
+              "en": "Batch-convert PDF libraries into structured Markdown so downstream RAG retrieval and LLM answers stay accurate."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/mineru25-DRAelh78.webp",
@@ -9537,6 +12549,48 @@
         "orin": "BF16 + INT8 Head",
         "zh": "BF16 / BF16 + INT8 Head",
         "en": "BF16 / BF16 + INT8 Head"
+      },
+      "intro": {
+        "summary": {
+          "zh": "专攻“百页级超长扫描件连续不间断识别”的中英文档 OCR 模型",
+          "en": "Multi-page document OCR model engineered for continuous, stable text extraction across 100+ page scans and PDFs."
+        },
+        "overview": {
+          "zh": "Unlimited-OCR-2（3.3B-A0.5B 稀疏架构）专为大篇幅中英文扫描书籍、长篇合同卷宗与多页连续图片识别打造。它在保持短图 0.32 秒快速响应的同时，重点强化了百页以上长文档连续翻页识别的稳定性与排版连贯度，适合一次性批量啃下整本扫描资料。",
+          "en": "Unlimited-OCR-2 (3.3B-A0.5B MoE) is built for heavy-duty multi-page Chinese and English OCR, combining ~0.32s short-image responsiveness on X5 with rock-solid stability across continuous 100+ page scanned books and archival dossiers."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "整本古籍/纸质书籍与百页档案数字化",
+              "en": "100+ Page Book & Archive Digitization"
+            },
+            "detail": {
+              "zh": "一次性上传上百页扫描 PDF 或连续书影，稳定输出全文电子稿而不中途崩坏掉页。",
+              "en": "Digitize entire scanned books, manuals, and hundred-page archival binders continuously."
+            }
+          },
+          {
+            "title": {
+              "zh": "长截图与复杂中英文混排公文识别",
+              "en": "Long Screenshots & Mixed Bilingual Documents"
+            },
+            "detail": {
+              "zh": "应对手机长滚屏截图、模糊复印件与红头公文扫描件，保持高准确率文字还原。",
+              "en": "Accurately read tall scrolling screenshots, photocopies, and bilingual administrative files."
+            }
+          },
+          {
+            "title": {
+              "zh": "法务卷宗与历史票据批量电子化归档",
+              "en": "Private Legal & Historical Dossier Indexing"
+            },
+            "detail": {
+              "zh": "本地离线处理敏感纸质扫描档案，建立可全文检索的内部电子档案库。",
+              "en": "Convert sensitive paper scan collections into searchable digital text completely offline."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -9687,6 +12741,48 @@
         "zh": "纯 BF16 零量化",
         "en": "Pure BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "飞桨新一代零量化满精度多模态文档解析模型，兼顾多语种文字、复杂表格与公式识别",
+          "en": "Pure-BF16 lossless PaddleOCR-VL 1.8 vision-language model parsing multilingual text, tables, and formulas at up to 2.44 pages/s."
+        },
+        "overview": {
+          "zh": "PaddleOCR-VL 1.8（0.9B）将百度飞桨深厚的 OCR 功底与视觉语言大模型相结合，并在 X5 和 X3 上全程采用“纯 BF16 零量化”满精度运行，绝不因量化丢失微小字迹细节！仅占约 4～6 GiB 显存，就能高精度解析多语种印刷/手写文字、跨行列复杂表格与数学化学公式。",
+          "en": "PaddleOCR-VL 1.8 (0.9B) merges PaddleOCR's document expertise with a vision-language architecture running in 100% lossless BF16 precision (~4–6 GiB memory). It parses multilingual text, intricate tables, and formulas cleanly at up to 2.44 pages/s across 8 streams on X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "细小字号单据、发票与密集报表高精度解析",
+              "en": "Fine-Print Invoices, Forms & Dense Tables"
+            },
+            "detail": {
+              "zh": "零量化满血精度对微小字号、印章遮挡附近文字及密集表格数字具有极高辨识准确度。",
+              "en": "Pure BF16 precision preserves tiny fonts, dense numeric cells, and stamped form details accurately."
+            }
+          },
+          {
+            "title": {
+              "zh": "多语种外贸单证与跨国说明书识别",
+              "en": "Multilingual Customs, Manuals & Certificates"
+            },
+            "detail": {
+              "zh": "一套轻量模型通吃中、英、日、韩及多种外语混合排版的说明书、报关单与证件资料。",
+              "en": "Parse mixed-language manuals, shipping manifests, and documents within a single lightweight service."
+            }
+          },
+          {
+            "title": {
+              "zh": "与 MinerU2.5 互补的高速并发文档流水线",
+              "en": "Always-On High-Throughput Document API"
+            },
+            "detail": {
+              "zh": "8 并发高达 2.44 页/秒（X5），极低显存占用非常适合作为常驻后台的全天候文档解析接口。",
+              "en": "Low memory footprint and ~135ms TTFT make it ideal as a 24/7 background document parsing service."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/paddleocr-vl-18-D-sjfJiF.webp",
@@ -9834,6 +12930,48 @@
         "zh": "FP16",
         "en": "FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "单张图仅需 3.9 毫秒、每秒可刷 400+ 张图的超轻量工业级高速文字识别引擎",
+          "en": "Ultra-fast lightweight OCR engine processing short images in ~3.9ms and up to 449 images/s on X5."
+        },
+        "overview": {
+          "zh": "如果说 MinerU2.5 和 PaddleOCR-VL 擅长整页复杂 PDF 转 Markdown，那么 PP-OCRv6 则是追求“极致毫秒级速度与超高并发刷图量”的轻量 OCR 标杆：仅占约 2 GiB 显存，单张短图仅需 3.9 毫秒（X5 四并发每秒识别 449 张！），识别车牌、登机牌、快递面单、屏幕局部截图文字快如闪电。",
+          "en": "While VLM-based parsers handle full-page PDF-to-Markdown conversion, PP-OCRv6 is built for raw millisecond speed and massive throughput (~2 GiB memory, 3.9ms latency, and up to 449 images/s on X5)—unbeatable for tickets, labels, screenshots, and real-time video text."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "登机牌、身份证件、车牌与快递面单秒级批量核验",
+              "en": "High-Speed Ticket, ID, Plate & Waybill OCR"
+            },
+            "detail": {
+              "zh": "十几毫秒即可完成一张票证文字提取，满足闸机、柜台或海量卡证照片极速录入需求。",
+              "en": "Extract text from boarding passes, badges, license plates, and shipping labels in single-digit to teen milliseconds."
+            }
+          },
+          {
+            "title": {
+              "zh": "视频流画面字幕与监控仪表读数实时抓取",
+              "en": "Real-Time Video Frame & Meter Reading"
+            },
+            "detail": {
+              "zh": "每秒数百张的吞吐足以对实时视频帧做连续文字监控、直播弹幕或工业表盘数字读取。",
+              "en": "Keep pace with live video streams to capture burned-in captions, signs, and digital gauge readouts."
+            }
+          },
+          {
+            "title": {
+              "zh": "桌面划区截图识字与轻量自动化脚本",
+              "en": "Instant Desktop Snip-to-Text Tooling"
+            },
+            "detail": {
+              "zh": "几乎不占显存、零等待响应，最适合作为日常截图取字工具的常驻后端。",
+              "en": "Power zero-latency screen-snipping and UI automation scripts with minimal resource footprint."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/pp-ocrv6-BRBOKfte.webp",
@@ -9975,6 +13113,48 @@
         "zh": "TensorRT FP16",
         "en": "TensorRT FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "高达 240+ 帧/秒的实时计算机视觉瑞士军刀，一套部署同时囊括目标检测、实例分割、人体姿态、旋转框与图像分类五大任务",
+          "en": "Real-time 240+ FPS computer vision powerhouse bundling object detection, segmentation, pose estimation, OBB, and classification across 5 model scales."
+        },
+        "overview": {
+          "zh": "YOLO26 是面向实时视频流与工业视觉场景的高速机器视觉引擎（X5 四路并发高达 242 FPS、延迟仅 15ms）。一次部署直接内置全部 5 类核心视觉能力（框出物体位置、精确勾勒像素轮廓、识别人体骨骼关节姿态、倾斜旋转目标框、整图分类）以及从超快 `n` 到超高精 `x` 五档模型规格按需调用。",
+          "en": "YOLO26 is a real-time TensorRT vision engine hitting 242 FPS on X5 (139 FPS on X3). A single deployment bundles all 5 core vision tasks—object detection, instance segmentation, human pose keypoints, oriented bounding boxes (OBB), and classification—across n/s/m/l/x sizes."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "多路摄像头监控实时人车物检测与告警",
+              "en": "Multi-Camera Smart Security & Video Analytics"
+            },
+            "detail": {
+              "zh": "每秒处理上百帧监控画面，毫秒级发现人员闯入、车辆停放、包裹遗留或异常聚集。",
+              "en": "Monitor multiple live camera feeds at hundreds of FPS to detect people, vehicles, packages, and intrusions."
+            }
+          },
+          {
+            "title": {
+              "zh": "健身动作捕捉、跌倒检测与人体姿态分析",
+              "en": "Human Pose Tracking, Fitness & Fall Detection"
+            },
+            "detail": {
+              "zh": "利用内置姿态估计（Pose）实时追踪人体关键骨骼节点，实现老人跌倒预警或运动姿势计数。",
+              "en": "Track skeletal keypoints in real time for workout counting, ergonomics analysis, or elderly fall alerts."
+            }
+          },
+          {
+            "title": {
+              "zh": "航拍遥感、工业质检与实例轮廓分割",
+              "en": "Aerial OBB Detection & Industrial Inspection"
+            },
+            "detail": {
+              "zh": "用旋转框（OBB）精准框选倾斜停放的船只车辆/零件，或用实例分割提取目标的精确像素掩码。",
+              "en": "Use oriented boxes and pixel masks for angled aerial imagery, PCB/part inspection, and automated sorting."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/yolo26-Zi61XSIF.webp",
@@ -10112,6 +13292,48 @@
         "zh": "BF16",
         "en": "BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "10～60 毫秒极速给文本、图片或视频做出“分类/审核/路由判断”的多模态决策判别模型（0.6B–26B）",
+          "en": "Millisecond multimodal decision and classification engine (0.6B–26B) evaluating text, images, and videos for routing, scoring, and moderation."
+        },
+        "overview": {
+          "zh": "Decision 3.0 不是用来长篇大论聊天的模型，而是专门负责在工作流中快速拍板做“是或否、属于哪一类、该派发给谁、是否合规”的高速多模态裁判（提供 0.6B 到 26B 多档规格）。在 X5 上判断一段文本仅需 10 毫秒、判断一张图片或一段视频也仅需 60 余毫秒，是自动化流水线里的智能分流开关。",
+          "en": "Decision 3.0 (0.6B–26B) is a specialized high-speed multimodal judge rather than a verbose chatbot. Evaluating text in ~10.5ms and images/videos in ~63–67ms on X5, it makes instant classification, routing, safety, and quality decisions inside automated pipelines."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "AI 工作流智能路由（简单问题走小模型、复杂问题走大模型）",
+              "en": "10ms Intelligent Model & Agent Routing"
+            },
+            "detail": {
+              "zh": "在 10 毫秒内判断用户提问的意图和难度，自动分发给最合适的专项模型，大幅节省算力与等待时间。",
+              "en": "Classify user intent and task complexity in milliseconds to route requests to the optimal downstream model or tool."
+            }
+          },
+          {
+            "title": {
+              "zh": "本地图库、视频与生成内容自动审核与筛选",
+              "en": "High-Speed Image & Video Filtering / Triage"
+            },
+            "detail": {
+              "zh": "60 毫秒级快速巡检海量图片、监控视频片段或 AI 生成结果，自动过滤废片、违规画面或筛选高分素材。",
+              "en": "Screen large photo libraries, camera clips, or AI-generated outputs in tens of milliseconds to filter quality or policy issues."
+            }
+          },
+          {
+            "title": {
+              "zh": "客服工单、告警日志与邮件毫秒级自动分拣",
+              "en": "Automated Ticket & Alert Classification"
+            },
+            "detail": {
+              "zh": "按自定义规则将收到的图文反馈瞬间归类打标、判定紧急程度并触发对应告警。",
+              "en": "Categorize multimodal support tickets, emails, and operational alerts by urgency and department automatically."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/decision-C8X_g1jE.webp",
@@ -10242,6 +13464,48 @@
         "orin": "BF16",
         "zh": "BF16",
         "en": "BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "通义千问新一代文本向量模型（内置 0.6B / 4B / 8B 三档），为本地 RAG 知识库提供高召回率语义检索",
+          "en": "Qwen3 text embedding suite (0.6B / 4B / 8B) delivering high-recall semantic retrieval up to 8K context for RAG and code search."
+        },
+        "overview": {
+          "zh": "Qwen3-Embedding 是构建本地私有知识库（RAG）的核心“语义搜索引擎”组件：它把长短文章、代码片段转化为高维数学向量，让你搜“怎么报销差旅”也能命中写着“出差费用核销规范”的文档。内置 0.6B（7ms 极速）、4B（均衡）与 8B（旗舰最高检索精度）三档规格按需选择，支持 8K 长文本输入。",
+          "en": "Qwen3-Embedding powers semantic search and RAG knowledge bases by turning texts and code (up to 8K tokens) into meaning-aware vectors. Choose among three built-in sizes—0.6B (~7.3ms ultra-fast), 4B (balanced), and 8B (top leaderboard retrieval accuracy)."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "企业与个人私有 RAG 知识库语义召回",
+              "en": "High-Recall Private RAG Knowledge Bases"
+            },
+            "detail": {
+              "zh": "摆脱传统关键词死板匹配，按问题真实含义从成千上万篇笔记和文档中找准参考段落。",
+              "en": "Retrieve relevant passages by meaning rather than exact keyword overlap across thousands of notes and docs."
+            }
+          },
+          {
+            "title": {
+              "zh": "自然语言搜代码（Code Search）",
+              "en": "Natural-Language Codebase Search"
+            },
+            "detail": {
+              "zh": "得益于 Qwen3 强大的代码预训练底蕴，用一句中文功能描述即可在大型代码库中定位对应实现函数。",
+              "en": "Leverage Qwen3's strong code understanding to locate functions and modules from plain-language queries."
+            }
+          },
+          {
+            "title": {
+              "zh": "海量文本聚类、查重与智能推荐",
+              "en": "Document Deduplication & Topic Clustering"
+            },
+            "detail": {
+              "zh": "自动发现内容相似的重复工单、聚合热点话题或推荐关联阅读文章。",
+              "en": "Group similar tickets, detect duplicate articles, and power local 'related notes' recommendations."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -10383,6 +13647,48 @@
         "orin": "FP16",
         "zh": "FP16",
         "en": "FP16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "仅占约 2 GiB 显存、3.7 毫秒极速响应的业界经典多语种 RAG 文本向量标杆模型",
+          "en": "Battle-tested 560M multilingual text embedding model (~3.7ms latency, 1024-D) widely supported across every RAG framework."
+        },
+        "overview": {
+          "zh": "智源 BGE-M3（560M）是开源 RAG 生态中兼容性最广、最经典的文本向量“国民级”模型：几乎所有主流知识库软件（Dify、FastGPT、AnythingLLM、OpenWebUI 等）都默认原生适配 1024 维的 BGE-M3。它支持 100+ 语种与长短文本检索，单条延迟仅 3.7ms（X5），显存占用极小，开箱即稳。",
+          "en": "BAAI's BGE-M3 (560M) is the universal standard 1024-D embedding model supported out-of-the-box by Dify, FastGPT, AnythingLLM, OpenWebUI, and virtually every RAG stack—delivering 100+ language retrieval in ~3.7ms on X5 with minimal memory usage."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "对接 Dify / FastGPT / AnythingLLM 等知识库平台首选",
+              "en": "Plug-and-Play Backend for Dify / AnythingLLM / OpenWebUI"
+            },
+            "detail": {
+              "zh": "零配置烦恼，直接填入接口即可为各类主流开源 AI 知识库提供高速本地 Embedding 服务。",
+              "en": "Connect effortlessly to popular RAG platforms that expect standard 1024-D BGE-M3 embeddings."
+            }
+          },
+          {
+            "title": {
+              "zh": "中英及多语种混合资料库高速检索",
+              "en": "Fast Indexing of Large Multilingual Libraries"
+            },
+            "detail": {
+              "zh": "毫秒级批量向量化，几十万段企业文档在短短几分钟内即可完成全量建库索引。",
+              "en": "Embed hundreds of thousands of document chunks in minutes at over 1,100 vectors/s batch speed on X5."
+            }
+          },
+          {
+            "title": {
+              "zh": "与 BGE-Reranker 黄金搭档组建“粗排+精排”双级检索",
+              "en": "Stage-1 Retrieval Paired with BGE-Reranker"
+            },
+            "detail": {
+              "zh": "先由 BGE-M3 毫秒级海选出前 20 条相关资料，再交由 BGE-Reranker 精准排定前 3 条喂给大模型。",
+              "en": "Combine fast BGE-M3 candidate recall with BGE-Reranker precision scoring for production-grade RAG."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -10531,6 +13837,48 @@
         "zh": "FP8 / FP16",
         "en": "FP8 / FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "针对中文语境专项优化的轻量“以文搜图 / 以图搜图”图文向量模型，32 张图批量处理仅 84 毫秒",
+          "en": "Chinese-optimized CLIP vision-text embedding model (768-D) for fast natural-language photo search and zero-shot image classification."
+        },
+        "overview": {
+          "zh": "原版英文 CLIP 模型搜“糖葫芦、汉服、水墨江南、发票报销单”等地道中文概念往往水土不服，而 ZH-CLIP（ViT-L/14，400M）专门在海量中文图文数据上训练，对本土日常事物、中文成语意境与商业视觉场景理解精准。显存开销极小，X5 上单图仅 10ms、32 图批量仅 84ms，是本地中文相册语义搜索的绝配。",
+          "en": "Trained specifically on large-scale Chinese image–text pairs, ZH-CLIP (ViT-L/14, 768-D) understands Chinese cultural concepts, everyday objects, and idiomatic descriptions far better than English-only CLIP—encoding 32 images in just ~84ms on X5."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "家庭与个人相册“用大白话搜照片”",
+              "en": "Natural-Language Personal Photo Album Search"
+            },
+            "detail": {
+              "zh": "直接搜“去年冬天穿红羽绒服吃火锅”、“身份证复印件”或“猫趴在键盘上”，瞬间从数万张照片里捞出目标。",
+              "en": "Find specific photos across tens of thousands of pictures by typing everyday Chinese descriptions."
+            }
+          },
+          {
+            "title": {
+              "zh": "设计师与电商中文视觉素材库以图搜图",
+              "en": "E-Commerce & Design Asset Visual Search"
+            },
+            "detail": {
+              "zh": "用中文风格词或上传一张参考样图，毫秒级匹配本地素材盘里色调构图相近的参考图。",
+              "en": "Search local product and design libraries by Chinese aesthetic keywords or reference images."
+            }
+          },
+          {
+            "title": {
+              "zh": "零样本图片自动分类归档",
+              "en": "Zero-Shot Photo Auto-Categorization"
+            },
+            "detail": {
+              "zh": "无需重新训练模型，只需写好几个中文类别标签（如“风景、美食、聊天截图、票据”），即可把杂乱相册自动分文件夹整理。",
+              "en": "Automatically sort messy photo folders into custom Chinese categories like receipts, food, screenshots, and travel."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/zh-clip-3J4BW3Bh.webp",
@@ -10667,6 +14015,48 @@
         "orin": "BF16",
         "zh": "BF16",
         "en": "BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "把“文字、图片、音频、视频”四种模态全部映射进同一语义空间的百语种全模态向量检索模型",
+          "en": "Compact 300M 4-modal embedding model mapping text (100+ languages), images, audio, and video into a unified 128–768D search space."
+        },
+        "overview": {
+          "zh": "EmbeddingGemma 2（300M）支持罕见的“文、图、音、视”四模态大一统向量化，并覆盖 100 多种语言、支持 128～768 维弹性截断（Matryoshka 向量）。仅需几毫秒到几十毫秒，就能把文档、照片、录音、视频片段统统变成可跨界互相搜索的语义向量，显存占用极低。",
+          "en": "EmbeddingGemma 2 (300M) projects text across 100+ languages, images, audio clips, and video segments into a single shared vector space (flexible 128–768 dimensions) in milliseconds—enabling true cross-modal semantic search on minimal hardware."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "一句话同时跨界搜出本地相关的文档、照片、录音和视频",
+              "en": "Unified Search Across Docs, Photos, Audio & Video"
+            },
+            "detail": {
+              "zh": "输入“海边日落伴随海浪声”，不仅能搜出对应笔记和照片，还能直接搜出匹配的音频与视频素材！",
+              "en": "Type a single natural-language query to retrieve matching documents, photos, sound effects, and video clips together."
+            }
+          },
+          {
+            "title": {
+              "zh": "影视后期与自媒体本地全媒体素材库管理",
+              "en": "Semantic B-Roll & Sound Effect Library Search"
+            },
+            "detail": {
+              "zh": "无需手工给成千上万条视频 B-roll 和音效文件起名打标签，直接按画面内容或声音描述秒搜。",
+              "en": "Find raw video footage and audio samples by describing the scene or sound without manual file tagging."
+            }
+          },
+          {
+            "title": {
+              "zh": "百语种跨语言知识库检索",
+              "en": "100+ Language Cross-Lingual Retrieval"
+            },
+            "detail": {
+              "zh": "用中文提问也能直接命中英文、日文、德文等外语参考资料或多媒体附件。",
+              "en": "Query in Chinese and retrieve semantically relevant documents or media across over 100 languages."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -10813,6 +14203,48 @@
         "zh": "BF16",
         "en": "BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "面向高清图像、16 帧动态视频片段与多语种文本的 1B 高精度跨模态 1024 维向量检索模型",
+          "en": "1B cross-modal retrieval model producing unified 1024-D embeddings across images, 16-frame video clips, and multilingual text."
+        },
+        "overview": {
+          "zh": "Clipstral（1B 参数）专注于更高表征精度的“图 + 16 帧连续视频动作 + 多语言文本”统一 1024 维向量检索，显存仅占约 4 GiB。相比小尺寸图文向量模型，1B 参数规模与 16 帧视频联合采样让它不仅能看懂静态画面，更能精准区分视频里的连续动作过程（如“打开门”还是“关上门”）。",
+          "en": "Clipstral (1B, ~4 GiB memory) generates rich 1024-dimensional embeddings unifying images, 16-frame temporal video clips, and multilingual text. Its 1B capacity and multi-frame sampling capture both fine visual details and temporal motion actions."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "用自然语言精准检索视频中的特定动作镜头",
+              "en": "Action-Aware Video Clip Retrieval"
+            },
+            "detail": {
+              "zh": "在长视频切片库或家庭录像中直接搜索“小狗跳起来接飞盘”等包含连续动作的视频片段。",
+              "en": "Search video archives for temporal actions like 'a dog jumping to catch a frisbee' across 16-frame clips."
+            }
+          },
+          {
+            "title": {
+              "zh": "以图搜图、以文搜图与相似视频去重",
+              "en": "Text-to-Image & Visual Similarity Search"
+            },
+            "detail": {
+              "zh": "上传一张参考图快速找出相册或素材库里构图、色调或主体相似的照片与视频。",
+              "en": "Find visually or semantically similar photos and video shots using either text descriptions or a reference image."
+            }
+          },
+          {
+            "title": {
+              "zh": "多模态 RAG 知识库图文视频联合召回",
+              "en": "Multimodal RAG Context Retrieval"
+            },
+            "detail": {
+              "zh": "在回答问题时同步召回最相关的产品说明书文字与配套演示视频帧。",
+              "en": "Retrieve relevant instructional video segments and diagrams alongside text passages for multimodal RAG."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/clipstral-DKRctGkB.webp",
@@ -10951,6 +14383,48 @@
         "zh": "FP16",
         "en": "FP16"
       },
+      "intro": {
+        "summary": {
+          "zh": "让本地 RAG 知识库回答准确率显著跃升的“检索结果精排器”，4 毫秒把真正最相关的段落排到第一名",
+          "en": "High-precision multilingual cross-encoder reranker (~4.25ms for 8 docs on X5) that dramatically boosts RAG answer accuracy."
+        },
+        "overview": {
+          "zh": "在知识库问答中，仅靠向量初步搜索找出的前 10 段资料往往混杂着“字面相似但并未真正回答问题”的干扰项，容易误导大模型答偏。BGE-Reranker-v2-M3（560M）负责把用户问题与这几段候选资料逐一放在一起做深度交叉比对打分（8 篇文档在 X5 上仅需 4.25 毫秒！），把真正含有答案的核心段落精准推到榜首。",
+          "en": "Vector search alone often returns passages that sound topically similar without actually answering the question. BGE-Reranker-v2-M3 cross-attends the query against candidate chunks (~4.25ms for 8 docs on X5) to push truly relevant evidence to the top before feeding your LLM."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "显著降低 RAG 知识库“答非所问”与幻觉",
+              "en": "Precision Filtering for RAG Pipelines"
+            },
+            "detail": {
+              "zh": "与 BGE-M3 或 Qwen3-Embedding 搭配组成标准两阶段检索，剔除噪音段落，同时节省喂给大模型的上下文 Token。",
+              "en": "Eliminate noisy search hits so your LLM receives only the highest-relevance context chunks."
+            }
+          },
+          {
+            "title": {
+              "zh": "传统全文关键词搜索（ES / SQLite FTS）的智能语义重排",
+              "en": "AI Reranking Over Keyword Search Engines"
+            },
+            "detail": {
+              "zh": "给传统关键词搜出来的几十条结果加上一层 AI 语义重排序，立刻拥有智能搜索引擎体验。",
+              "en": "Upgrade legacy keyword or full-text search results with semantic relevance ordering in milliseconds."
+            }
+          },
+          {
+            "title": {
+              "zh": "FAQ 问答库精准意图匹配",
+              "en": "High-Confidence FAQ Answer Matching"
+            },
+            "detail": {
+              "zh": "对比用户提问与标准 FAQ 条目的真实语义匹配得分，超过阈值直接返回标准官方解答。",
+              "en": "Score incoming customer questions against curated FAQ pairs to serve verified answers confidently."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/bge-reranker-v2-m3-Dgp8JZmC.webp",
@@ -11085,6 +14559,48 @@
         "orin": "FP16",
         "zh": "FP16",
         "en": "FP16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "毫秒级高精度人脸检测、五官关键点定位与人脸特征比对（认人聚类）经典套件",
+          "en": "InsightFace buffalo_l face detection, landmark alignment, and 512-D identity embedding suite running at up to 223 req/s."
+        },
+        "overview": {
+          "zh": "buffalo_l（基于知名开源人脸算法 InsightFace，仅 34M）是一套成熟高效的人脸识别与分析引擎：单张照片在 X5 上仅需 8.8 毫秒（8 并发每秒可处理 223 张照片！），即可一次性完成画面内多张人脸的位置框选、关键点对齐以及高区分度的人脸身份特征向量提取，用于判断两张照片是不是同一个人。",
+          "en": "Powered by InsightFace's proven buffalo_l pipeline (34M), this service detects multiple faces, aligns facial landmarks, and extracts identity embeddings in ~8.8ms per image on X5 (up to 223 req/s)—ready for photo clustering and identity verification."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "家庭与团队本地相册“按人物面孔自动分相册”",
+              "en": "Private Photo Album People Clustering"
+            },
+            "detail": {
+              "zh": "在数据 100% 不上云的前提下，把数万张家庭合影、活动照片按家人和朋友面孔自动归类聚合。",
+              "en": "Group tens of thousands of family and event photos by person completely offline with zero cloud privacy risk."
+            }
+          },
+          {
+            "title": {
+              "zh": "门禁考勤与智能迎宾人脸核验开发",
+              "en": "On-Premise Access Control & Attendance"
+            },
+            "detail": {
+              "zh": "对接本地摄像头实现毫秒级刷脸身份比对与访客识别。",
+              "en": "Build low-latency local camera face verification for smart offices, labs, or home automation."
+            }
+          },
+          {
+            "title": {
+              "zh": "视频与人像工作流中的主人物自动追踪裁剪",
+              "en": "Automated Subject Finding in Video & Event Shoots"
+            },
+            "detail": {
+              "zh": "在长视频或合照中快速锁定指定主角出现的所有镜头与画面坐标。",
+              "en": "Locate every shot or video frame where a specific person appears across large media shoots."
+            }
+          }
+        ]
       },
       "badge": "",
       "imageFit": "cover",
@@ -11227,6 +14743,48 @@
         "zh": "FP16 / INT8 W8A16 / BF16",
         "en": "FP16 / INT8 W8A16 / BF16"
       },
+      "intro": {
+        "summary": {
+          "zh": "60 毫秒快速看图生成一句话自然英文描述的轻量图像字幕（Image Captioning）模型",
+          "en": "Lightweight 470M image captioning model generating concise natural-language scene descriptions in ~27–60ms per image."
+        },
+        "overview": {
+          "zh": "BLIP 图片描述（470M）是一款专门用来“看一眼图片，用简练的一句话概括图里有什么”的超轻量视觉模型。相比动辄几十 GB 的大型多模态对话模型，它体积小巧、速度极快（X5 上 4 图批量平均每张仅需约 27 毫秒），非常适合对成千上万张本地无标题图片做大批量自动生成说明文字和检索摘要。",
+          "en": "BLIP Image Captioning Large (470M) is a compact, purpose-built caption generator that summarizes what is in an image in a single concise sentence—averaging ~27ms per image in 4-image batches on X5 with a fraction of the footprint of a full VLM."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "数万张无命名本地照片与素材批量生成描述元数据",
+              "en": "Bulk Alt-Text & Metadata for Photo Libraries"
+            },
+            "detail": {
+              "zh": "为 `IMG_0001.jpg` 这类毫无文件名线索的海量图库自动补齐画面内容描述，方便全文搜索。",
+              "en": "Generate searchable descriptive captions for thousands of `IMG_0001.jpg` files in minutes."
+            }
+          },
+          {
+            "title": {
+              "zh": "网站无障碍图片 `alt` 属性自动补全与视障读屏辅助",
+              "en": "Automated Web Accessibility Alt-Text"
+            },
+            "detail": {
+              "zh": "自动为网页文章、文档中的插图生成无障碍替代文本说明。",
+              "en": "Populate descriptive `alt` tags for blog images and documents automatically."
+            }
+          },
+          {
+            "title": {
+              "zh": "AI 生图训练数据集（LoRA 底图）快速自动打标",
+              "en": "LoRA & Diffusion Dataset Auto-Captioning"
+            },
+            "detail": {
+              "zh": "在训练自定义风格或角色 LoRA 模型前，快速为整批训练图片生成基础自然语言提示词标签。",
+              "en": "Bootstrap natural-language training captions across image datasets before fine-tuning LoRAs."
+            }
+          }
+        ]
+      },
       "badge": "",
       "imageFit": "cover",
       "image": "./covers/blip-BRv1WJXe.webp",
@@ -11254,6 +14812,436 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-21 11:14:13",
+      "appVersion": "2.3.529",
+      "prevAppVersion": "2.3.529",
+      "totalVisible": 84,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP2",
+          "titleEn": "DeepSeek V4.1 Flash 1214 Uncensored TP2",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1017 未审查版",
+          "titleEn": "DeepSeek V4.1 Flash 1017 Uncensored",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP4",
+          "titleEn": "DeepSeek V4.1 Flash 1214 Uncensored TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1017 未审查版 TP4",
+          "titleEn": "DeepSeek V4.1 Flash 1017 Uncensored TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Hy4 Flash",
+          "titleEn": "Hy4 Flash",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 Flash",
+          "titleEn": "GLM 5.3 Flash",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 Flash TP4",
+          "titleEn": "GLM 5.3 Flash TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 Full",
+          "titleEn": "GLM 5.3 Full",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "GLM 5.3 TP4",
+          "titleEn": "GLM 5.3 TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Kimi K3.1 Pro TP4",
+          "titleEn": "Kimi K3.1 Pro TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Amazon Ergo TP4",
+          "titleEn": "Amazon Ergo TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Mistral 5 Nano 未审查版",
+          "titleEn": "Mistral 5 Nano Uncensored",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Inkling 2 Mini 未审查版",
+          "titleEn": "Inkling 2 Mini Uncensored",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 4 35B A3B",
+          "titleEn": "Qwen 4 35B A3B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 4 35B A3B TP2",
+          "titleEn": "Qwen 4 35B A3B TP2",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen3-30B-A3B-Instruct-2507-FP8",
+          "titleEn": "Qwen3-30B-A3B-Instruct-2507-FP8",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.8 27B 未审查版 DSpine",
+          "titleEn": "Qwen 3.8 27B Uncensored DSpine",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.8 Flash Next",
+          "titleEn": "Qwen 3.8 Flash Next",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.8 Flash Next 未审查版",
+          "titleEn": "Qwen 3.8 Flash Next Uncensored",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.5 9B 未审查版",
+          "titleEn": "Qwen 3.5 9B Uncensored",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Dust Research v1 9B",
+          "titleEn": "Dust Research v1 9B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 3.5 4B",
+          "titleEn": "Qwen 3.5 4B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen3-VL",
+          "titleEn": "Qwen3-VL",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Flint",
+          "titleEn": "Flint",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "LingSante 3.1 Air VL",
+          "titleEn": "LingSante 3.1 Air VL",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Gemma 4 31B IT Heretic",
+          "titleEn": "Gemma 4 31B IT Heretic",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Nemotron 3.5 Bolt E4B",
+          "titleEn": "Nemotron 3.5 Bolt E4B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "MiniCPM5-2B",
+          "titleEn": "MiniCPM5-2B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "MiniMax H3 Duo",
+          "titleEn": "MiniMax H3 Duo",
+          "categoryZh": "视频生成"
+        },
+        {
+          "title": "MiniMax H3",
+          "titleEn": "MiniMax H3",
+          "categoryZh": "视频生成"
+        },
+        {
+          "title": "MiniMax H3 Sol",
+          "titleEn": "MiniMax H3 Sol",
+          "categoryZh": "视频生成"
+        },
+        {
+          "title": "Pika H3 Flex Turbo",
+          "titleEn": "Pika H3 Flex Turbo",
+          "categoryZh": "视频生成"
+        },
+        {
+          "title": "ComfyUI 2",
+          "titleEn": "ComfyUI 2",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Ideogram 4.6 Dev",
+          "titleEn": "Ideogram 4.6 Dev",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "MiniMax-H3-Image",
+          "titleEn": "MiniMax-H3-Image",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "BEN3",
+          "titleEn": "BEN3",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Kandinsky ImageSR 2.0",
+          "titleEn": "Kandinsky ImageSR 2.0",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Nemotron-Labs-Image-30B-A3B",
+          "titleEn": "Nemotron-Labs-Image-30B-A3B",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Qwen Image 2.1 Turbo",
+          "titleEn": "Qwen Image 2.1 Turbo",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Qwen Image 2.1 Heretic",
+          "titleEn": "Qwen Image 2.1 Heretic",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "ERNIE Unlimited SVG",
+          "titleEn": "ERNIE Unlimited SVG",
+          "categoryZh": "图像生成"
+        },
+        {
+          "title": "Firefox Translations 机器翻译",
+          "titleEn": "Firefox Translations Neural MT",
+          "categoryZh": "语言翻译"
+        },
+        {
+          "title": "Confucius4-T3PO",
+          "titleEn": "Confucius4-T3PO",
+          "categoryZh": "语言翻译"
+        },
+        {
+          "title": "Hy-MT3 翻译",
+          "titleEn": "Hy-MT3 Translation",
+          "categoryZh": "语言翻译"
+        },
+        {
+          "title": "Index Translate 翻译",
+          "titleEn": "Index Translate",
+          "categoryZh": "语言翻译"
+        },
+        {
+          "title": "Hy-SimulMT 语音翻译",
+          "titleEn": "Hy-SimulMT Speech Translation",
+          "categoryZh": "语音翻译"
+        },
+        {
+          "title": "SenseVoiceSmall Q4_K",
+          "titleEn": "SenseVoiceSmall Q4_K",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Nemotron 3.5 Transcribe",
+          "titleEn": "Nemotron 3.5 Transcribe",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Qwen3-ASR",
+          "titleEn": "Qwen3-ASR",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Whisper Large V3 Turbo",
+          "titleEn": "Whisper Large V3 Turbo",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Cohere Transcribe 2",
+          "titleEn": "Cohere Transcribe 2",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Confucius4-R2T2",
+          "titleEn": "Confucius4-R2T2",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Fun-ASR-Nano-2512",
+          "titleEn": "Fun-ASR-Nano-2512",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Paraformer-zh",
+          "titleEn": "Paraformer-zh",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Wav2Vec2-XLSR-53 IPA",
+          "titleEn": "Wav2Vec2-XLSR-53 IPA",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Qwen3 ForcedAligner",
+          "titleEn": "Qwen3 ForcedAligner",
+          "categoryZh": "语音对齐"
+        },
+        {
+          "title": "Demucs",
+          "titleEn": "Demucs",
+          "categoryZh": "人声分离"
+        },
+        {
+          "title": "Pyannote Segmentation 3.0",
+          "titleEn": "Pyannote Segmentation 3.0",
+          "categoryZh": "说话人分离"
+        },
+        {
+          "title": "CAM++",
+          "titleEn": "CAM++",
+          "categoryZh": "说话人分离"
+        },
+        {
+          "title": "Nemotron 3 Diarization",
+          "titleEn": "Nemotron 3 Diarization",
+          "categoryZh": "说话人分离"
+        },
+        {
+          "title": "Fun-CosyVoice3-0.5B",
+          "titleEn": "Fun-CosyVoice3-0.5B",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Kokoro-82M v1.1-zh",
+          "titleEn": "Kokoro-82M v1.1-zh",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "AuK",
+          "titleEn": "AuK",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "IndexTTS 2.5",
+          "titleEn": "IndexTTS 2.5",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Qwen3-TTS 0.6B",
+          "titleEn": "Qwen3-TTS 0.6B",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Sophon-Realtime 32B",
+          "titleEn": "Sophon-Realtime 32B",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "Sophon-Realtime 4B Flash",
+          "titleEn": "Sophon-Realtime 4B Flash",
+          "categoryZh": "语音合成"
+        },
+        {
+          "title": "ACE-Step 1.5 XL-Turbo",
+          "titleEn": "ACE-Step 1.5 XL-Turbo",
+          "categoryZh": "音乐生成"
+        },
+        {
+          "title": "ACE Music V1 Flash",
+          "titleEn": "ACE Music V1 Flash",
+          "categoryZh": "音乐生成"
+        },
+        {
+          "title": "PP-DocLayoutV3",
+          "titleEn": "PP-DocLayoutV3",
+          "categoryZh": "版面分析"
+        },
+        {
+          "title": "MinerU2.5",
+          "titleEn": "MinerU2.5",
+          "categoryZh": "文字识别"
+        },
+        {
+          "title": "Unlimited-OCR-2",
+          "titleEn": "Unlimited-OCR-2",
+          "categoryZh": "文字识别"
+        },
+        {
+          "title": "PaddleOCR-VL 1.8",
+          "titleEn": "PaddleOCR-VL 1.8",
+          "categoryZh": "文字识别"
+        },
+        {
+          "title": "PP-OCRv6",
+          "titleEn": "PP-OCRv6",
+          "categoryZh": "文字识别"
+        },
+        {
+          "title": "YOLO26",
+          "titleEn": "YOLO26",
+          "categoryZh": "计算机视觉"
+        },
+        {
+          "title": "Decision 3.0",
+          "titleEn": "Decision 3.0",
+          "categoryZh": "多模态决策"
+        },
+        {
+          "title": "Qwen3-Embedding",
+          "titleEn": "Qwen3-Embedding",
+          "categoryZh": "文本向量"
+        },
+        {
+          "title": "BGE-M3 稠密向量",
+          "titleEn": "BGE-M3 Dense Embeddings",
+          "categoryZh": "文本向量"
+        },
+        {
+          "title": "ZH-CLIP 中文图文向量",
+          "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
+          "categoryZh": "图文向量"
+        },
+        {
+          "title": "EmbeddingGemma 2",
+          "titleEn": "EmbeddingGemma 2",
+          "categoryZh": "多模态向量"
+        },
+        {
+          "title": "Clipstral",
+          "titleEn": "Clipstral",
+          "categoryZh": "多模态向量"
+        },
+        {
+          "title": "BGE-Reranker-v2-M3 重排",
+          "titleEn": "BGE-Reranker-v2-M3 Reranking",
+          "categoryZh": "检索重排"
+        },
+        {
+          "title": "buffalo_l 人脸识别",
+          "titleEn": "buffalo_l Face Recognition",
+          "categoryZh": "人脸识别"
+        },
+        {
+          "title": "BLIP 图片描述",
+          "titleEn": "BLIP Image Captioning",
+          "categoryZh": "图片描述"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-21 03:01:01",
       "appVersion": "2.3.529",
@@ -12808,21 +16796,6 @@
       "prevAppVersion": "2.3.456",
       "totalVisible": 69,
       "added": [],
-      "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-03 14:06:01",
-      "appVersion": "2.3.456",
-      "prevAppVersion": "2.3.455",
-      "totalVisible": 69,
-      "added": [
-        {
-          "title": "LingSante 3.1 Air VL",
-          "titleEn": "LingSante 3.1 Air VL",
-          "categoryZh": "大语言模型"
-        }
-      ],
       "updated": [],
       "removed": []
     }
