@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.533",
-  "appUpdatedAt": "2026-12-21 20:58:31",
-  "syncedAt": "2026-12-21 20:59:10",
-  "syncedTs": 1797857950,
+  "appVersion": "2.3.536",
+  "appUpdatedAt": "2026-12-22 03:00:27",
+  "syncedAt": "2026-12-22 03:01:08",
+  "syncedTs": 1797879668,
   "stats": {
     "visibleCount": 83,
     "totalCount": 83,
@@ -351,7 +351,7 @@
                 "zh": "单流",
                 "en": "Single"
               },
-              "value": "236.1 TPS"
+              "value": "181.8 TPS"
             },
             {
               "key": "conc8",
@@ -359,7 +359,7 @@
                 "zh": "8并发",
                 "en": "8-Way"
               },
-              "value": "544.4 TPS"
+              "value": "517.3 TPS"
             },
             {
               "key": "prefill",
@@ -367,7 +367,7 @@
                 "zh": "Prefill",
                 "en": "Prefill"
               },
-              "value": "14.6K TPS"
+              "value": "11.5K TPS"
             },
             {
               "key": "ttft",
@@ -375,13 +375,13 @@
                 "zh": "TTFT",
                 "en": "TTFT"
               },
-              "value": "17.7 ms"
+              "value": "18.5 ms"
             }
           ],
           "quant": "FP8 + MXFP4",
           "context": "1M",
-          "decodeTps": 236.1,
-          "ttftMs": 17.7
+          "decodeTps": 181.8,
+          "ttftMs": 18.5
         }
       },
       "parameterSize": "552B-A16B",
@@ -412,8 +412,8 @@
           "en": "Uncensored"
         }
       ],
-      "description": "X5：单流 236.1 TPS · 8并发 544.4 TPS · Prefill 14.6K TPS · TTFT 17.7 ms · 1M 上下文 · FP8 + MXFP4",
-      "descriptionEn": "X5: Single 236.1 TPS · 8-Way 544.4 TPS · Prefill 14.6K TPS · TTFT 17.7 ms · 1M context · FP8 + MXFP4",
+      "description": "X5：单流 181.8 TPS · 8并发 517.3 TPS · Prefill 11.5K TPS · TTFT 18.5 ms · 1M 上下文 · FP8 + MXFP4",
+      "descriptionEn": "X5: Single 181.8 TPS · 8-Way 517.3 TPS · Prefill 11.5K TPS · TTFT 18.5 ms · 1M context · FP8 + MXFP4",
       "precision": {
         "thor": "FP8 + MXFP4",
         "orin": "",
@@ -426,8 +426,8 @@
           "en": "Ultra-fast quad-X5 flagship multimodal LLM with sub-20ms TTFT, vision/video, and agentic tool calling."
         },
         "overview": {
-          "zh": "DeepSeek V4.1 Flash（1214 版）的四机并联巅峰性能版本。通过 4 台 X5 算力舱协同工作，单人对话生成速度高达 236 字/秒，多人并发总吞吐超过 540～840 字/秒，几乎实现“秒回”体验；完整支持图片与视频理解、100 万上下文、未审查输出和精准工具调用，是重度 AI Agent 自动化与多人团队共用的顶配主力模型。",
-          "en": "The peak-performance quad-X5 edition of DeepSeek V4.1 Flash (1214). Linking four X5 pods unlocks ~236 tokens/s single-stream speed and 540–840+ tokens/s concurrent throughput with instant ~18ms response, full image/video understanding, 1M context, uncensored generation, and rock-solid agent tool calling."
+          "zh": "DeepSeek V4.1 Flash（1214 版）的四机并联满精度零裁剪旗舰版本。通过 4 台 X5 算力舱协同工作，在全 40 层 6/6 激活专家满精度下，单人对话生成速度最高达 181.8 字/秒（四场景均速 146.8 字/秒），多人 8 并发总吞吐达 283.6～517.3 字/秒，首字延迟低至 18.5ms；完整支持图片与视频理解、100 万上下文、未审查输出和超长深度思考工具调用，是重度 AI Agent 自动化与多人团队共用的顶配主力模型。",
+          "en": "The full-precision zero-pruning quad-X5 flagship edition of DeepSeek V4.1 Flash (1214). Linking four X5 pods with all 6/6 routed experts active across 40 layers delivers up to 181.8 tokens/s single-stream speed (146.8 tokens/s 4-task average) and 283.6–517.3 tokens/s 8-way concurrent throughput with ~18.5ms warm response, full image/video understanding, 1M context, uncensored generation, and rock-solid long-context agent tool calling."
         },
         "scenarios": [
           {
@@ -456,7 +456,7 @@
               "en": "High-Throughput Structured Data Pipelines"
             },
             "detail": {
-              "zh": "以最高逾 800 TPS 的并发 JSON 输出能力，快速清洗、标注与结构化海量业务数据。",
+              "zh": "以最高逾 517 TPS 的并发 JSON 输出能力，快速清洗、标注与结构化海量业务数据。",
               "en": "Clean, label, and extract structured JSON across large datasets at hundreds of tokens per second."
             }
           },
@@ -466,8 +466,8 @@
               "en": "Instant Massive-Document Reading"
             },
             "detail": {
-              "zh": "每秒预读上万 Token，数十万字的技术文档或法务卷宗在数秒内即可开始回答。",
-              "en": "Prefill over 12K–14K tokens/s so hundred-thousand-word dossiers and codebases can be queried in seconds."
+              "zh": "每秒预读约 9.2K～11.5K Token，数十万字的技术文档或法务卷宗在数秒内即可开始回答。",
+              "en": "Prefill 9.2K–11.5K tokens/s so hundred-thousand-word dossiers and codebases can be queried in seconds."
             }
           }
         ]
@@ -1476,7 +1476,7 @@
         }
       ],
       "firstSeenAt": "2026-12-15 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-604adfc9",
@@ -14740,6 +14740,21 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-22 03:01:01",
+      "appVersion": "2.3.536",
+      "prevAppVersion": "2.3.533",
+      "totalVisible": 83,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP4",
+          "titleEn": "DeepSeek V4.1 Flash 1214 Uncensored TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-21 20:59:01",
       "appVersion": "2.3.533",
       "prevAppVersion": "2.3.529",
@@ -16736,21 +16751,6 @@
       "prevAppVersion": "2.3.460",
       "totalVisible": 70,
       "added": [],
-      "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-03 22:33:01",
-      "appVersion": "2.3.460",
-      "prevAppVersion": "2.3.458",
-      "totalVisible": 70,
-      "added": [
-        {
-          "title": "BEN3",
-          "titleEn": "BEN3",
-          "categoryZh": "图像生成"
-        }
-      ],
       "updated": [],
       "removed": []
     }
