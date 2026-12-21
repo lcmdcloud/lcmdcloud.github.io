@@ -1493,6 +1493,22 @@
     .detail-intro img {max-width:36%;width:168px;border-radius:10px;}
     .detail-cat {font-weight:650;font-size:15px;margin-bottom:7px;}
     .detail-intro .model-tags {font-size:13px;}
+    .model-card-intro-btn {
+      width:24px; height:24px; padding:0; border:1px solid var(--blue-line); border-radius:50%;
+      background:var(--blue-soft); color:var(--blue); font:800 14px/22px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      cursor:pointer; flex:0 0 auto; transition:background .16s ease,color .16s ease,transform .16s ease;
+    }
+    .model-card-intro-btn:hover,.model-card-intro-btn:focus-visible { background:var(--blue); color:#fff; outline:none; transform:translateY(-1px); }
+    .card-actions { display:flex; align-items:center; gap:8px; margin-left:auto; }
+    .model-intro-summary { margin:0; padding:12px 14px; border:1px solid var(--blue-line); border-left:3px solid var(--blue); border-radius:10px; background:var(--blue-soft); color:var(--ink); font-size:14px; line-height:1.6; font-weight:650; }
+    .model-intro-section { display:flex; flex-direction:column; gap:8px; }
+    .model-intro-section-title { margin:0; color:var(--ink); font-size:14px; font-weight:800; }
+    .model-intro-overview { margin:0; color:var(--ink-2); font-size:13.5px; line-height:1.7; white-space:pre-line; }
+    .model-intro-scenarios { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:0; padding:0; list-style:none; }
+    .model-intro-scenario-item { min-width:0; padding:11px 12px; border:1px solid var(--line); border-radius:9px; background:var(--surface-2); }
+    .model-intro-scenario-title { display:block; margin-bottom:4px; color:var(--ink); font-size:13px; line-height:1.4; }
+    .model-intro-scenario-detail { margin:0; color:var(--ink-2); font-size:12.5px; line-height:1.6; }
+    @media(max-width:640px) { .model-intro-scenarios { grid-template-columns:1fr; } .model-intro-summary { font-size:13.5px; } }
     .modal-head h3 {overflow-wrap:anywhere;}
     .modal-head button {flex:none;}
     .modal-body,.dd-panel {overscroll-behavior:contain;}
@@ -1920,6 +1936,10 @@
           perNode: '/台',
           newBadge: 'NEW',
           detailBtn: '规格详情 →',
+          introBtn: '模型介绍',
+          introSummary: '模型摘要',
+          introOverview: '详细介绍',
+          introScenarios: '应用场景',
           specColModel: '模型与分类',
           specColHw: '硬件与资源需求',
           specColPerf: '实测表现与能力说明',
@@ -2006,6 +2026,10 @@
           perNode: '/node',
           newBadge: 'NEW',
           detailBtn: 'Specs →',
+          introBtn: 'Model overview',
+          introSummary: 'Summary',
+          introOverview: 'Overview',
+          introScenarios: 'Use cases',
           specColModel: 'Model & Category',
           specColHw: 'Hardware & Footprint',
           specColPerf: 'Measured Performance & Capabilities',
@@ -2157,7 +2181,10 @@
             ${m.isNew ? '<span class="badge new">NEW</span>' : ''}
           </div>
           ${row ? metrics(row) + specs(m,key) : '<div class="facts">' + esc(modelDesc(m)) + '</div>'}
-          <div class="card-end"><div class="model-tags"><span>${esc(modelCatLabel(m))}</span>${tags}</div><span class="detail-arrow" aria-hidden="true">→</span></div>`;
+          <div class="card-end"><div class="model-tags"><span>${esc(modelCatLabel(m))}</span>${tags}</div><div class="card-actions">
+            ${m.intro ? `<button type="button" class="model-card-intro-btn" data-intro="${esc(m.id)}" title="${esc(t().introBtn)}" aria-label="${esc(t().introBtn)}">!</button>` : ''}
+            <span class="detail-arrow" aria-hidden="true">→</span>
+          </div></div>`;
       }
       function renderCardsView(groups) {
         return groups.map(({cat, items}) => `
@@ -2538,6 +2565,21 @@
             <h4>${platformName(m,k)} <span>${k === 'x5' ? 'AGX Thor' : 'AGX Orin'}</span></h4>
             ${metrics(m.benchmarks[k])}${specs(m,k)}
           </section>`).join('');
+        const intro = m.intro;
+        const introHtml = intro ? `
+          <p class="model-intro-summary">${esc(local(intro.summary))}</p>
+          <section class="model-intro-section">
+            <h4 class="model-intro-section-title">${esc(t().introOverview)}</h4>
+            <p class="model-intro-overview">${esc(local(intro.overview))}</p>
+          </section>
+          <section class="model-intro-section">
+            <h4 class="model-intro-section-title">${esc(t().introScenarios)}</h4>
+            <ul class="model-intro-scenarios">${intro.scenarios.map(s => `
+              <li class="model-intro-scenario-item">
+                <strong class="model-intro-scenario-title">${esc(local(s.title))}</strong>
+                <p class="model-intro-scenario-detail">${esc(local(s.detail))}</p>
+              </li>`).join('')}</ul>
+          </section>` : '';
         $('#detail-body').innerHTML = `
           <div class="detail-intro">
             <img src="${esc(m.image)}" alt="" />
@@ -2546,6 +2588,7 @@
               <div class="model-tags">${(m.capabilities || []).map(c=>'<span>'+esc(local(c))+'</span>').join('')}</div>
             </div>
           </div>
+          ${introHtml}
           ${panels ? '<div class="compare-grid">' + panels + '</div>' : '<p>' + esc(modelDesc(m)) + '</p>'}
         `;
         $('#detail-body').scrollTop = 0;
@@ -2596,6 +2639,11 @@
       function bindDetailClicks() {
         $$('#content [data-mid]').forEach((el) => {
           el.addEventListener('click', event => {
+            const introButton = event.target.closest('[data-intro]');
+            if (introButton) {
+              event.stopPropagation();
+              return openDetailModal(introButton.dataset.intro);
+            }
             const tab = event.target.closest('[data-platform]');
             if (!tab) return openDetailModal(el.dataset.mid);
             const model = state.data.models.find(m=>m.id===el.dataset.mid);
