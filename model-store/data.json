@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.539",
-  "appUpdatedAt": "2026-12-22 11:32:52",
-  "syncedAt": "2026-12-22 11:33:09",
-  "syncedTs": 1797910389,
+  "appVersion": "2.3.541",
+  "appUpdatedAt": "2026-12-22 14:35:15",
+  "syncedAt": "2026-12-22 14:36:09",
+  "syncedTs": 1797921369,
   "stats": {
     "visibleCount": 83,
     "totalCount": 83,
@@ -14740,6 +14740,15 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-22 14:36:01",
+      "appVersion": "2.3.541",
+      "prevAppVersion": "2.3.539",
+      "totalVisible": 83,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "ts": "2026-12-22 11:33:01",
       "appVersion": "2.3.539",
       "prevAppVersion": "2.3.536",
@@ -16737,32 +16746,6 @@
       "totalVisible": 71,
       "added": [],
       "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-05 09:13:01",
-      "appVersion": "2.3.463",
-      "prevAppVersion": "2.3.461",
-      "totalVisible": 71,
-      "added": [
-        {
-          "title": "Qwen 4 35B A3B",
-          "titleEn": "Qwen 4 35B A3B",
-          "categoryZh": "大语言模型"
-        }
-      ],
-      "updated": [
-        {
-          "title": "LingSante 3.1 Air VL",
-          "titleEn": "LingSante 3.1 Air VL",
-          "categoryZh": "大语言模型"
-        },
-        {
-          "title": "Gemma 4 31B IT Heretic",
-          "titleEn": "Gemma 4 31B IT Heretic",
-          "categoryZh": "大语言模型"
-        }
-      ],
       "removed": []
     }
   ]
