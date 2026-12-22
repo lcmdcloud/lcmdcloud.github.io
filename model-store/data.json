@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.536",
-  "appUpdatedAt": "2026-12-22 03:00:27",
-  "syncedAt": "2026-12-22 10:51:14",
-  "syncedTs": 1797907874,
+  "appVersion": "2.3.539",
+  "appUpdatedAt": "2026-12-22 11:32:52",
+  "syncedAt": "2026-12-22 11:33:09",
+  "syncedTs": 1797910389,
   "stats": {
     "visibleCount": 83,
     "totalCount": 83,
@@ -189,7 +189,7 @@
                 "zh": "单流",
                 "en": "Single"
               },
-              "value": "96.2 TPS"
+              "value": "118.9 TPS"
             },
             {
               "key": "conc8",
@@ -197,7 +197,7 @@
                 "zh": "8并发",
                 "en": "8-Way"
               },
-              "value": "113.5 TPS"
+              "value": "136.8 TPS"
             },
             {
               "key": "prefill",
@@ -205,7 +205,7 @@
                 "zh": "Prefill",
                 "en": "Prefill"
               },
-              "value": "3676 TPS"
+              "value": "4314 TPS"
             },
             {
               "key": "ttft",
@@ -213,13 +213,13 @@
                 "zh": "TTFT",
                 "en": "TTFT"
               },
-              "value": "28.6 ms"
+              "value": "28.3 ms"
             }
           ],
           "quant": "VQ3B + FP8 + MXFP4",
           "context": "1M",
-          "decodeTps": 96.2,
-          "ttftMs": 28.6
+          "decodeTps": 118.9,
+          "ttftMs": 28.3
         }
       },
       "parameterSize": "552B-A16B",
@@ -250,8 +250,8 @@
           "en": "Uncensored"
         }
       ],
-      "description": "X5：单流 96.2 TPS · 8并发 113.5 TPS · Prefill 3676 TPS · TTFT 28.6 ms · 1M 上下文 · VQ3B + FP8 + MXFP4",
-      "descriptionEn": "X5: Single 96.2 TPS · 8-Way 113.5 TPS · Prefill 3676 TPS · TTFT 28.6 ms · 1M context · VQ3B + FP8 + MXFP4",
+      "description": "X5：单流 118.9 TPS · 8并发 136.8 TPS · Prefill 4314 TPS · TTFT 28.3 ms · 1M 上下文 · VQ3B + FP8 + MXFP4",
+      "descriptionEn": "X5: Single 118.9 TPS · 8-Way 136.8 TPS · Prefill 4314 TPS · TTFT 28.3 ms · 1M context · VQ3B + FP8 + MXFP4",
       "precision": {
         "thor": "VQ3B + FP8 + MXFP4",
         "orin": "",
@@ -264,8 +264,8 @@
           "en": "Flagship all-round LLM with 1M context, image/video understanding, and tool calling for dual X5 pods."
         },
         "overview": {
-          "zh": "DeepSeek V4.1 Flash（1214 最新版）是面向复杂编程、深度推理与多模态交互的旗舰大模型，去除了额外的拒答限制。它支持最高 100 万 Token 上下文，能一次性读完大型代码仓库或整套长篇资料，同时原生支持看图、看视频和精准的 Agent 工具调用；TP2 版本专为两台 X5 算力舱并联打造，在双机配置下即可获得最高 96.2 字/秒（单流均值 81.8 字/秒）的流畅响应。",
-          "en": "DeepSeek V4.1 Flash (1214 release) is an uncensored flagship model built for complex coding, deep reasoning, and multimodal interaction. Supporting up to a 1M-token context window alongside native image/video understanding and reliable agent tool calling, this TP2 edition runs across two linked X5 pods at up to 96.2 tokens/s (81.8 tokens/s single-stream average)."
+          "zh": "DeepSeek V4.1 Flash（1214 最新版）是面向复杂编程、深度推理与多模态交互的旗舰大模型，去除了额外的拒答限制。它支持最高 100 万 Token 上下文，能一次性读完大型代码仓库或整套长篇资料，同时原生支持看图、看视频和精准的 Agent 工具调用；TP2 版本专为两台 X5 算力舱并联打造，在双机配置下即可获得最高 118.9 字/秒（单流均值 90.5 字/秒）的流畅响应。",
+          "en": "DeepSeek V4.1 Flash (1214 release) is an uncensored flagship model built for complex coding, deep reasoning, and multimodal interaction. Supporting up to a 1M-token context window alongside native image/video understanding and reliable agent tool calling, this TP2 edition runs across two linked X5 pods at up to 118.9 tokens/s (90.5 tokens/s single-stream average)."
         },
         "scenarios": [
           {
@@ -1213,7 +1213,7 @@
                 "zh": "单流",
                 "en": "Single"
               },
-              "value": "32.6 TPS"
+              "value": "38.2 TPS"
             },
             {
               "key": "conc8",
@@ -1221,7 +1221,7 @@
                 "zh": "8并发",
                 "en": "8-Way"
               },
-              "value": "107.7 TPS"
+              "value": "111.5 TPS"
             },
             {
               "key": "prefill",
@@ -1229,7 +1229,7 @@
                 "zh": "Prefill",
                 "en": "Prefill"
               },
-              "value": "601 TPS"
+              "value": "625 TPS"
             },
             {
               "key": "ttft",
@@ -1242,7 +1242,7 @@
           ],
           "quant": "1.21bpw + NVFP4",
           "context": "1M",
-          "decodeTps": 32.6,
+          "decodeTps": 38.2,
           "ttftMs": 6.6
         }
       },
@@ -1269,8 +1269,8 @@
           "en": "1M+ Context"
         }
       ],
-      "description": "X5：单流 32.6 TPS · 8并发 107.7 TPS · Prefill 601 TPS · TTFT 6.6 ms · 1M 上下文 · 1.21bpw + NVFP4",
-      "descriptionEn": "X5: Single 32.6 TPS · 8-Way 107.7 TPS · Prefill 601 TPS · TTFT 6.6 ms · 1M context · 1.21bpw + NVFP4",
+      "description": "X5：单流 38.2 TPS · 8并发 111.5 TPS · Prefill 625 TPS · TTFT 6.6 ms · 1M 上下文 · 1.21bpw + NVFP4",
+      "descriptionEn": "X5: Single 38.2 TPS · 8-Way 111.5 TPS · Prefill 625 TPS · TTFT 6.6 ms · 1M context · 1.21bpw + NVFP4",
       "precision": {
         "thor": "1.21bpw + NVFP4",
         "orin": "",
@@ -14740,6 +14740,26 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-22 11:33:01",
+      "appVersion": "2.3.539",
+      "prevAppVersion": "2.3.536",
+      "totalVisible": 83,
+      "added": [],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP2",
+          "titleEn": "DeepSeek V4.1 Flash 1214 Uncensored TP2",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Kimi K3.1 Pro TP4",
+          "titleEn": "Kimi K3.1 Pro TP4",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-22 03:01:01",
       "appVersion": "2.3.536",
       "prevAppVersion": "2.3.533",
@@ -16743,15 +16763,6 @@
           "categoryZh": "大语言模型"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-04 00:23:01",
-      "appVersion": "2.3.461",
-      "prevAppVersion": "2.3.460",
-      "totalVisible": 70,
-      "added": [],
-      "updated": [],
       "removed": []
     }
   ]
