@@ -3,16 +3,16 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.541",
-  "appUpdatedAt": "2026-12-22 14:35:15",
-  "syncedAt": "2026-12-22 15:29:08",
-  "syncedTs": 1797924548,
+  "appVersion": "2.3.555",
+  "appUpdatedAt": "2026-12-24 03:00:10",
+  "syncedAt": "2026-12-24 10:33:17",
+  "syncedTs": 1798079597,
   "stats": {
-    "visibleCount": 83,
-    "totalCount": 83,
-    "categoryCount": 21,
-    "thorCount": 83,
-    "orinCount": 69,
+    "visibleCount": 85,
+    "totalCount": 85,
+    "categoryCount": 22,
+    "thorCount": 85,
+    "orinCount": 71,
     "multiNodeCount": 11
   },
   "categories": [
@@ -21,7 +21,7 @@
       "zh": "大语言模型",
       "en": "Large Language Models",
       "shortEn": "LLM",
-      "visibleCount": 27
+      "visibleCount": 28
     },
     {
       "key": "video",
@@ -36,6 +36,13 @@
       "en": "Image Generation",
       "shortEn": "Image",
       "visibleCount": 9
+    },
+    {
+      "key": "3d",
+      "zh": "3D 生成",
+      "en": "3D Generation",
+      "shortEn": "3D Generation",
+      "visibleCount": 1
     },
     {
       "key": "translation",
@@ -351,7 +358,7 @@
                 "zh": "单流",
                 "en": "Single"
               },
-              "value": "181.8 TPS"
+              "value": "182.1 TPS"
             },
             {
               "key": "conc8",
@@ -359,7 +366,7 @@
                 "zh": "8并发",
                 "en": "8-Way"
               },
-              "value": "517.3 TPS"
+              "value": "533.4 TPS"
             },
             {
               "key": "prefill",
@@ -375,13 +382,13 @@
                 "zh": "TTFT",
                 "en": "TTFT"
               },
-              "value": "18.5 ms"
+              "value": "17.8 ms"
             }
           ],
           "quant": "FP8 + MXFP4",
           "context": "1M",
-          "decodeTps": 181.8,
-          "ttftMs": 18.5
+          "decodeTps": 182.1,
+          "ttftMs": 17.8
         }
       },
       "parameterSize": "552B-A16B",
@@ -412,8 +419,8 @@
           "en": "Uncensored"
         }
       ],
-      "description": "X5：单流 181.8 TPS · 8并发 517.3 TPS · Prefill 11.5K TPS · TTFT 18.5 ms · 1M 上下文 · FP8 + MXFP4",
-      "descriptionEn": "X5: Single 181.8 TPS · 8-Way 517.3 TPS · Prefill 11.5K TPS · TTFT 18.5 ms · 1M context · FP8 + MXFP4",
+      "description": "X5：单流 182.1 TPS · 8并发 533.4 TPS · Prefill 11.5K TPS · TTFT 17.8 ms · 1M 上下文 · FP8 + MXFP4",
+      "descriptionEn": "X5: Single 182.1 TPS · 8-Way 533.4 TPS · Prefill 11.5K TPS · TTFT 17.8 ms · 1M context · FP8 + MXFP4",
       "precision": {
         "thor": "FP8 + MXFP4",
         "orin": "",
@@ -426,8 +433,8 @@
           "en": "Ultra-fast quad-X5 flagship multimodal LLM with sub-20ms TTFT, vision/video, and agentic tool calling."
         },
         "overview": {
-          "zh": "DeepSeek V4.1 Flash（1214 版）的四机并联满精度零裁剪旗舰版本。通过 4 台 X5 算力舱协同工作，在全 40 层 6/6 激活专家满精度下，单人对话生成速度最高达 181.8 字/秒（四场景均速 146.8 字/秒），多人 8 并发总吞吐达 283.6～517.3 字/秒，首字延迟低至 18.5ms；完整支持图片与视频理解、100 万上下文、未审查输出和超长深度思考工具调用，是重度 AI Agent 自动化与多人团队共用的顶配主力模型。",
-          "en": "The full-precision zero-pruning quad-X5 flagship edition of DeepSeek V4.1 Flash (1214). Linking four X5 pods with all 6/6 routed experts active across 40 layers delivers up to 181.8 tokens/s single-stream speed (146.8 tokens/s 4-task average) and 283.6–517.3 tokens/s 8-way concurrent throughput with ~18.5ms warm response, full image/video understanding, 1M context, uncensored generation, and rock-solid long-context agent tool calling."
+          "zh": "DeepSeek V4.1 Flash（1214 版）的四机并联满精度零裁剪旗舰版本。通过 4 台 X5 算力舱协同工作，在全 40 层 6/6 激活专家满精度下，单人对话生成速度最高达 182.1 字/秒（四场景均速 147.4 字/秒），多人 8 并发总吞吐最高达 533.4 字/秒（混合 255.4 字/秒），首字延迟低至 17.8ms；完整支持图片与视频理解、100 万上下文、未审查输出和超长深度思考工具调用，是重度 AI Agent 自动化与多人团队共用的顶配主力模型。",
+          "en": "The full-precision zero-pruning quad-X5 flagship edition of DeepSeek V4.1 Flash (1214). Linking four X5 pods with all 6/6 routed experts active across 40 layers delivers up to 182.1 tokens/s single-stream speed (147.4 tokens/s 4-task average) and up to 533.4 tokens/s 8-way concurrent throughput (255.4 tokens/s mixed) with ~17.8ms warm response, full image/video understanding, 1M context, uncensored generation, and rock-solid long-context agent tool calling."
         },
         "scenarios": [
           {
@@ -2038,8 +2045,221 @@
       "isNew": false
     },
     {
-      "id": "m-de555b14",
+      "id": "m-5c5d24dc",
       "order": 13,
+      "title": "Muse Glimmer 1.5",
+      "titleEn": "Muse Glimmer 1.5",
+      "category": "llm",
+      "categoryZh": "大语言模型",
+      "categoryEn": "Large Language Models",
+      "categoryShortEn": "LLM",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "112.6 TPS"
+            },
+            {
+              "key": "conc8",
+              "label": {
+                "zh": "8并发",
+                "en": "8-Way"
+              },
+              "value": "171.1 TPS"
+            },
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "5585 TPS"
+            },
+            {
+              "key": "ttft",
+              "label": {
+                "zh": "TTFT",
+                "en": "TTFT"
+              },
+              "value": "95 ms"
+            }
+          ],
+          "quant": "NVFP4 + DFlash2",
+          "context": "1M",
+          "decodeTps": 112.6,
+          "ttftMs": 95
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "20.1 TPS"
+            },
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "238 TPS"
+            },
+            {
+              "key": "maxSpec",
+              "label": {
+                "zh": "最高规格",
+                "en": "Max Spec"
+              },
+              "value": "512K"
+            },
+            {
+              "key": "modality",
+              "label": {
+                "zh": "支持模态",
+                "en": "Modality"
+              },
+              "value": {
+                "zh": "图文多模态",
+                "en": "Vision + Text"
+              }
+            }
+          ],
+          "quant": "INT4-Q4_K + DFlash2",
+          "context": "512K",
+          "decodeTps": 20.1
+        }
+      },
+      "parameterSize": "30B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        },
+        {
+          "id": "thinking",
+          "zh": "思维链",
+          "en": "Reasoning"
+        },
+        {
+          "id": "tools",
+          "zh": "工具调用",
+          "en": "Tool Calling"
+        },
+        {
+          "id": "ctx1m",
+          "zh": "1M+ 上下文",
+          "en": "1M+ Context"
+        },
+        {
+          "id": "uncensored",
+          "zh": "未审查",
+          "en": "Uncensored"
+        }
+      ],
+      "description": "X5：单流 112.6 TPS · 8并发 171.1 TPS · Prefill 5585 TPS · TTFT 95 ms · 1M 上下文 · NVFP4 + DFlash2\nX3：单流 20.1 TPS · Prefill 238 TPS · 最高规格 512K · 支持模态 图文多模态 · 512K 上下文 · INT4-Q4_K + DFlash2",
+      "descriptionEn": "X5: Single 112.6 TPS · 8-Way 171.1 TPS · Prefill 5585 TPS · TTFT 95 ms · 1M context · NVFP4 + DFlash2\nX3: Single 20.1 TPS · Prefill 238 TPS · Max Spec 512K · Modality Vision + Text · 512K context · INT4-Q4_K + DFlash2",
+      "precision": {
+        "thor": "NVFP4 + DFlash2",
+        "orin": "INT4-Q4_K + DFlash2",
+        "zh": "NVFP4 + DFlash2 / INT4-Q4_K + DFlash2",
+        "en": "NVFP4 + DFlash2 / INT4-Q4_K + DFlash2"
+      },
+      "intro": {
+        "summary": {
+          "zh": "原生支持 1M 上下文、50 层视觉与硬件视频理解、思维链和工具调用的 30B 全能多模态大模型（默认未审查版，部署时可切换标准原版）",
+          "en": "30B dense multimodal LLM with native 1M context, 50L vision & hardware video, reasoning, and tool calling (default uncensored, switchable to stock standard)."
+        },
+        "overview": {
+          "zh": "Muse Glimmer 1.5（Meta 30B 稠密 52 层混合架构：39 层 SWA-2048 滑动窗口 + 13 层全局 NoPE 注意力 + 50 层视觉编码器）兼顾长上下文记忆、多模态图文视频理解、深度思维链与结构化 Agent 工具调用。在 X5（AGX Thor）上采用自研零 Python C++20/CUDA 原生推理引擎（NVFP4 + 单位缩放 NVFP4 KV + DFlash-2 投机解码 + 在线 SAM + B=48 DDTree + 硬件 NVDEC 视频解码），单流最高 112.6 TPS（Agent SAM 最高 244.0 TPS）、8 并发 171.1 TPS，并支持 1M 上下文多 Agent 并发调度与双 X5 TP=2 扩展；在 X3（AGX Orin 64GB JP6/JP7）上采用 INT4-Q4_K + DFlash-2，支持最高 512K 上下文。单一轻量安装包默认启用未审查变体，部署时可一键切换官方标准原版且无需重复下载基础权重。",
+          "en": "Muse Glimmer 1.5 (Meta 30B dense 52-layer hybrid backbone: 39 SWA-2048 sliding-window + 13 Global NoPE layers + 50-layer ViT) combines long-context recall, image/video understanding, chain-of-thought reasoning, and structured agent tool calling. On X5 (AGX Thor), a zero-Python native C++20/CUDA engine (NVFP4 + Unit-Scale NVFP4 KV + DFlash-2 + Online SAM + B=48 DDTree + hardware NVDEC video) delivers 112.6 TPS single-stream (up to 244.0 TPS on Agent SAM), 171.1 TPS at 8-way concurrency, 1M-context multi-agent scheduling, and optional dual-X5 TP=2 scaling. On X3 (AGX Orin 64GB JP6/JP7), INT4-Q4_K + DFlash-2 scales up to 512K context. Defaults to the uncensored variant with one-click deploy-time switching to stock standard weights and zero weight duplication."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "1M 超长上下文与多 Agent 并发协作",
+              "en": "1M-Context & Multi-Agent Concurrency"
+            },
+            "detail": {
+              "zh": "支持单请求百万 Token 研读与多路 Agent 并发会话（兼容 OpenAI / Anthropic / Pi Agent），长任务与短对话互不阻塞。",
+              "en": "Handle 1M-token repositories alongside concurrent multi-agent sessions (OpenAI, Anthropic, and Pi Agent) without starving short requests."
+            }
+          },
+          {
+            "title": {
+              "zh": "50 层高清视觉与硬件视频理解",
+              "en": "50-Layer Vision & Hardware Video"
+            },
+            "detail": {
+              "zh": "内置 50 层 ViT 视觉编码器，X5 额外支持 NVDEC 硬件 H.264/HEVC 视频解码，适用于界面排错、图表解析与视频摘要。",
+              "en": "Built-in 50-layer ViT plus X5 hardware NVDEC H.264/HEVC video decoding power UI debugging, chart analysis, and video summarization."
+            }
+          },
+          {
+            "title": {
+              "zh": "深度思维链、ATEM 工具调用与结构化输出",
+              "en": "Reasoning, Tool Calling & Structured Output"
+            },
+            "detail": {
+              "zh": "自动分离思考过程、正文回复与多轮工具调用，支持 xgrammar 严格 JSON Schema 约束输出与 logprobs。",
+              "en": "Cleanly separates reasoning, assistant replies, and multi-turn ATEM tool calls with xgrammar JSON Schema enforcement and logprobs."
+            }
+          },
+          {
+            "title": {
+              "zh": "未审查 / 标准原版一键切换与双平台覆盖",
+              "en": "Uncensored / Standard Switch across X5 & X3"
+            },
+            "detail": {
+              "zh": "单包同时覆盖 X5 与 X3（JP6/JP7），默认未审查权重减少误拒答，也可在部署时一键切换 Meta 官方标准原版。",
+              "en": "One thin package covers X5 and X3 (JP6/JP7), defaulting to uncensored weights with a one-click deploy-time toggle back to Meta stock weights."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/muse-glimmer-1-5-D4RvR-hn.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 29,
+          "diskGiB": 18.5558,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 24.7,
+          "diskGiB": 18.3216,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-24 10:33:08",
+      "isNew": true
+    },
+    {
+      "id": "m-de555b14",
+      "order": 14,
       "title": "Qwen 4 35B A3B",
       "titleEn": "Qwen 4 35B A3B",
       "category": "llm",
@@ -2173,12 +2393,12 @@
       },
       "intro": {
         "summary": {
-          "zh": "通义千问新一代高速主力模型，单机支持 1M 超长上下文与 12 并发，兼顾极速响应、图片与硬件视频理解、深度思考和工具调用",
-          "en": "Next-gen Qwen 4 single-pod workhorse with 1M context and 12-way concurrency, combining ultra-fast generation, image/video understanding, reasoning, and tool calling."
+          "zh": "通义千问新一代高速主力模型，单机支持 1M 超长上下文与 12 并发，默认未审查版并支持部署时一键切换标准原版，兼顾极速响应、图片与硬件视频理解、深度思考和工具调用",
+          "en": "Next-gen Qwen 4 single-pod workhorse with 1M context and 12-way concurrency, defaulting to uncensored mode with one-click deploy-time switching to the official standard variant, combining ultra-fast generation, image/video understanding, reasoning, and tool calling."
         },
         "overview": {
-          "zh": "Qwen 4 35B A3B 采用先进的混合专家架构（总参数 35B、每次仅激活 3B），既有 30B 级大模型的聪明度，又有小模型般的飞快速度（X5 单流高达 201 TPS、12 并发高达 540 TPS，X3 单流达 60 TPS、12 并发 126 TPS）。它原生支持 1M 超长上下文、看图片、读视频、思维链推理、结构化输出与工具调用，在单台 X5 或 X3 上都是综合体验最均衡的首选日常主力模型之一。",
-          "en": "Qwen 4 35B A3B uses a sparse MoE design (35B total, 3B active) to deliver 30B-class intelligence at small-model speeds (up to 201 TPS single-stream and 540 TPS 12-way on X5; 60 TPS single-stream and 126 TPS 12-way on X3). With native 1M context, image and hardware-accelerated video understanding, chain-of-thought reasoning, structured output, and tool calling, it is one of the best all-around single-pod models."
+          "zh": "Qwen 4 35B A3B 采用先进的混合专家架构（总参数 35B、每次仅激活 3B），既有 30B 级大模型的聪明度，又有小模型般的飞快速度（X5 单流高达 201 TPS、12 并发高达 540 TPS，X3 单流达 60 TPS、12 并发 126 TPS）。它原生支持 1M 超长上下文（默认 128K / 4 并发，部署时可按需调至 1M / 12 并发）、看图片、读视频、思维链推理、结构化输出与工具调用，并默认提供未审查版、支持部署时一键切换标准原版，在单台 X5 或 X3 上都是综合体验最均衡的首选日常主力模型之一。",
+          "en": "Qwen 4 35B A3B uses a sparse MoE design (35B total, 3B active) to deliver 30B-class intelligence at small-model speeds (up to 201 TPS single-stream and 540 TPS 12-way on X5; 60 TPS single-stream and 126 TPS 12-way on X3). With native 1M context (defaulting to 128K / 4-way and scalable to 1M / 12-way at deploy time), image and hardware-accelerated video understanding, chain-of-thought reasoning, structured output, tool calling, and default uncensored mode with one-click deploy-time switching back to the official standard variant, it is one of the best all-around single-pod models."
         },
         "scenarios": [
           {
@@ -2240,7 +2460,7 @@
     },
     {
       "id": "m-db58a9e1",
-      "order": 14,
+      "order": 15,
       "title": "Qwen 4 35B A3B TP2",
       "titleEn": "Qwen 4 35B A3B TP2",
       "category": "llm",
@@ -2319,6 +2539,11 @@
           "id": "ctx1m",
           "zh": "1M+ 上下文",
           "en": "1M+ Context"
+        },
+        {
+          "id": "uncensored",
+          "zh": "未审查",
+          "en": "Uncensored"
         }
       ],
       "description": "X5：单流 109.6 TPS · 8并发 325.2 TPS · Prefill 5954 TPS · TTFT 159 ms · 3M 上下文 · 满血 BF16 零量化",
@@ -2331,12 +2556,12 @@
       },
       "intro": {
         "summary": {
-          "zh": "零量化满血精度 + 300 万超长上下文的 Qwen 4 旗舰版（双 X5 协同）",
-          "en": "Zero-quantization full-BF16 Qwen 4 with an extraordinary 3M-token context window on dual X5 pods."
+          "zh": "双 X5 协同的 Qwen 4 旗舰版，支持部署时按需选择满血 BF16（3M）、满血 BF16 未审查版（3M）或 NVFP4 未审查版（最高 4M 上下文）",
+          "en": "Dual-X5 flagship Qwen 4 with deploy-time selectable full-precision BF16 (3M), BF16 Uncensored (3M), or NVFP4 Uncensored (up to 4M context)."
         },
         "overview": {
-          "zh": "这是 Qwen 4 35B A3B 的“100% 原始满血 BF16 精度”双机版本。相比单机量化版，它完全消除了量化带来的细微精度折损，并将最大上下文一举扩展到惊人的 300 万 Token（约数百万汉字），适合对输出细腻度要求极高、或需要一次性装入超大规模语料库的双 X5 用户。",
-          "en": "The 100% lossless full-precision BF16 edition of Qwen 4 35B A3B running across two X5 pods. It eliminates quantization loss entirely while expanding the context window to a massive 3M tokens—ideal when you need maximum nuance or multi-million-token corpus ingestion."
+          "zh": "这是 Qwen 4 35B A3B 的双 X5 旗舰版本，支持部署时按需在三种形态间自由选择：100% 零量化满血 BF16 原版（最高 3M 上下文）、满血 BF16 未审查版（全精度零量化 + 轻量补丁，最高 3M 上下文），以及高速低显存的 NVFP4 未审查版（最高 4M 超长上下文并支持硬件视频加速）。无论是追求零精度折损的数理推理，还是需要一次性装入超大规模语料库的双 X5 用户都能一步到位。",
+          "en": "The dual-X5 flagship edition of Qwen 4 35B A3B lets you choose among three variants at deploy time: 100% unquantized full-precision BF16 (up to 3M context), full-precision BF16 Uncensored (lossless weights plus lightweight patch, up to 3M context), or high-throughput NVFP4 Uncensored (up to 4M context with hardware video acceleration)—ideal for maximum nuance or multi-million-token corpus ingestion."
         },
         "scenarios": [
           {
@@ -2390,7 +2615,7 @@
     },
     {
       "id": "m-215120f9",
-      "order": 15,
+      "order": 16,
       "title": "Qwen3-30B-A3B-Instruct-2507-FP8",
       "titleEn": "Qwen3-30B-A3B-Instruct-2507-FP8",
       "category": "llm",
@@ -2574,7 +2799,7 @@
     },
     {
       "id": "m-f15b5a79",
-      "order": 16,
+      "order": 17,
       "title": "Qwen 3.8 27B 未审查版 DSpine",
       "titleEn": "Qwen 3.8 27B Uncensored DSpine",
       "category": "llm",
@@ -2755,7 +2980,7 @@
     },
     {
       "id": "m-3167b03a",
-      "order": 17,
+      "order": 18,
       "title": "Qwen 3.8 Flash Next",
       "titleEn": "Qwen 3.8 Flash Next",
       "category": "llm",
@@ -2936,7 +3161,7 @@
     },
     {
       "id": "m-3e412fb5",
-      "order": 18,
+      "order": 19,
       "title": "Qwen 3.8 Flash Next 未审查版",
       "titleEn": "Qwen 3.8 Flash Next Uncensored",
       "category": "llm",
@@ -3068,7 +3293,7 @@
     },
     {
       "id": "m-7349ccb7",
-      "order": 19,
+      "order": 20,
       "title": "Qwen 3.5 9B 未审查版",
       "titleEn": "Qwen 3.5 9B Uncensored",
       "category": "llm",
@@ -3264,7 +3489,7 @@
     },
     {
       "id": "m-663b5922",
-      "order": 20,
+      "order": 21,
       "title": "Dust Research v1 9B",
       "titleEn": "Dust Research v1 9B",
       "category": "llm",
@@ -3440,11 +3665,11 @@
         }
       ],
       "firstSeenAt": "2026-12-17 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-e9cf2067",
-      "order": 21,
+      "order": 22,
       "title": "Qwen 3.5 4B",
       "titleEn": "Qwen 3.5 4B",
       "category": "llm",
@@ -3628,7 +3853,7 @@
     },
     {
       "id": "m-962aeea6",
-      "order": 22,
+      "order": 23,
       "title": "Qwen3-VL",
       "titleEn": "Qwen3-VL",
       "category": "llm",
@@ -3808,7 +4033,7 @@
     },
     {
       "id": "m-71d58086",
-      "order": 23,
+      "order": 24,
       "title": "Flint",
       "titleEn": "Flint",
       "category": "llm",
@@ -3983,7 +4208,7 @@
     },
     {
       "id": "m-198f049f",
-      "order": 24,
+      "order": 25,
       "title": "LingSante 3.1 Air VL",
       "titleEn": "LingSante 3.1 Air VL",
       "category": "llm",
@@ -4171,7 +4396,7 @@
     },
     {
       "id": "m-b6643866",
-      "order": 25,
+      "order": 26,
       "title": "Gemma 4 31B IT Heretic",
       "titleEn": "Gemma 4 31B IT Heretic",
       "category": "llm",
@@ -4367,7 +4592,7 @@
     },
     {
       "id": "m-6a78f49d",
-      "order": 26,
+      "order": 27,
       "title": "Nemotron 3.5 Bolt E4B",
       "titleEn": "Nemotron 3.5 Bolt E4B",
       "category": "llm",
@@ -4553,7 +4778,7 @@
     },
     {
       "id": "m-da2872f8",
-      "order": 27,
+      "order": 28,
       "title": "MiniCPM5-2B",
       "titleEn": "MiniCPM5-2B",
       "category": "llm",
@@ -4731,7 +4956,7 @@
     },
     {
       "id": "m-c5499b25",
-      "order": 28,
+      "order": 29,
       "title": "MiniMax H3 Duo",
       "titleEn": "MiniMax H3 Duo",
       "category": "video",
@@ -4860,7 +5085,7 @@
     },
     {
       "id": "m-5fb6cf06",
-      "order": 29,
+      "order": 30,
       "title": "MiniMax H3",
       "titleEn": "MiniMax H3",
       "category": "video",
@@ -5041,7 +5266,7 @@
     },
     {
       "id": "m-9ae28a8b",
-      "order": 30,
+      "order": 31,
       "title": "MiniMax H3 Sol",
       "titleEn": "MiniMax H3 Sol",
       "category": "video",
@@ -5164,7 +5389,7 @@
     },
     {
       "id": "m-36e90f66",
-      "order": 31,
+      "order": 32,
       "title": "Pika H3 Flex Turbo",
       "titleEn": "Pika H3 Flex Turbo",
       "category": "video",
@@ -5345,7 +5570,7 @@
     },
     {
       "id": "m-97014364",
-      "order": 32,
+      "order": 33,
       "title": "ComfyUI 2",
       "titleEn": "ComfyUI 2",
       "category": "image",
@@ -5533,7 +5758,7 @@
     },
     {
       "id": "m-0836fc97",
-      "order": 33,
+      "order": 34,
       "title": "Ideogram 4.6 Dev",
       "titleEn": "Ideogram 4.6 Dev",
       "category": "image",
@@ -5714,7 +5939,7 @@
     },
     {
       "id": "m-2d7b0ec4",
-      "order": 34,
+      "order": 35,
       "title": "MiniMax-H3-Image",
       "titleEn": "MiniMax-H3-Image",
       "category": "image",
@@ -5898,7 +6123,7 @@
     },
     {
       "id": "m-131bc0c0",
-      "order": 35,
+      "order": 36,
       "title": "BEN3",
       "titleEn": "BEN3",
       "category": "image",
@@ -6076,7 +6301,7 @@
     },
     {
       "id": "m-40873021",
-      "order": 36,
+      "order": 37,
       "title": "Kandinsky ImageSR 2.0",
       "titleEn": "Kandinsky ImageSR 2.0",
       "category": "image",
@@ -6257,7 +6482,7 @@
     },
     {
       "id": "m-500a2f00",
-      "order": 37,
+      "order": 38,
       "title": "Nemotron-Labs-Image-30B-A3B",
       "titleEn": "Nemotron-Labs-Image-30B-A3B",
       "category": "image",
@@ -6428,7 +6653,7 @@
     },
     {
       "id": "m-8a5de8a1",
-      "order": 38,
+      "order": 39,
       "title": "Qwen Image 2.1 Turbo",
       "titleEn": "Qwen Image 2.1 Turbo",
       "category": "image",
@@ -6609,7 +6834,7 @@
     },
     {
       "id": "m-2435fce1",
-      "order": 39,
+      "order": 40,
       "title": "Qwen Image 2.1 Heretic",
       "titleEn": "Qwen Image 2.1 Heretic",
       "category": "image",
@@ -6790,7 +7015,7 @@
     },
     {
       "id": "m-97b09777",
-      "order": 40,
+      "order": 41,
       "title": "ERNIE Unlimited SVG",
       "titleEn": "ERNIE Unlimited SVG",
       "category": "image",
@@ -6970,8 +7195,210 @@
       "isNew": false
     },
     {
+      "id": "m-49c81f81",
+      "order": 42,
+      "title": "Apple FLiTo 3D",
+      "titleEn": "Apple FLiTo 3D",
+      "category": "3d",
+      "categoryZh": "3D 生成",
+      "categoryEn": "3D Generation",
+      "categoryShortEn": "3D Generation",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "e2e",
+              "label": {
+                "zh": "端到端",
+                "en": "End-to-End"
+              },
+              "value": "2.06 s"
+            },
+            {
+              "key": "genTime",
+              "label": {
+                "zh": "生成耗时",
+                "en": "Latency"
+              },
+              "value": {
+                "zh": "SDF 1.39 s",
+                "en": "SDF 1.39 s"
+              }
+            },
+            {
+              "key": "hdGen",
+              "label": {
+                "zh": "大图/长片",
+                "en": "HD / Long"
+              },
+              "value": {
+                "zh": "PBR 43.7 s",
+                "en": "PBR 43.7 s"
+              }
+            },
+            {
+              "key": "matting",
+              "label": {
+                "zh": "1080p 抠图",
+                "en": "1080p Matting"
+              },
+              "value": "229 ms"
+            }
+          ],
+          "quant": "BF16"
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "e2e",
+              "label": {
+                "zh": "端到端",
+                "en": "End-to-End"
+              },
+              "value": "3.70 s"
+            },
+            {
+              "key": "genTime",
+              "label": {
+                "zh": "生成耗时",
+                "en": "Latency"
+              },
+              "value": {
+                "zh": "SDF 2.89 s",
+                "en": "SDF 2.89 s"
+              }
+            },
+            {
+              "key": "hdGen",
+              "label": {
+                "zh": "大图/长片",
+                "en": "HD / Long"
+              },
+              "value": {
+                "zh": "PBR 75.8 s",
+                "en": "PBR 75.8 s"
+              }
+            },
+            {
+              "key": "matting",
+              "label": {
+                "zh": "1080p 抠图",
+                "en": "1080p Matting"
+              },
+              "value": "290 ms"
+            }
+          ],
+          "quant": "BF16"
+        }
+      },
+      "parameterSize": "2.7B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        },
+        {
+          "id": "creativeEdit",
+          "zh": "编辑 / 克隆",
+          "en": "Edit & Clone"
+        }
+      ],
+      "description": "X5：端到端 2.06 s · 生成耗时 SDF 1.39 s · 大图/长片 PBR 43.7 s · 1080p 抠图 229 ms · BF16\nX3：端到端 3.70 s · 生成耗时 SDF 2.89 s · 大图/长片 PBR 75.8 s · 1080p 抠图 290 ms · BF16",
+      "descriptionEn": "X5: End-to-End 2.06 s · Latency SDF 1.39 s · HD / Long PBR 43.7 s · 1080p Matting 229 ms · BF16\nX3: End-to-End 3.70 s · Latency SDF 2.89 s · HD / Long PBR 75.8 s · 1080p Matting 290 ms · BF16",
+      "precision": {
+        "thor": "BF16",
+        "orin": "BF16",
+        "zh": "BF16",
+        "en": "BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "单张图片极速生成 3D 高斯（SPZ/PLY）、SDF 彩色网格与 PBR 材质网格，内置高精度前景抠图与浏览器 3D 工作台",
+          "en": "Fast single-image 3D generator producing 3D Gaussian Splats (SPZ/PLY), colored SDF meshes, and PBR GLB assets with built-in background removal and WebGL2 studio."
+        },
+        "overview": {
+          "zh": "Apple FLiTo 3D 基于一步前向扩散（1-Step IMF）架构，由自研纯 C++20/CUDA 原生推理引擎驱动，全程采用零量化 BF16 无损精度。仅需上传一张物体照片，即可在 X5 上约 2 秒完成高密度 3D 高斯点云生成，并按需在 1.4 秒内解码彩色 SDF 网格（GLB）或导出高细节 PBR 材质网格（GLB），同时集成 TensorRT RMBG-2.0 前景抠图与支持多算力舱切换的离线 3D 预览工作台。",
+          "en": "Apple FLiTo 3D is a one-step single-image-to-3D generation model powered by a zero-Python C++20/CUDA native engine running at lossless BF16 precision. From a single object photo, it generates dense 3D Gaussian Splats in ~2 seconds on X5, decodes vertex-colored SDF GLB meshes in ~1.4 seconds, and exports high-detail PBR textured GLB meshes, complete with TensorRT RMBG-2.0 background removal and an offline multi-pod WebGL2 studio."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "电商商品与手办 3D 展示资产制作",
+              "en": "E-Commerce & Collectible 3D Showcase"
+            },
+            "detail": {
+              "zh": "只需一张产品实拍图，自动抠除背景并在数秒内生成可 360° 旋转预览的 SPZ 3D 高斯与 GLB 模型，直接嵌入网页或 AR 展厅。",
+              "en": "Turn a single product photo into an automatically matted, 360-degree interactive SPZ splat and GLB asset ready for web and AR viewers."
+            }
+          },
+          {
+            "title": {
+              "zh": "游戏与数字孪生快速白模/PBR 原型生成",
+              "en": "Game & Digital Twin Asset Prototyping"
+            },
+            "detail": {
+              "zh": "利用毫秒级 SDF 彩色网格快速验证体块比例，再按需解码带基础色、金属度与粗糙度的 PBR GLB 网格导入 Blender 或 Unity。",
+              "en": "Validate proportions quickly with colored SDF meshes, then decode full PBR GLB meshes with albedo, metallic, and roughness channels for Blender or Unity."
+            }
+          },
+          {
+            "title": {
+              "zh": "工业设计与 3D 打印前期创意可视化",
+              "en": "Industrial Design & 3D Concept Visualization"
+            },
+            "detail": {
+              "zh": "将概念草图渲染图或实物参考照快速立体化，辅助多角度造型评审并导出标准三角网格进行二次精修。",
+              "en": "Convert concept renders or reference photos into full 3D geometry for multi-angle design review and downstream mesh refinement."
+            }
+          },
+          {
+            "title": {
+              "zh": "本地隐私化 3D 资产批量生产与多舱协同",
+              "en": "Private Offline 3D Production Across Pods"
+            },
+            "detail": {
+              "zh": "全部模型与渲染在本地算力舱离线完成，无需上传云端；支持同时部署至多台 X5 / X3 并在工作台一键切换调用。",
+              "en": "Run every pipeline locally on your compute pods with zero cloud uploads, switching seamlessly between multiple X5 and X3 deployments inside the studio."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/flito-Z8F9hj8v.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 14.5,
+          "diskGiB": 9.73,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 14,
+          "diskGiB": 10.41,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-24 10:33:08",
+      "isNew": true
+    },
+    {
       "id": "m-f5f634ea",
-      "order": 41,
+      "order": 43,
       "title": "Firefox Translations 机器翻译",
       "titleEn": "Firefox Translations Neural MT",
       "category": "translation",
@@ -7154,7 +7581,7 @@
     },
     {
       "id": "m-db2e8f17",
-      "order": 42,
+      "order": 44,
       "title": "Confucius4-T3PO",
       "titleEn": "Confucius4-T3PO",
       "category": "translation",
@@ -7335,7 +7762,7 @@
     },
     {
       "id": "m-8b3eb687",
-      "order": 43,
+      "order": 45,
       "title": "Hy-MT3 翻译",
       "titleEn": "Hy-MT3 Translation",
       "category": "translation",
@@ -7508,7 +7935,7 @@
     },
     {
       "id": "m-602eccf0",
-      "order": 44,
+      "order": 46,
       "title": "Index Translate 翻译",
       "titleEn": "Index Translate",
       "category": "translation",
@@ -7679,7 +8106,7 @@
     },
     {
       "id": "m-4bad2023",
-      "order": 45,
+      "order": 47,
       "title": "Hy-SimulMT 语音翻译",
       "titleEn": "Hy-SimulMT Speech Translation",
       "category": "speechTranslation",
@@ -7866,7 +8293,7 @@
     },
     {
       "id": "m-009832f2",
-      "order": 46,
+      "order": 48,
       "title": "SenseVoiceSmall Q4_K",
       "titleEn": "SenseVoiceSmall Q4_K",
       "category": "asr",
@@ -8043,7 +8470,7 @@
     },
     {
       "id": "m-433aa524",
-      "order": 47,
+      "order": 49,
       "title": "Nemotron 3.5 Transcribe",
       "titleEn": "Nemotron 3.5 Transcribe",
       "category": "asr",
@@ -8224,7 +8651,7 @@
     },
     {
       "id": "m-71857922",
-      "order": 48,
+      "order": 50,
       "title": "Qwen3-ASR",
       "titleEn": "Qwen3-ASR",
       "category": "asr",
@@ -8401,7 +8828,7 @@
     },
     {
       "id": "m-f7c51325",
-      "order": 49,
+      "order": 51,
       "title": "Whisper Large V3 Turbo",
       "titleEn": "Whisper Large V3 Turbo",
       "category": "asr",
@@ -8587,7 +9014,7 @@
     },
     {
       "id": "m-f26e156b",
-      "order": 50,
+      "order": 52,
       "title": "Cohere Transcribe 2",
       "titleEn": "Cohere Transcribe 2",
       "category": "asr",
@@ -8758,7 +9185,7 @@
     },
     {
       "id": "m-e80a0380",
-      "order": 51,
+      "order": 53,
       "title": "Confucius4-R2T2",
       "titleEn": "Confucius4-R2T2",
       "category": "asr",
@@ -8936,7 +9363,7 @@
     },
     {
       "id": "m-d8581589",
-      "order": 52,
+      "order": 54,
       "title": "Fun-ASR-Nano-2512",
       "titleEn": "Fun-ASR-Nano-2512",
       "category": "asr",
@@ -9119,7 +9546,7 @@
     },
     {
       "id": "m-1c3ddada",
-      "order": 53,
+      "order": 55,
       "title": "Paraformer-zh",
       "titleEn": "Paraformer-zh",
       "category": "asr",
@@ -9302,7 +9729,7 @@
     },
     {
       "id": "m-c1a8e752",
-      "order": 54,
+      "order": 56,
       "title": "Wav2Vec2-XLSR-53 IPA",
       "titleEn": "Wav2Vec2-XLSR-53 IPA",
       "category": "asr",
@@ -9485,7 +9912,7 @@
     },
     {
       "id": "m-53a3b60d",
-      "order": 55,
+      "order": 57,
       "title": "Qwen3 ForcedAligner",
       "titleEn": "Qwen3 ForcedAligner",
       "category": "alignment",
@@ -9665,7 +10092,7 @@
     },
     {
       "id": "m-23f10645",
-      "order": 56,
+      "order": 58,
       "title": "Demucs",
       "titleEn": "Demucs",
       "category": "separation",
@@ -9846,7 +10273,7 @@
     },
     {
       "id": "m-59398dfc",
-      "order": 57,
+      "order": 59,
       "title": "Pyannote Segmentation 3.0",
       "titleEn": "Pyannote Segmentation 3.0",
       "category": "diarization",
@@ -10017,7 +10444,7 @@
     },
     {
       "id": "m-4724886a",
-      "order": 58,
+      "order": 60,
       "title": "CAM++",
       "titleEn": "CAM++",
       "category": "diarization",
@@ -10197,7 +10624,7 @@
     },
     {
       "id": "m-41c89cc5",
-      "order": 59,
+      "order": 61,
       "title": "Nemotron 3 Diarization",
       "titleEn": "Nemotron 3 Diarization",
       "category": "diarization",
@@ -10374,7 +10801,7 @@
     },
     {
       "id": "m-2e3e4d4a",
-      "order": 60,
+      "order": 62,
       "title": "Fun-CosyVoice3-0.5B",
       "titleEn": "Fun-CosyVoice3-0.5B",
       "category": "tts",
@@ -10558,7 +10985,7 @@
     },
     {
       "id": "m-e1e9fd2b",
-      "order": 61,
+      "order": 63,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -10741,7 +11168,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 62,
+      "order": 64,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -10916,7 +11343,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 63,
+      "order": 65,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -11100,7 +11527,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 64,
+      "order": 66,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -11283,7 +11710,7 @@
     },
     {
       "id": "m-947e63da",
-      "order": 65,
+      "order": 67,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "tts",
@@ -11460,7 +11887,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 66,
+      "order": 68,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "tts",
@@ -11637,7 +12064,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 67,
+      "order": 69,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -11818,7 +12245,7 @@
     },
     {
       "id": "m-3e80f6e2",
-      "order": 68,
+      "order": 70,
       "title": "ACE Music V1 Flash",
       "titleEn": "ACE Music V1 Flash",
       "category": "music",
@@ -11995,7 +12422,7 @@
     },
     {
       "id": "m-7ff856b7",
-      "order": 69,
+      "order": 71,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -12184,7 +12611,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 70,
+      "order": 72,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -12365,7 +12792,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 71,
+      "order": 73,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -12546,7 +12973,7 @@
     },
     {
       "id": "m-c7648048",
-      "order": 72,
+      "order": 74,
       "title": "PaddleOCR-VL 1.8",
       "titleEn": "PaddleOCR-VL 1.8",
       "category": "ocr",
@@ -12737,7 +13164,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 73,
+      "order": 75,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -12926,7 +13353,7 @@
     },
     {
       "id": "m-dcf6148f",
-      "order": 74,
+      "order": 76,
       "title": "YOLO26",
       "titleEn": "YOLO26",
       "category": "vision",
@@ -13105,11 +13532,11 @@
         }
       ],
       "firstSeenAt": "2026-12-17 03:01:01",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "m-76dcf06f",
-      "order": 75,
+      "order": 77,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -13288,7 +13715,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 76,
+      "order": 78,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -13461,7 +13888,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 77,
+      "order": 79,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -13644,7 +14071,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 78,
+      "order": 80,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -13833,7 +14260,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 79,
+      "order": 81,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -14012,7 +14439,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 80,
+      "order": 82,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -14199,7 +14626,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 81,
+      "order": 83,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -14379,7 +14806,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 82,
+      "order": 84,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -14556,7 +14983,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 83,
+      "order": 85,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -14739,6 +15166,42 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-24 10:33:08",
+      "appVersion": "2.3.555",
+      "prevAppVersion": "2.3.541",
+      "totalVisible": 85,
+      "added": [
+        {
+          "title": "Muse Glimmer 1.5",
+          "titleEn": "Muse Glimmer 1.5",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Apple FLiTo 3D",
+          "titleEn": "Apple FLiTo 3D",
+          "categoryZh": "3D 生成"
+        }
+      ],
+      "updated": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 未审查版 TP4",
+          "titleEn": "DeepSeek V4.1 Flash 1214 Uncensored TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 4 35B A3B",
+          "titleEn": "Qwen 4 35B A3B",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Qwen 4 35B A3B TP2",
+          "titleEn": "Qwen 4 35B A3B TP2",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-22 14:36:01",
       "appVersion": "2.3.541",
@@ -16734,15 +17197,6 @@
       "ts": "2026-12-05 21:34:01",
       "appVersion": "2.3.467",
       "prevAppVersion": "2.3.465",
-      "totalVisible": 71,
-      "added": [],
-      "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-05 14:59:01",
-      "appVersion": "2.3.465",
-      "prevAppVersion": "2.3.463",
       "totalVisible": 71,
       "added": [],
       "updated": [],
