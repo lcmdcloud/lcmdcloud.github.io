@@ -2801,13 +2801,14 @@
       }
 
       function modelFingerprint(m) {
+        // Count edited introductions, but not the automatic expiry of a NEW badge.
         return JSON.stringify({
           t: m.title,
           te: m.titleEn,
           d: m.description,
           de: m.descriptionEn,
           p: m.precision, benchmarks:m.benchmarks, size:m.parameterSize, capabilities:m.capabilities,
-          devices:m.devices, badge:m.badge, meta:m.meta, isNew:m.isNew, cover:m.image?.split('/').pop(),
+          devices:m.devices, badge:m.badge, meta:m.meta, intro:m.intro, cover:m.image?.split('/').pop(),
           h: Boolean(m.hidden),
           c: m.category,
           dc: m.deviceCount,
