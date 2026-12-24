@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.555",
-  "appUpdatedAt": "2026-12-24 03:00:10",
-  "syncedAt": "2026-12-24 10:34:49",
-  "syncedTs": 1798079689,
+  "appVersion": "2.3.556",
+  "appUpdatedAt": "2026-12-24 18:06:09",
+  "syncedAt": "2026-12-24 18:07:08",
+  "syncedTs": 1798106828,
   "stats": {
     "visibleCount": 85,
     "totalCount": 85,
@@ -2482,7 +2482,7 @@
                 "zh": "单流",
                 "en": "Single"
               },
-              "value": "109.6 TPS"
+              "value": "113.0 TPS"
             },
             {
               "key": "conc8",
@@ -2490,7 +2490,7 @@
                 "zh": "8并发",
                 "en": "8-Way"
               },
-              "value": "325.2 TPS"
+              "value": "341.2 TPS"
             },
             {
               "key": "prefill",
@@ -2498,7 +2498,7 @@
                 "zh": "Prefill",
                 "en": "Prefill"
               },
-              "value": "5954 TPS"
+              "value": "6400 TPS"
             },
             {
               "key": "ttft",
@@ -2506,7 +2506,7 @@
                 "zh": "TTFT",
                 "en": "TTFT"
               },
-              "value": "159 ms"
+              "value": "113 ms"
             }
           ],
           "quant": {
@@ -2514,8 +2514,8 @@
             "en": "Full BF16"
           },
           "context": "3M",
-          "decodeTps": 109.6,
-          "ttftMs": 159
+          "decodeTps": 113,
+          "ttftMs": 113
         }
       },
       "parameterSize": "35B-A3B",
@@ -2546,8 +2546,8 @@
           "en": "Uncensored"
         }
       ],
-      "description": "X5：单流 109.6 TPS · 8并发 325.2 TPS · Prefill 5954 TPS · TTFT 159 ms · 3M 上下文 · 满血 BF16 零量化",
-      "descriptionEn": "X5: Single 109.6 TPS · 8-Way 325.2 TPS · Prefill 5954 TPS · TTFT 159 ms · 3M context · Full BF16",
+      "description": "X5：单流 113.0 TPS · 8并发 341.2 TPS · Prefill 6400 TPS · TTFT 113 ms · 3M 上下文 · 满血 BF16 零量化",
+      "descriptionEn": "X5: Single 113.0 TPS · 8-Way 341.2 TPS · Prefill 6400 TPS · TTFT 113 ms · 3M context · Full BF16",
       "precision": {
         "thor": "满血 BF16 零量化",
         "orin": "",
@@ -2560,8 +2560,8 @@
           "en": "Dual-X5 flagship Qwen 4 with deploy-time selectable full-precision BF16 (3M), BF16 Uncensored (3M), or NVFP4 Uncensored (up to 4M context)."
         },
         "overview": {
-          "zh": "这是 Qwen 4 35B A3B 的双 X5 旗舰版本，支持部署时按需在三种形态间自由选择：100% 零量化满血 BF16 原版（最高 3M 上下文）、满血 BF16 未审查版（全精度零量化 + 轻量补丁，最高 3M 上下文），以及高速低显存的 NVFP4 未审查版（最高 4M 超长上下文并支持硬件视频加速）。无论是追求零精度折损的数理推理，还是需要一次性装入超大规模语料库的双 X5 用户都能一步到位。",
-          "en": "The dual-X5 flagship edition of Qwen 4 35B A3B lets you choose among three variants at deploy time: 100% unquantized full-precision BF16 (up to 3M context), full-precision BF16 Uncensored (lossless weights plus lightweight patch, up to 3M context), or high-throughput NVFP4 Uncensored (up to 4M context with hardware video acceleration)—ideal for maximum nuance or multi-million-token corpus ingestion."
+          "zh": "这是 Qwen 4 35B A3B 的双 X5 旗舰版本，采用极简原生双机引擎，约 21–30 秒即可极速就绪，并支持部署时按需在三种形态间自由选择：100% 零量化满血 BF16 原版（最高 3M 上下文）、满血 BF16 未审查版（全精度零量化 + 轻量补丁，最高 3M 上下文），以及高速低显存的 NVFP4 未审查版（最高 4M 超长上下文并支持硬件视频加速）。无论是追求零精度折损的数理推理，还是需要一次性装入超大规模语料库的双 X5 用户都能一步到位。",
+          "en": "The dual-X5 flagship edition of Qwen 4 35B A3B runs on a slim native dual-node engine (~21–30s startup) and lets you choose among three variants at deploy time: 100% unquantized full-precision BF16 (up to 3M context), full-precision BF16 Uncensored (lossless weights plus lightweight patch, up to 3M context), or high-throughput NVFP4 Uncensored (up to 4M context with hardware video acceleration)—ideal for maximum nuance or multi-million-token corpus ingestion."
         },
         "scenarios": [
           {
@@ -2590,8 +2590,8 @@
               "en": "High-Fidelity Team AI Service"
             },
             "detail": {
-              "zh": "8 并发超过 325 TPS 的满血吞吐，为团队提供不打折的高品质私有大模型体验。",
-              "en": "Deliver over 325 TPS across 8 concurrent streams without sacrificing an ounce of model precision."
+              "zh": "8 并发超过 341 TPS、16 并发近 500 TPS（NVFP4 未审查版 16 并发超 930 TPS），为团队提供不打折的高品质私有大模型体验。",
+              "en": "Deliver over 341 TPS at 8-way and ~500 TPS at 16-way concurrency (930+ TPS in NVFP4 Uncensored) without sacrificing model precision."
             }
           }
         ]
@@ -2603,8 +2603,8 @@
       "hardware": [
         {
           "device": "thor",
-          "memoryGiB": 109,
-          "diskGiB": 116.56,
+          "memoryGiB": 103,
+          "diskGiB": 107.23,
           "diskLowerBound": true,
           "perDevice": true,
           "cpuOnly": false
@@ -15167,6 +15167,21 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-24 18:07:01",
+      "appVersion": "2.3.556",
+      "prevAppVersion": "2.3.555",
+      "totalVisible": 85,
+      "added": [],
+      "updated": [
+        {
+          "title": "Qwen 4 35B A3B TP2",
+          "titleEn": "Qwen 4 35B A3B TP2",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-24 10:33:08",
       "appVersion": "2.3.555",
       "prevAppVersion": "2.3.541",
@@ -17191,15 +17206,6 @@
           "categoryZh": "大语言模型"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-05 21:34:01",
-      "appVersion": "2.3.467",
-      "prevAppVersion": "2.3.465",
-      "totalVisible": 71,
-      "added": [],
-      "updated": [],
       "removed": []
     }
   ]
