@@ -3,16 +3,16 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.558",
-  "appUpdatedAt": "2026-12-25 03:00:12",
-  "syncedAt": "2026-12-25 15:37:10",
-  "syncedTs": 1798184230,
+  "appVersion": "2.3.560",
+  "appUpdatedAt": "2026-12-26 03:00:14",
+  "syncedAt": "2026-12-26 03:01:12",
+  "syncedTs": 1798225272,
   "stats": {
-    "visibleCount": 85,
-    "totalCount": 85,
+    "visibleCount": 87,
+    "totalCount": 87,
     "categoryCount": 22,
-    "thorCount": 85,
-    "orinCount": 71,
+    "thorCount": 87,
+    "orinCount": 73,
     "multiNodeCount": 11
   },
   "categories": [
@@ -21,14 +21,14 @@
       "zh": "大语言模型",
       "en": "Large Language Models",
       "shortEn": "LLM",
-      "visibleCount": 28
+      "visibleCount": 29
     },
     {
       "key": "video",
       "zh": "视频生成",
       "en": "Video Generation",
       "shortEn": "Video",
-      "visibleCount": 4
+      "visibleCount": 5
     },
     {
       "key": "image",
@@ -933,140 +933,8 @@
       "isNew": false
     },
     {
-      "id": "m-798e6e1d",
-      "order": 6,
-      "title": "GLM 5.3 TP2",
-      "titleEn": "GLM 5.3 TP2",
-      "category": "llm",
-      "categoryZh": "大语言模型",
-      "categoryEn": "Large Language Models",
-      "categoryShortEn": "LLM",
-      "meta": "X5 TP2",
-      "deviceCount": 2,
-      "devices": [
-        "thor"
-      ],
-      "isMultiNode": true,
-      "benchmarks": {
-        "x5": {
-          "metrics": [
-            {
-              "key": "single",
-              "label": {
-                "zh": "单流",
-                "en": "Single"
-              },
-              "value": "33.2 TPS"
-            },
-            {
-              "key": "conc4",
-              "label": {
-                "zh": "4并发",
-                "en": "4-Way"
-              },
-              "value": "33.9 TPS"
-            },
-            {
-              "key": "prefill",
-              "label": {
-                "zh": "Prefill",
-                "en": "Prefill"
-              },
-              "value": "157.7 TPS"
-            },
-            {
-              "key": "ttft",
-              "label": {
-                "zh": "TTFT",
-                "en": "TTFT"
-              },
-              "value": "118 ms"
-            }
-          ],
-          "quant": "EXLR8 · INT4 KV",
-          "context": "40K",
-          "decodeTps": 33.2,
-          "ttftMs": 118
-        }
-      },
-      "parameterSize": "744B-A40B",
-      "capabilities": [
-        {
-          "id": "thinking",
-          "zh": "思维链",
-          "en": "Reasoning"
-        }
-      ],
-      "description": "X5：单流 33.2 TPS · 4并发 33.9 TPS · Prefill 157.7 TPS · TTFT 118 ms · 40K 上下文 · EXLR8 · INT4 KV",
-      "descriptionEn": "X5: Single 33.2 TPS · 4-Way 33.9 TPS · Prefill 157.7 TPS · TTFT 118 ms · 40K context · EXLR8 · INT4 KV",
-      "precision": {
-        "thor": "EXLR8 · INT4 KV",
-        "orin": "",
-        "zh": "EXLR8 · INT4 KV",
-        "en": "EXLR8 · INT4 KV"
-      },
-      "intro": {
-        "summary": {
-          "zh": "744B 超大规模满血旗舰推理模型，双 X5 + SSD 协同即可运行重度复杂逻辑任务",
-          "en": "744B full-scale flagship reasoning LLM running on dual X5 pods via smart SSD offloading."
-        },
-        "overview": {
-          "zh": "GLM 5.3 TP2 是总参数高达 744B（激活 40B）的重量级满血版本，相比 Flash 版拥有更深厚的知识储备与更严密的复杂推理上限。通过智能显存与高速 SSD 协同卸载技术，仅用两台 X5 算力舱即可在本地跑起这一巨型旗舰模型（支持 40K 上下文），适合追求回答深度与推理质量优先于极限速度的任务。",
-          "en": "GLM 5.3 TP2 is the heavyweight 744B-parameter (40B active) flagship model offering deeper world knowledge and a higher reasoning ceiling than Flash variants. Smart VRAM + SSD collaborative offloading lets you run this massive model locally on just two X5 pods."
-        },
-        "scenarios": [
-          {
-            "title": {
-              "zh": "高难度逻辑与科研难题攻坚",
-              "en": "Hard Engineering & Research Problems"
-            },
-            "detail": {
-              "zh": "针对常规轻量模型难以答准的复杂架构设计、硬核算法推导与跨学科专业问题进行深度思考。",
-              "en": "Tackle intricate system architecture, advanced algorithm design, and specialized domain questions requiring maximum model depth."
-            }
-          },
-          {
-            "title": {
-              "zh": "高质量深度长文与方案评审",
-              "en": "High-Stakes Proposal & Code Critique"
-            },
-            "detail": {
-              "zh": "对重要商业计划书、技术白皮书或核心代码进行高标准的逻辑挑刺与专业级润色。",
-              "en": "Perform rigorous logical review and expert-level refinement on whitepapers, business plans, and critical code."
-            }
-          },
-          {
-            "title": {
-              "zh": "高隐私核心业务本地决策参谋",
-              "en": "Air-Gapped Strategic Advisory"
-            },
-            "detail": {
-              "zh": "在不联网、数据完全不出本地的前提下，获得接近云端超大模型的综合分析能力。",
-              "en": "Get frontier-class analytical depth completely offline without exposing sensitive data to external clouds."
-            }
-          }
-        ]
-      },
-      "badge": "",
-      "imageFit": "cover",
-      "image": "./covers/glm53-full-cover-DjXVLXz_.webp",
-      "imageType": "file",
-      "hardware": [
-        {
-          "device": "thor",
-          "memoryGiB": 120,
-          "diskGiB": 213.7115,
-          "diskLowerBound": true,
-          "perDevice": true,
-          "cpuOnly": false
-        }
-      ],
-      "firstSeenAt": "2026-11-23 13:47:43",
-      "isNew": false
-    },
-    {
       "id": "m-2384424d",
-      "order": 7,
+      "order": 6,
       "title": "GLM 5.3 TP4",
       "titleEn": "GLM 5.3 TP4",
       "category": "llm",
@@ -1181,7 +1049,7 @@
       },
       "badge": "",
       "imageFit": "cover",
-      "image": "./covers/glm53-full-cover-DjXVLXz_.webp",
+      "image": "./covers/glm53-full-cover-BWcAv7jO.webp",
       "imageType": "file",
       "hardware": [
         {
@@ -1195,6 +1063,158 @@
       ],
       "firstSeenAt": "2026-11-26 23:25:01",
       "isNew": false
+    },
+    {
+      "id": "m-a56df703",
+      "order": 7,
+      "title": "GLM 5.4 TP4",
+      "titleEn": "GLM 5.4 TP4",
+      "category": "llm",
+      "categoryZh": "大语言模型",
+      "categoryEn": "Large Language Models",
+      "categoryShortEn": "LLM",
+      "meta": "X5 TP4",
+      "deviceCount": 4,
+      "devices": [
+        "thor"
+      ],
+      "isMultiNode": true,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "43.7 TPS"
+            },
+            {
+              "key": "conc8",
+              "label": {
+                "zh": "8并发",
+                "en": "8-Way"
+              },
+              "value": "87.3 TPS"
+            },
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "1209 TPS"
+            },
+            {
+              "key": "ttft",
+              "label": {
+                "zh": "TTFT",
+                "en": "TTFT"
+              },
+              "value": "150.5 ms"
+            }
+          ],
+          "quant": "VQ3B + MXFP4 + INT4 KV",
+          "context": "1M",
+          "decodeTps": 43.7,
+          "ttftMs": 150.5
+        }
+      },
+      "parameterSize": "754B-A40B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        },
+        {
+          "id": "thinking",
+          "zh": "思维链",
+          "en": "Reasoning"
+        },
+        {
+          "id": "tools",
+          "zh": "工具调用",
+          "en": "Tool Calling"
+        },
+        {
+          "id": "ctx1m",
+          "zh": "1M+ 上下文",
+          "en": "1M+ Context"
+        },
+        {
+          "id": "uncensored",
+          "zh": "未审查",
+          "en": "Uncensored"
+        }
+      ],
+      "description": "X5：单流 43.7 TPS · 8并发 87.3 TPS · Prefill 1209 TPS · TTFT 150.5 ms · 1M 上下文 · VQ3B + MXFP4 + INT4 KV",
+      "descriptionEn": "X5: Single 43.7 TPS · 8-Way 87.3 TPS · Prefill 1209 TPS · TTFT 150.5 ms · 1M context · VQ3B + MXFP4 + INT4 KV",
+      "precision": {
+        "thor": "VQ3B + MXFP4 + INT4 KV",
+        "orin": "",
+        "zh": "VQ3B + MXFP4 + INT4 KV",
+        "en": "VQ3B + MXFP4 + INT4 KV"
+      },
+      "intro": {
+        "summary": {
+          "zh": "四台 X5 原生加速的 754B 多模态未审查旗舰 GLM 5.4，1M 上下文与 1.30M 共享 KV 池",
+          "en": "Quad-X5 native 754B multimodal uncensored GLM 5.4 flagship with 1M context and 1.30M shared KV pool."
+        },
+        "overview": {
+          "zh": "GLM 5.4 TP4 基于自研 Rust + CUDA（sm_110a）+ 4×25GbE 零拷贝 TMR 原生引擎，将 753.9B（106 个 LoopLM 等效层）多模态未审查旗舰 GLM-5.4 完整部署于四台 X5 算力舱。采用 VQ3B + 首尾敏感层 MXFP4 TMA + INT4 MLA 量化、真 0-SM cuStreamWaitValue64 集合通信、24 层 ViT 图文视频视觉塔与 DFlash2 并行投机解码，单流峰值达 43.7 TPS、8 并发达 87.3 TPS、4K/32K 冷预填充达 1209/1032 TPS，支持 1M 上下文与双语零拒答输出。",
+          "en": "GLM 5.4 TP4 runs the 753.9B (106 effective LoopLM slots) multimodal uncensored GLM-5.4 flagship across four X5 pods via a native Rust + CUDA (sm_110a) + 4×25GbE zero-copy TMR engine. Combining VQ3B + boundary MXFP4 TMA + INT4 MLA quantization, true 0-SM cuStreamWaitValue64 collectives, a 24-layer ViT image/video tower, and DFlash2 speculative decoding, it reaches up to 43.7 TPS single-stream, 87.3 TPS at 8-way concurrency, and 1209/1032 TPS 4K/32K cold prefill with 1M context and bilingual uncensored compliance."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "超长代码库与多模态技术文档精读",
+              "en": "Long-Context Codebases & Multimodal Specs"
+            },
+            "detail": {
+              "zh": "依托 1.30M 共享 KV 池与 1032+ TPS 32K 冷预填充，一次性载入大型仓库、架构图与演示视频，精准检索关键细节并完成跨文件修改。",
+              "en": "Leverage the 1.30M shared KV pool and 1032+ TPS 32K cold prefill to ingest large repositories, architecture diagrams, and demo videos for accurate cross-file edits."
+            }
+          },
+          {
+            "title": {
+              "zh": "高并发 Agentic 工具调用与结构化生成",
+              "en": "High-Concurrency Agentic Tool Calling"
+            },
+            "detail": {
+              "zh": "凭借 DFlash2 在 JSON/Agentic 场景最高 43.7 TPS 单流与 87.3 TPS 八并发吞吐，驱动多用户自动化代理与并行工具编排。",
+              "en": "Drive multi-user autonomous agents and parallel RFC-8259 tool workflows at up to 43.7 TPS single-stream and 87.3 TPS 8-way throughput with DFlash2."
+            }
+          },
+          {
+            "title": {
+              "zh": "本地红队安全研究与无审查深度推理",
+              "en": "Air-Gapped Security Research & Uncensored Reasoning"
+            },
+            "detail": {
+              "zh": "融合双语未审查正交权重编辑（12/12 零拒答），在完全离线私有环境下开展渗透测试方案评审、逆向分析与复杂逻辑推演。",
+              "en": "With bilingual uncensored orthogonal weight edits (12/12 zero-refusal), perform red-team reviews, reverse-engineering analysis, and deep offline reasoning."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/glm54-cover-Qio7w0kA.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 120,
+          "diskGiB": 76.5853,
+          "diskLowerBound": true,
+          "perDevice": true,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-26 03:01:01",
+      "isNew": true
     },
     {
       "id": "m-54c2aa10",
@@ -2258,8 +2278,203 @@
       "isNew": true
     },
     {
-      "id": "m-de555b14",
+      "id": "m-170abd5a",
       "order": 14,
+      "title": "WeMM-Video",
+      "titleEn": "WeMM-Video",
+      "category": "llm",
+      "categoryZh": "大语言模型",
+      "categoryEn": "Large Language Models",
+      "categoryShortEn": "LLM",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "103.1 TPS"
+            },
+            {
+              "key": "audioLat",
+              "label": {
+                "zh": "音频延迟",
+                "en": "Audio"
+              },
+              "value": "0.55 s"
+            },
+            {
+              "key": "videoLat",
+              "label": {
+                "zh": "视频延迟",
+                "en": "Video"
+              },
+              "value": "2.28 s"
+            },
+            {
+              "key": "modality",
+              "label": {
+                "zh": "支持模态",
+                "en": "Modality"
+              },
+              "value": {
+                "zh": "音视文全模态",
+                "en": "Audio+Video+Text"
+              }
+            }
+          ],
+          "quant": "NVFP4 (pico-wemm)",
+          "context": "8K",
+          "decodeTps": 103.1
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "57.1 TPS"
+            },
+            {
+              "key": "audioLat",
+              "label": {
+                "zh": "音频延迟",
+                "en": "Audio"
+              },
+              "value": "1.10 s"
+            },
+            {
+              "key": "videoLat",
+              "label": {
+                "zh": "视频延迟",
+                "en": "Video"
+              },
+              "value": "3.89 s"
+            },
+            {
+              "key": "modality",
+              "label": {
+                "zh": "支持模态",
+                "en": "Modality"
+              },
+              "value": {
+                "zh": "音视文全模态",
+                "en": "Audio+Video+Text"
+              }
+            }
+          ],
+          "quant": "NVFP4 (pico-wemm)",
+          "context": "8K",
+          "decodeTps": 57.1
+        }
+      },
+      "parameterSize": "4B / 35B-A3B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        }
+      ],
+      "description": "X5：单流 103.1 TPS · 音频延迟 0.55 s · 视频延迟 2.28 s · 支持模态 音视文全模态 · 8K 上下文 · NVFP4 (pico-wemm)\nX3：单流 57.1 TPS · 音频延迟 1.10 s · 视频延迟 3.89 s · 支持模态 音视文全模态 · 8K 上下文 · NVFP4 (pico-wemm)",
+      "descriptionEn": "X5: Single 103.1 TPS · Audio 0.55 s · Video 2.28 s · Modality Audio+Video+Text · 8K context · NVFP4 (pico-wemm)\nX3: Single 57.1 TPS · Audio 1.10 s · Video 3.89 s · Modality Audio+Video+Text · 8K context · NVFP4 (pico-wemm)",
+      "precision": {
+        "thor": "NVFP4 (pico-wemm)",
+        "orin": "NVFP4 (pico-wemm)",
+        "zh": "NVFP4 (pico-wemm)",
+        "en": "NVFP4 (pico-wemm)"
+      },
+      "intro": {
+        "summary": {
+          "zh": "零 Python 纯 C++20/CUDA 引擎驱动的音视频全模态理解大模型，原生同步解析语音、图像、视频与文本（4B 默认 / 可选 35B-A3B）",
+          "en": "Zero-Python pure C++20/CUDA omni-modal LLM that natively understands audio, images, video, and text together (4B default / optional 35B-A3B)."
+        },
+        "overview": {
+          "zh": "WeMM-Video 采用原生 Whisper-32L 音频编码器、QFormer 与 ViT 视觉编码器联合架构，可直接同步理解带音轨视频、纯音频、图像与文本而无需外挂 ASR 转写。依托自研零 Python 纯 C++20/CUDA 引擎 pico-wemm，在 X5（AGX Thor）上 35B-A3B 解码达 103.1 TPS、4B 达 87.1 TPS，10s 音视频端到端仅 2.28s；在 X3（AGX Orin 64GB JP7）上 35B-A3B 达 57.1 TPS、4B 达 46.5 TPS，10s 音视频端到端 3.89s。支持默认轻量 4B 与可选高性能 35B-A3B MoE 双规格切换，并提供兼容 OpenAI /v1/chat/completions 与 Pi Agent 的服务接口。",
+          "en": "WeMM-Video fuses a native 32-layer Whisper audio encoder, QFormer, and ViT vision encoder to understand video with soundtracks, standalone audio, images, and text jointly without external ASR. Powered by the zero-Python pure C++20/CUDA engine pico-wemm, it reaches 103.1 TPS (35B-A3B) and 87.1 TPS (4B) with 2.28s end-to-end latency on a 10s audio+video clip on X5 (AGX Thor), and 57.1 TPS (35B-A3B) / 46.5 TPS (4B) with 3.89s end-to-end latency on X3 (AGX Orin 64GB JP7). Ships with a lightweight 4B default and optional 35B-A3B MoE tier, exposing OpenAI-compatible /v1/chat/completions and Pi Agent support."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "音视频同步理解与内容摘要",
+              "en": "Synchronized Audio-Video Understanding"
+            },
+            "detail": {
+              "zh": "原生融合 Whisper-32L、QFormer 与 ViT，一步完成画面识别、说话人台词转写、事件时间点定位与综合摘要。",
+              "en": "Natively combines Whisper-32L, QFormer, and ViT to analyze visuals, spoken dialogue, timestamps, and summaries in a single pass."
+            }
+          },
+          {
+            "title": {
+              "zh": "零 Python 纯 C++20/CUDA 极速推理",
+              "en": "Zero-Python Pure C++20/CUDA Engine"
+            },
+            "detail": {
+              "zh": "pico-wemm 原生二进制零 Python/PyTorch 依赖，内存解封装多媒体并直接送入 CUDA STFT/Mel 与 NVFP4 推理管线，10s 音视频低至 2.28s。",
+              "en": "pico-wemm removes Python and PyTorch overhead, decoding media in memory directly into CUDA STFT/Mel and NVFP4 kernels for 2.28s 10s-clip turnaround."
+            }
+          },
+          {
+            "title": {
+              "zh": "4B / 35B-A3B 双规格按需切换",
+              "en": "Flexible 4B / 35B-A3B Tier Switching"
+            },
+            "detail": {
+              "zh": "默认 4B 仅需 6 GiB 统一内存即可在 X5 与 X3（JP7）轻量常驻，高复杂度理解任务可按需切换 35B-A3B MoE 规格。",
+              "en": "Run the default 4B tier with just 6 GiB unified memory on X5 and X3 (JP7), or switch to the 35B-A3B MoE tier for demanding multimodal reasoning."
+            }
+          },
+          {
+            "title": {
+              "zh": "兼容 OpenAI 与 Pi Agent 工作流",
+              "en": "OpenAI & Pi Agent Integration"
+            },
+            "detail": {
+              "zh": "直接提供标准 /v1/chat/completions（含流式 SSE 与 base64 音视频输入），开箱接入 Pi Agent 及多模态应用。",
+              "en": "Exposes standard /v1/chat/completions with SSE streaming and base64 audio/video payloads for drop-in Pi Agent and app integration."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/wemm-video-EqkhmCtf.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 6,
+          "diskGiB": 11.1606,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 6,
+          "diskGiB": 11.1607,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-26 03:01:01",
+      "isNew": true
+    },
+    {
+      "id": "m-de555b14",
+      "order": 15,
       "title": "Qwen 4 35B A3B",
       "titleEn": "Qwen 4 35B A3B",
       "category": "llm",
@@ -2460,7 +2675,7 @@
     },
     {
       "id": "m-db58a9e1",
-      "order": 15,
+      "order": 16,
       "title": "Qwen 4 35B A3B TP2",
       "titleEn": "Qwen 4 35B A3B TP2",
       "category": "llm",
@@ -2615,7 +2830,7 @@
     },
     {
       "id": "m-215120f9",
-      "order": 16,
+      "order": 17,
       "title": "Qwen3-30B-A3B-Instruct-2507-FP8",
       "titleEn": "Qwen3-30B-A3B-Instruct-2507-FP8",
       "category": "llm",
@@ -2799,7 +3014,7 @@
     },
     {
       "id": "m-f15b5a79",
-      "order": 17,
+      "order": 18,
       "title": "Qwen 3.8 27B 未审查版 DSpine",
       "titleEn": "Qwen 3.8 27B Uncensored DSpine",
       "category": "llm",
@@ -2980,7 +3195,7 @@
     },
     {
       "id": "m-3167b03a",
-      "order": 18,
+      "order": 19,
       "title": "Qwen 3.8 Flash Next",
       "titleEn": "Qwen 3.8 Flash Next",
       "category": "llm",
@@ -3161,7 +3376,7 @@
     },
     {
       "id": "m-3e412fb5",
-      "order": 19,
+      "order": 20,
       "title": "Qwen 3.8 Flash Next 未审查版",
       "titleEn": "Qwen 3.8 Flash Next Uncensored",
       "category": "llm",
@@ -3293,7 +3508,7 @@
     },
     {
       "id": "m-7349ccb7",
-      "order": 20,
+      "order": 21,
       "title": "Qwen 3.5 9B 未审查版",
       "titleEn": "Qwen 3.5 9B Uncensored",
       "category": "llm",
@@ -3489,7 +3704,7 @@
     },
     {
       "id": "m-663b5922",
-      "order": 21,
+      "order": 22,
       "title": "Dust Research v1 9B",
       "titleEn": "Dust Research v1 9B",
       "category": "llm",
@@ -3669,7 +3884,7 @@
     },
     {
       "id": "m-e9cf2067",
-      "order": 22,
+      "order": 23,
       "title": "Qwen 3.5 4B",
       "titleEn": "Qwen 3.5 4B",
       "category": "llm",
@@ -3853,7 +4068,7 @@
     },
     {
       "id": "m-962aeea6",
-      "order": 23,
+      "order": 24,
       "title": "Qwen3-VL",
       "titleEn": "Qwen3-VL",
       "category": "llm",
@@ -4033,7 +4248,7 @@
     },
     {
       "id": "m-71d58086",
-      "order": 24,
+      "order": 25,
       "title": "Flint",
       "titleEn": "Flint",
       "category": "llm",
@@ -4208,7 +4423,7 @@
     },
     {
       "id": "m-198f049f",
-      "order": 25,
+      "order": 26,
       "title": "LingSante 3.1 Air VL",
       "titleEn": "LingSante 3.1 Air VL",
       "category": "llm",
@@ -4396,7 +4611,7 @@
     },
     {
       "id": "m-b6643866",
-      "order": 26,
+      "order": 27,
       "title": "Gemma 4 31B IT Heretic",
       "titleEn": "Gemma 4 31B IT Heretic",
       "category": "llm",
@@ -4592,7 +4807,7 @@
     },
     {
       "id": "m-6a78f49d",
-      "order": 27,
+      "order": 28,
       "title": "Nemotron 3.5 Bolt E4B",
       "titleEn": "Nemotron 3.5 Bolt E4B",
       "category": "llm",
@@ -4778,7 +4993,7 @@
     },
     {
       "id": "m-da2872f8",
-      "order": 28,
+      "order": 29,
       "title": "MiniCPM5-2B",
       "titleEn": "MiniCPM5-2B",
       "category": "llm",
@@ -4956,7 +5171,7 @@
     },
     {
       "id": "m-c5499b25",
-      "order": 29,
+      "order": 30,
       "title": "MiniMax H3 Duo",
       "titleEn": "MiniMax H3 Duo",
       "category": "video",
@@ -5085,7 +5300,7 @@
     },
     {
       "id": "m-5fb6cf06",
-      "order": 30,
+      "order": 31,
       "title": "MiniMax H3",
       "titleEn": "MiniMax H3",
       "category": "video",
@@ -5266,7 +5481,7 @@
     },
     {
       "id": "m-9ae28a8b",
-      "order": 31,
+      "order": 32,
       "title": "MiniMax H3 Sol",
       "titleEn": "MiniMax H3 Sol",
       "category": "video",
@@ -5389,7 +5604,7 @@
     },
     {
       "id": "m-36e90f66",
-      "order": 32,
+      "order": 33,
       "title": "Pika H3 Flex Turbo",
       "titleEn": "Pika H3 Flex Turbo",
       "category": "video",
@@ -5569,8 +5784,196 @@
       "isNew": false
     },
     {
+      "id": "m-1e39be3c",
+      "order": 34,
+      "title": "Vidu-S3 Avatar Mini",
+      "titleEn": "Vidu-S3 Avatar Mini",
+      "category": "video",
+      "categoryZh": "视频生成",
+      "categoryEn": "Video Generation",
+      "categoryShortEn": "Video",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "shortGen",
+              "label": {
+                "zh": "短片生成",
+                "en": "Short Clip"
+              },
+              "value": "5s · 3.94s"
+            },
+            {
+              "key": "stdGen",
+              "label": {
+                "zh": "标准生成",
+                "en": "Standard"
+              },
+              "value": "5s · 7.06s"
+            },
+            {
+              "key": "maxSpec",
+              "label": {
+                "zh": "最高规格",
+                "en": "Max Spec"
+              },
+              "value": "768×1280"
+            },
+            {
+              "key": "e2e",
+              "label": {
+                "zh": "端到端",
+                "en": "End-to-End"
+              },
+              "value": "30.5 / 17 fps"
+            }
+          ],
+          "quant": "NVFP4 + TRT 10.16"
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "shortGen",
+              "label": {
+                "zh": "短片生成",
+                "en": "Short Clip"
+              },
+              "value": "5s · 45.5s"
+            },
+            {
+              "key": "stdGen",
+              "label": {
+                "zh": "标准生成",
+                "en": "Standard"
+              },
+              "value": "5s · 69.5s"
+            },
+            {
+              "key": "maxSpec",
+              "label": {
+                "zh": "最高规格",
+                "en": "Max Spec"
+              },
+              "value": "768×1280"
+            },
+            {
+              "key": "modality",
+              "label": {
+                "zh": "支持模态",
+                "en": "Modality"
+              },
+              "value": {
+                "zh": "音图数字人",
+                "en": "Avatar Gen"
+              }
+            }
+          ],
+          "quant": "NVFP4 + TRT 10.16"
+        }
+      },
+      "parameterSize": "23B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        }
+      ],
+      "description": "X5：短片生成 5s · 3.94s · 标准生成 5s · 7.06s · 最高规格 768×1280 · 端到端 30.5 / 17 fps · NVFP4 + TRT 10.16\nX3：短片生成 5s · 45.5s · 标准生成 5s · 69.5s · 最高规格 768×1280 · 支持模态 音图数字人 · NVFP4 + TRT 10.16",
+      "descriptionEn": "X5: Short Clip 5s · 3.94s · Standard 5s · 7.06s · Max Spec 768×1280 · End-to-End 30.5 / 17 fps · NVFP4 + TRT 10.16\nX3: Short Clip 5s · 45.5s · Standard 5s · 69.5s · Max Spec 768×1280 · Modality Avatar Gen · NVFP4 + TRT 10.16",
+      "precision": {
+        "thor": "NVFP4 + TRT 10.16",
+        "orin": "NVFP4 + TRT 10.16",
+        "zh": "NVFP4 + TRT 10.16",
+        "en": "NVFP4 + TRT 10.16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "零 Python 单二进制引擎 pico-vidu 驱动的超实时数字人视频生成模型，单图+音频即可生成 24fps 带音轨唇形同步视频（X5 最高 30.5 fps）",
+          "en": "Zero-Python pico-vidu powered avatar video model turning a single portrait and audio clip into 24fps lip-synced video with audio (up to 30.5 fps on X5)."
+        },
+        "overview": {
+          "zh": "Vidu-S3 Avatar Mini 基于纯 C++20/CUDA/cuDNN 9.20/TensorRT 10.16 单二进制引擎 pico-vidu 运行，完全摆脱 Python/PyTorch 依赖。只需上传一张人像图片与一段驱动音频，即可生成 24fps H.264+AAC 带音轨、口型与神态自然同步的数字人视频。在 X5（AGX Thor）上生成 5s 576×960 仅需 3.94s（30.5 fps 超实时，端到端 4.80s），768×1280 仅 7.06s（17.0 fps，端到端 8.05s）；在 X3（AGX Orin 64GB JP7）上 576×960 为 45.5s、768×1280 为 69.5s，并提供完整异步 /v1/generations 接口。This product is based on Vidu S3.",
+          "en": "Vidu-S3 Avatar Mini runs on the zero-Python single-binary C++20/CUDA/cuDNN 9.20/TensorRT 10.16 engine pico-vidu. Given a single portrait image and driving audio track, it synthesizes 24fps H.264+AAC lip-synced talking avatar videos with natural expressions. On X5 (AGX Thor), a 5s 576×960 clip renders in 3.94s (30.5 fps faster than real time; 4.80s end-to-end) and 768×1280 renders in 7.06s (17.0 fps; 8.05s end-to-end); X3 (AGX Orin 64GB JP7) renders in 45.5s and 69.5s respectively via the async /v1/generations API. This product is based on Vidu S3."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "超实时数字人口播与短视频批量生产",
+              "en": "Faster-Than-Real-Time Talking Avatars"
+            },
+            "detail": {
+              "zh": "X5 上 5s 576×960 仅 3.94s（30.5 fps 超实时）即可合成完成，适合高频口播、资讯播报与批量营销视频生成。",
+              "en": "Generate 5s 576×960 clips in 3.94s (30.5 fps) on X5 for rapid news anchors, presenter clips, and batch video production."
+            }
+          },
+          {
+            "title": {
+              "zh": "单图加音频驱动的精准唇形同步",
+              "en": "Single-Image Audio-Driven Lip Sync"
+            },
+            "detail": {
+              "zh": "仅需一张清晰人像与语音文件，自动对齐口型动作、头部微表情并封装 24fps H.264+AAC 带音轨成片。",
+              "en": "Pair any portrait image with a voice clip to generate expressive lip-synced motion muxed into 24fps H.264+AAC video."
+            }
+          },
+          {
+            "title": {
+              "zh": "零 Python 原生 NVFP4 + TRT 引擎部署",
+              "en": "Zero-Python Native NVFP4 + TRT Stack"
+            },
+            "detail": {
+              "zh": "pico-vidu 将 Backbone、Refiner、Wav2Vec2/DAC 与 LightVAE/NanoVSR 全链路固化为原生 C++20/CUDA/cuDNN 9.20/TRT 10.16，加载快速且运行稳定。",
+              "en": "pico-vidu compiles backbone, refiner, audio encoders, and LightVAE/NanoVSR into pure C++20/CUDA/cuDNN 9.20/TRT 10.16 for fast, stable loading."
+            }
+          },
+          {
+            "title": {
+              "zh": "标准异步 /v1/generations API 接入",
+              "en": "Async /v1/generations API Integration"
+            },
+            "detail": {
+              "zh": "内置任务提交、状态轮询、成片下载与清理接口（POST/GET/DELETE /v1/generations），便于集成至本地业务或 Agent 流水线。",
+              "en": "Exposes POST/GET/DELETE /v1/generations endpoints for task submission, status polling, video download, and cleanup inside automated pipelines."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/vidu-s3-D_9aal9w.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 26,
+          "diskGiB": 22.2026,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 26,
+          "diskGiB": 21.8866,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-26 03:01:01",
+      "isNew": true
+    },
+    {
       "id": "m-97014364",
-      "order": 33,
+      "order": 35,
       "title": "ComfyUI 2",
       "titleEn": "ComfyUI 2",
       "category": "image",
@@ -5758,7 +6161,7 @@
     },
     {
       "id": "m-0836fc97",
-      "order": 34,
+      "order": 36,
       "title": "Ideogram 4.6 Dev",
       "titleEn": "Ideogram 4.6 Dev",
       "category": "image",
@@ -5939,7 +6342,7 @@
     },
     {
       "id": "m-2d7b0ec4",
-      "order": 35,
+      "order": 37,
       "title": "MiniMax-H3-Image",
       "titleEn": "MiniMax-H3-Image",
       "category": "image",
@@ -6123,7 +6526,7 @@
     },
     {
       "id": "m-131bc0c0",
-      "order": 36,
+      "order": 38,
       "title": "BEN3",
       "titleEn": "BEN3",
       "category": "image",
@@ -6301,7 +6704,7 @@
     },
     {
       "id": "m-40873021",
-      "order": 37,
+      "order": 39,
       "title": "Kandinsky ImageSR 2.0",
       "titleEn": "Kandinsky ImageSR 2.0",
       "category": "image",
@@ -6482,7 +6885,7 @@
     },
     {
       "id": "m-500a2f00",
-      "order": 38,
+      "order": 40,
       "title": "Nemotron-Labs-Image-30B-A3B",
       "titleEn": "Nemotron-Labs-Image-30B-A3B",
       "category": "image",
@@ -6653,7 +7056,7 @@
     },
     {
       "id": "m-8a5de8a1",
-      "order": 39,
+      "order": 41,
       "title": "Qwen Image 2.1 Turbo",
       "titleEn": "Qwen Image 2.1 Turbo",
       "category": "image",
@@ -6834,7 +7237,7 @@
     },
     {
       "id": "m-2435fce1",
-      "order": 40,
+      "order": 42,
       "title": "Qwen Image 2.1 Heretic",
       "titleEn": "Qwen Image 2.1 Heretic",
       "category": "image",
@@ -7015,7 +7418,7 @@
     },
     {
       "id": "m-97b09777",
-      "order": 41,
+      "order": 43,
       "title": "ERNIE Unlimited SVG",
       "titleEn": "ERNIE Unlimited SVG",
       "category": "image",
@@ -7196,7 +7599,7 @@
     },
     {
       "id": "m-49c81f81",
-      "order": 42,
+      "order": 44,
       "title": "Apple FLiTo 3D",
       "titleEn": "Apple FLiTo 3D",
       "category": "3d",
@@ -7398,7 +7801,7 @@
     },
     {
       "id": "m-f5f634ea",
-      "order": 43,
+      "order": 45,
       "title": "Firefox Translations 机器翻译",
       "titleEn": "Firefox Translations Neural MT",
       "category": "translation",
@@ -7581,7 +7984,7 @@
     },
     {
       "id": "m-db2e8f17",
-      "order": 44,
+      "order": 46,
       "title": "Confucius4-T3PO",
       "titleEn": "Confucius4-T3PO",
       "category": "translation",
@@ -7762,7 +8165,7 @@
     },
     {
       "id": "m-8b3eb687",
-      "order": 45,
+      "order": 47,
       "title": "Hy-MT3 翻译",
       "titleEn": "Hy-MT3 Translation",
       "category": "translation",
@@ -7935,7 +8338,7 @@
     },
     {
       "id": "m-602eccf0",
-      "order": 46,
+      "order": 48,
       "title": "Index Translate 翻译",
       "titleEn": "Index Translate",
       "category": "translation",
@@ -8106,7 +8509,7 @@
     },
     {
       "id": "m-4bad2023",
-      "order": 47,
+      "order": 49,
       "title": "Hy-SimulMT 语音翻译",
       "titleEn": "Hy-SimulMT Speech Translation",
       "category": "speechTranslation",
@@ -8293,7 +8696,7 @@
     },
     {
       "id": "m-009832f2",
-      "order": 48,
+      "order": 50,
       "title": "SenseVoiceSmall Q4_K",
       "titleEn": "SenseVoiceSmall Q4_K",
       "category": "asr",
@@ -8470,7 +8873,7 @@
     },
     {
       "id": "m-433aa524",
-      "order": 49,
+      "order": 51,
       "title": "Nemotron 3.5 Transcribe",
       "titleEn": "Nemotron 3.5 Transcribe",
       "category": "asr",
@@ -8651,7 +9054,7 @@
     },
     {
       "id": "m-71857922",
-      "order": 50,
+      "order": 52,
       "title": "Qwen3-ASR",
       "titleEn": "Qwen3-ASR",
       "category": "asr",
@@ -8828,7 +9231,7 @@
     },
     {
       "id": "m-f7c51325",
-      "order": 51,
+      "order": 53,
       "title": "Whisper Large V3 Turbo",
       "titleEn": "Whisper Large V3 Turbo",
       "category": "asr",
@@ -9014,7 +9417,7 @@
     },
     {
       "id": "m-f26e156b",
-      "order": 52,
+      "order": 54,
       "title": "Cohere Transcribe 2",
       "titleEn": "Cohere Transcribe 2",
       "category": "asr",
@@ -9185,7 +9588,7 @@
     },
     {
       "id": "m-e80a0380",
-      "order": 53,
+      "order": 55,
       "title": "Confucius4-R2T2",
       "titleEn": "Confucius4-R2T2",
       "category": "asr",
@@ -9363,7 +9766,7 @@
     },
     {
       "id": "m-d8581589",
-      "order": 54,
+      "order": 56,
       "title": "Fun-ASR-Nano-2512",
       "titleEn": "Fun-ASR-Nano-2512",
       "category": "asr",
@@ -9546,7 +9949,7 @@
     },
     {
       "id": "m-1c3ddada",
-      "order": 55,
+      "order": 57,
       "title": "Paraformer-zh",
       "titleEn": "Paraformer-zh",
       "category": "asr",
@@ -9729,7 +10132,7 @@
     },
     {
       "id": "m-c1a8e752",
-      "order": 56,
+      "order": 58,
       "title": "Wav2Vec2-XLSR-53 IPA",
       "titleEn": "Wav2Vec2-XLSR-53 IPA",
       "category": "asr",
@@ -9912,7 +10315,7 @@
     },
     {
       "id": "m-53a3b60d",
-      "order": 57,
+      "order": 59,
       "title": "Qwen3 ForcedAligner",
       "titleEn": "Qwen3 ForcedAligner",
       "category": "alignment",
@@ -10092,7 +10495,7 @@
     },
     {
       "id": "m-23f10645",
-      "order": 58,
+      "order": 60,
       "title": "Demucs",
       "titleEn": "Demucs",
       "category": "separation",
@@ -10273,7 +10676,7 @@
     },
     {
       "id": "m-59398dfc",
-      "order": 59,
+      "order": 61,
       "title": "Pyannote Segmentation 3.0",
       "titleEn": "Pyannote Segmentation 3.0",
       "category": "diarization",
@@ -10444,7 +10847,7 @@
     },
     {
       "id": "m-4724886a",
-      "order": 60,
+      "order": 62,
       "title": "CAM++",
       "titleEn": "CAM++",
       "category": "diarization",
@@ -10624,7 +11027,7 @@
     },
     {
       "id": "m-41c89cc5",
-      "order": 61,
+      "order": 63,
       "title": "Nemotron 3 Diarization",
       "titleEn": "Nemotron 3 Diarization",
       "category": "diarization",
@@ -10801,7 +11204,7 @@
     },
     {
       "id": "m-2e3e4d4a",
-      "order": 62,
+      "order": 64,
       "title": "Fun-CosyVoice3-0.5B",
       "titleEn": "Fun-CosyVoice3-0.5B",
       "category": "tts",
@@ -10985,7 +11388,7 @@
     },
     {
       "id": "m-e1e9fd2b",
-      "order": 63,
+      "order": 65,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -11168,7 +11571,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 64,
+      "order": 66,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -11343,7 +11746,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 65,
+      "order": 67,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -11527,7 +11930,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 66,
+      "order": 68,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -11710,7 +12113,7 @@
     },
     {
       "id": "m-947e63da",
-      "order": 67,
+      "order": 69,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "tts",
@@ -11887,7 +12290,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 68,
+      "order": 70,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "tts",
@@ -12064,7 +12467,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 69,
+      "order": 71,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -12245,7 +12648,7 @@
     },
     {
       "id": "m-3e80f6e2",
-      "order": 70,
+      "order": 72,
       "title": "ACE Music V1 Flash",
       "titleEn": "ACE Music V1 Flash",
       "category": "music",
@@ -12422,7 +12825,7 @@
     },
     {
       "id": "m-7ff856b7",
-      "order": 71,
+      "order": 73,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -12611,7 +13014,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 72,
+      "order": 74,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -12792,7 +13195,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 73,
+      "order": 75,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -12973,7 +13376,7 @@
     },
     {
       "id": "m-c7648048",
-      "order": 74,
+      "order": 76,
       "title": "PaddleOCR-VL 1.8",
       "titleEn": "PaddleOCR-VL 1.8",
       "category": "ocr",
@@ -13164,7 +13567,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 75,
+      "order": 77,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -13353,7 +13756,7 @@
     },
     {
       "id": "m-dcf6148f",
-      "order": 76,
+      "order": 78,
       "title": "YOLO26",
       "titleEn": "YOLO26",
       "category": "vision",
@@ -13536,7 +13939,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 77,
+      "order": 79,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -13715,7 +14118,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 78,
+      "order": 80,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -13888,7 +14291,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 79,
+      "order": 81,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -14071,7 +14474,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 80,
+      "order": 82,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -14260,7 +14663,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 81,
+      "order": 83,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -14439,7 +14842,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 82,
+      "order": 84,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -14626,7 +15029,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 83,
+      "order": 85,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -14806,7 +15209,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 84,
+      "order": 86,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -14983,7 +15386,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 85,
+      "order": 87,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -15166,6 +15569,37 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-26 03:01:01",
+      "appVersion": "2.3.560",
+      "prevAppVersion": "2.3.558",
+      "totalVisible": 87,
+      "added": [
+        {
+          "title": "GLM 5.4 TP4",
+          "titleEn": "GLM 5.4 TP4",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "WeMM-Video",
+          "titleEn": "WeMM-Video",
+          "categoryZh": "大语言模型"
+        },
+        {
+          "title": "Vidu-S3 Avatar Mini",
+          "titleEn": "Vidu-S3 Avatar Mini",
+          "categoryZh": "视频生成"
+        }
+      ],
+      "updated": [],
+      "removed": [
+        {
+          "title": "GLM 5.3 TP2",
+          "titleEn": "GLM 5.3 TP2",
+          "categoryZh": "大语言模型"
+        }
+      ]
+    },
     {
       "ts": "2026-12-25 15:37:01",
       "appVersion": "2.3.558",
@@ -17191,21 +17625,6 @@
           "categoryZh": "大语言模型"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-07 03:01:02",
-      "appVersion": "2.3.473",
-      "prevAppVersion": "2.3.469",
-      "totalVisible": 72,
-      "added": [
-        {
-          "title": "Qwen 4 35B A3B TP2",
-          "titleEn": "Qwen 4 35B A3B TP2",
-          "categoryZh": "大语言模型"
-        }
-      ],
-      "updated": [],
       "removed": []
     }
   ]
