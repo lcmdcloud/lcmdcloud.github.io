@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.556",
-  "appUpdatedAt": "2026-12-24 18:06:09",
-  "syncedAt": "2026-12-24 18:07:08",
-  "syncedTs": 1798106828,
+  "appVersion": "2.3.558",
+  "appUpdatedAt": "2026-12-25 03:00:12",
+  "syncedAt": "2026-12-25 15:37:10",
+  "syncedTs": 1798184230,
   "stats": {
     "visibleCount": 85,
     "totalCount": 85,
@@ -935,8 +935,8 @@
     {
       "id": "m-798e6e1d",
       "order": 6,
-      "title": "GLM 5.3 Full",
-      "titleEn": "GLM 5.3 Full",
+      "title": "GLM 5.3 TP2",
+      "titleEn": "GLM 5.3 TP2",
       "category": "llm",
       "categoryZh": "大语言模型",
       "categoryEn": "Large Language Models",
@@ -1011,8 +1011,8 @@
           "en": "744B full-scale flagship reasoning LLM running on dual X5 pods via smart SSD offloading."
         },
         "overview": {
-          "zh": "GLM 5.3 Full 是总参数高达 744B（激活 40B）的重量级满血版本，相比 Flash 版拥有更深厚的知识储备与更严密的复杂推理上限。通过智能显存与高速 SSD 协同卸载技术，仅用两台 X5 算力舱即可在本地跑起这一巨型旗舰模型（支持 40K 上下文），适合追求回答深度与推理质量优先于极限速度的任务。",
-          "en": "GLM 5.3 Full is the heavyweight 744B-parameter (40B active) flagship model offering deeper world knowledge and a higher reasoning ceiling than Flash variants. Smart VRAM + SSD collaborative offloading lets you run this massive model locally on just two X5 pods."
+          "zh": "GLM 5.3 TP2 是总参数高达 744B（激活 40B）的重量级满血版本，相比 Flash 版拥有更深厚的知识储备与更严密的复杂推理上限。通过智能显存与高速 SSD 协同卸载技术，仅用两台 X5 算力舱即可在本地跑起这一巨型旗舰模型（支持 40K 上下文），适合追求回答深度与推理质量优先于极限速度的任务。",
+          "en": "GLM 5.3 TP2 is the heavyweight 744B-parameter (40B active) flagship model offering deeper world knowledge and a higher reasoning ceiling than Flash variants. Smart VRAM + SSD collaborative offloading lets you run this massive model locally on just two X5 pods."
         },
         "scenarios": [
           {
@@ -15167,6 +15167,21 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-25 15:37:01",
+      "appVersion": "2.3.558",
+      "prevAppVersion": "2.3.556",
+      "totalVisible": 85,
+      "added": [],
+      "updated": [
+        {
+          "title": "GLM 5.3 TP2",
+          "titleEn": "GLM 5.3 TP2",
+          "categoryZh": "大语言模型"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-24 18:07:01",
       "appVersion": "2.3.556",
       "prevAppVersion": "2.3.555",
@@ -17191,21 +17206,6 @@
         }
       ],
       "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-06 12:58:01",
-      "appVersion": "2.3.469",
-      "prevAppVersion": "2.3.467",
-      "totalVisible": 71,
-      "added": [],
-      "updated": [
-        {
-          "title": "Qwen 4 35B A3B",
-          "titleEn": "Qwen 4 35B A3B",
-          "categoryZh": "大语言模型"
-        }
-      ],
       "removed": []
     }
   ]
