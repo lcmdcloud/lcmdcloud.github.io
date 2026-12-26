@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.562",
-  "appUpdatedAt": "2026-12-26 23:16:10",
-  "syncedAt": "2026-12-26 23:17:11",
-  "syncedTs": 1798298231,
+  "appVersion": "2.3.563",
+  "appUpdatedAt": "2026-12-27 03:00:40",
+  "syncedAt": "2026-12-27 03:01:10",
+  "syncedTs": 1798311670,
   "stats": {
     "visibleCount": 88,
     "totalCount": 88,
@@ -11943,9 +11943,25 @@
                 "zh": "短句合成",
                 "en": "Short TTS"
               },
+              "value": "0.32 / 0.37 s"
+            },
+            {
+              "key": "longUtter",
+              "label": {
+                "zh": "长句合成",
+                "en": "Long TTS"
+              },
+              "value": "1.39 / 1.54 s"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
               "value": {
-                "zh": "中 0.49s / 英 0.60s",
-                "en": "0.49s / 0.60s"
+                "zh": "8.9× 实时",
+                "en": "8.9× RT"
               }
             },
             {
@@ -11954,32 +11970,10 @@
                 "zh": "加速比",
                 "en": "Speedup"
               },
-              "value": {
-                "zh": "长句 4.62×",
-                "en": "Long 4.62×"
-              }
-            },
-            {
-              "key": "tasks",
-              "label": {
-                "zh": "内置任务",
-                "en": "Tasks"
-              },
-              "value": {
-                "zh": "多语种克隆",
-                "en": "Voice Clone"
-              }
-            },
-            {
-              "key": "modality",
-              "label": {
-                "zh": "支持模态",
-                "en": "Modality"
-              },
-              "value": "ZH / EN"
+              "value": "6.27×"
             }
           ],
-          "quant": "FP16 / FP32"
+          "quant": "NVFP4 + FP8"
         },
         "x3": {
           "metrics": [
@@ -11989,7 +11983,7 @@
                 "zh": "短句合成",
                 "en": "Short TTS"
               },
-              "value": "1.40 s"
+              "value": "0.89 / 1.04 s"
             },
             {
               "key": "longUtter",
@@ -11997,7 +11991,7 @@
                 "zh": "长句合成",
                 "en": "Long TTS"
               },
-              "value": "2.42 s"
+              "value": "2.55 / 3.00 s"
             },
             {
               "key": "rtf",
@@ -12005,7 +11999,10 @@
                 "zh": "实时倍率",
                 "en": "Real-Time"
               },
-              "value": "RTF 0.323"
+              "value": {
+                "zh": "4.6× 实时",
+                "en": "4.6× RT"
+              }
             },
             {
               "key": "speedup",
@@ -12013,10 +12010,10 @@
                 "zh": "加速比",
                 "en": "Speedup"
               },
-              "value": "3.52×"
+              "value": "6.54×"
             }
           ],
-          "quant": "BF16 + Triton"
+          "quant": "NVFP4 + BF16"
         }
       },
       "parameterSize": "0.8B",
@@ -12027,32 +12024,32 @@
           "en": "Edit & Clone"
         }
       ],
-      "description": "X5：短句合成 中 0.49s / 英 0.60s · 加速比 长句 4.62× · 内置任务 多语种克隆 · 支持模态 ZH / EN · FP16 / FP32\nX3：短句合成 1.40 s · 长句合成 2.42 s · 实时倍率 RTF 0.323 · 加速比 3.52× · BF16 + Triton",
-      "descriptionEn": "X5: Short TTS 0.49s / 0.60s · Speedup Long 4.62× · Tasks Voice Clone · Modality ZH / EN · FP16 / FP32\nX3: Short TTS 1.40 s · Long TTS 2.42 s · Real-Time RTF 0.323 · Speedup 3.52× · BF16 + Triton",
+      "description": "X5：短句合成 0.32 / 0.37 s · 长句合成 1.39 / 1.54 s · 实时倍率 8.9× 实时 · 加速比 6.27× · NVFP4 + FP8\nX3：短句合成 0.89 / 1.04 s · 长句合成 2.55 / 3.00 s · 实时倍率 4.6× 实时 · 加速比 6.54× · NVFP4 + BF16",
+      "descriptionEn": "X5: Short TTS 0.32 / 0.37 s · Long TTS 1.39 / 1.54 s · Real-Time 8.9× RT · Speedup 6.27× · NVFP4 + FP8\nX3: Short TTS 0.89 / 1.04 s · Long TTS 2.55 / 3.00 s · Real-Time 4.6× RT · Speedup 6.54× · NVFP4 + BF16",
       "precision": {
-        "thor": "FP16 / FP32",
-        "orin": "BF16 + Triton",
-        "zh": "FP16 / FP32 / BF16 + Triton",
-        "en": "FP16 / FP32 / BF16 + Triton"
+        "thor": "NVFP4 + FP8",
+        "orin": "NVFP4 + BF16",
+        "zh": "NVFP4 + FP8 / NVFP4 + BF16",
+        "en": "NVFP4 + FP8 / NVFP4 + BF16"
       },
       "intro": {
         "summary": {
-          "zh": "高还原度中英多语种音色克隆与表现力配音模型，不到半秒即可用目标音色合成短句",
-          "en": "0.8B high-fidelity multilingual voice cloning TTS model delivering fast sub-second short-utterance synthesis."
+          "zh": "高还原度五语种音色克隆与表现力配音模型，零 Python 原生引擎 0.3 秒级极速出音并直连 OpenAI v1 接口",
+          "en": "0.8B high-fidelity 5-language voice cloning TTS powered by a zero-Python C++20/CUDA engine (~0.32s short synthesis, OpenAI v1 compatible)."
         },
         "overview": {
-          "zh": "IndexTTS 2.5（0.8B）专注于“高音色相似度 + 强情感表现力 + 快速推理”的多语种声音克隆。在 X5 上合成一句克隆音色的中文短句仅需 0.49 秒、英文短句 0.60 秒，对参考音色的音质细节、咬字习惯和跨语种发音迁移还原度很高，非常适合对配音角色质感和出音速度都有要求的创作者。",
-          "en": "IndexTTS 2.5 (0.8B) focuses on high-similarity multilingual voice cloning with brisk synthesis speeds (~0.49s for Chinese and ~0.60s for English short utterances on X5). It captures vocal timbre and expressive delivery faithfully across languages."
+          "zh": "IndexTTS 2.5（0.8B）升级至零 Python 纯 C++20/CUDA 推理引擎 pico-indextts，支持中、英、日、西、阿五语种声音克隆、8 维情绪向量与 OpenAI v1 语音接口直连（自动识别语种）。在 X5 上中文短句仅需 0.32–0.42 秒、英文短句 0.37–0.47 秒（8.9× 实时，长句提速 6.3 倍），X3 上短句约 0.89 秒、长句超 4.5× 实时，且内存准入仅需 3.5 GiB。",
+          "en": "IndexTTS 2.5 (0.8B) runs on the zero-Python native C++20/CUDA engine pico-indextts, supporting ZH/EN/JA/ES/AR voice cloning, 8-D emotion vectors, and drop-in OpenAI v1 /v1/audio/speech compatibility with automatic language detection. Short utterances synthesize in ~0.32–0.47s on X5 (8.9× RT, 6.3× faster long passages) and ~0.89s on X3 (>4.5× RT) within a 3.5 GiB memory budget."
         },
         "scenarios": [
           {
             "title": {
-              "zh": "跨语种本人音色配音（中文音色说地道英文）",
-              "en": "Cross-Lingual Voice Cloning for Global Videos"
+              "zh": "跨语种本人音色配音（中/英/日/西/阿五语种迁移）",
+              "en": "Cross-Lingual 5-Language Voice Cloning"
             },
             "detail": {
-              "zh": "上传一段中文原声样本，即可让同一个人的嗓音流利朗读英文解说词，助力出海视频创作。",
-              "en": "Use a Chinese voice sample to narrate fluent English scripts (or vice versa) in the same creator's voice."
+              "zh": "上传一段原声样本，即可让同一嗓音自然朗读中、英、日、西、阿多语种解说词，助力出海视频创作。",
+              "en": "Use a single reference voice clip to narrate fluent Chinese, English, Japanese, Spanish, or Arabic scripts."
             }
           },
           {
@@ -12061,18 +12058,18 @@
               "en": "Character Acting for Games & Audio Dramas"
             },
             "detail": {
-              "zh": "高度保留参考音频的独特声线质感与情绪张力，且长句生成速度高达 3.5～4.6 倍加速。",
-              "en": "Preserve distinctive character timbres and emotional nuance across long dialogue scripts."
+              "zh": "高度保留参考音频的声线质感与情绪张力，长段落合成速度最高提速逾 6 倍（X5 达 8.9× 实时）。",
+              "en": "Preserve distinctive character timbres and emotional nuance across long scripts at up to 8.9× real-time."
             }
           },
           {
             "title": {
-              "zh": "低延迟定制音色语音助手",
-              "en": "Custom-Voice Interactive Assistants"
+              "zh": "OpenAI v1 兼容低延迟定制音色助手",
+              "en": "OpenAI-Compatible Custom-Voice Assistants"
             },
             "detail": {
-              "zh": "半秒级的短句克隆合成延迟，让你用喜欢的专属定制音色与本地 AI 实时畅聊。",
-              "en": "Sub-second short-sentence synthesis makes custom cloned voices practical for live conversational bots."
+              "zh": "原生兼容 OpenAI /v1/audio/speech（支持 tts-1 / alloy 等别名与自动语种检测），0.3 秒级短句延迟轻松接入各类 AI 客户端。",
+              "en": "Drop-in OpenAI /v1/audio/speech compatibility and ~0.3s short-utterance latency make custom voices effortless in existing apps."
             }
           }
         ]
@@ -12084,16 +12081,16 @@
       "hardware": [
         {
           "device": "thor",
-          "memoryGiB": 12,
-          "diskGiB": 24.6089,
+          "memoryGiB": 3.5,
+          "diskGiB": 7.4857,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
         },
         {
           "device": "orin",
-          "memoryGiB": 12,
-          "diskGiB": 15.6857,
+          "memoryGiB": 3.5,
+          "diskGiB": 7.4854,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
@@ -15744,6 +15741,21 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-27 03:01:01",
+      "appVersion": "2.3.563",
+      "prevAppVersion": "2.3.562",
+      "totalVisible": 88,
+      "added": [],
+      "updated": [
+        {
+          "title": "IndexTTS 2.5",
+          "titleEn": "IndexTTS 2.5",
+          "categoryZh": "语音合成"
+        }
+      ],
+      "removed": []
+    },
+    {
       "ts": "2026-12-26 23:17:01",
       "appVersion": "2.3.562",
       "prevAppVersion": "2.3.561",
@@ -17783,21 +17795,6 @@
           "categoryZh": "语音识别"
         }
       ],
-      "updated": [
-        {
-          "title": "Qwen 4 35B A3B",
-          "titleEn": "Qwen 4 35B A3B",
-          "categoryZh": "大语言模型"
-        }
-      ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-07 22:49:01",
-      "appVersion": "2.3.478",
-      "prevAppVersion": "2.3.477",
-      "totalVisible": 72,
-      "added": [],
       "updated": [
         {
           "title": "Qwen 4 35B A3B",
