@@ -3,16 +3,16 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.561",
-  "appUpdatedAt": "2026-12-26 18:59:49",
-  "syncedAt": "2026-12-26 19:00:10",
-  "syncedTs": 1798282810,
+  "appVersion": "2.3.562",
+  "appUpdatedAt": "2026-12-26 23:16:10",
+  "syncedAt": "2026-12-26 23:17:11",
+  "syncedTs": 1798298231,
   "stats": {
-    "visibleCount": 87,
-    "totalCount": 87,
+    "visibleCount": 88,
+    "totalCount": 88,
     "categoryCount": 22,
-    "thorCount": 87,
-    "orinCount": 73,
+    "thorCount": 88,
+    "orinCount": 74,
     "multiNodeCount": 11
   },
   "categories": [
@@ -91,7 +91,7 @@
       "zh": "语音合成",
       "en": "Speech Synthesis (TTS)",
       "shortEn": "TTS",
-      "visibleCount": 7
+      "visibleCount": 8
     },
     {
       "key": "music",
@@ -11387,8 +11387,182 @@
       "isNew": false
     },
     {
-      "id": "m-e1e9fd2b",
+      "id": "m-be0d2e80",
       "order": 65,
+      "title": "Breeze TTS 2",
+      "titleEn": "Breeze TTS 2",
+      "category": "tts",
+      "categoryZh": "语音合成",
+      "categoryEn": "Speech Synthesis (TTS)",
+      "categoryShortEn": "TTS",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "ttfa",
+              "label": {
+                "zh": "首音延迟",
+                "en": "TTFA"
+              },
+              "value": "150.7 ms"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
+              "value": {
+                "zh": "0.828 (15.1 fps)",
+                "en": "0.828 (15.1 fps)"
+              }
+            },
+            {
+              "key": "conc4",
+              "label": {
+                "zh": "4并发",
+                "en": "4-Way"
+              },
+              "value": {
+                "zh": "4用例 0.891 RT",
+                "en": "4-case 0.891 RT"
+              }
+            },
+            {
+              "key": "maxSpec",
+              "label": {
+                "zh": "最高规格",
+                "en": "Max Spec"
+              },
+              "value": "24kHz · 12.5Hz"
+            }
+          ],
+          "quant": "BF16 原权重（零量化）"
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "ttfa",
+              "label": {
+                "zh": "首音延迟",
+                "en": "TTFA"
+              },
+              "value": "286.6 ms"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
+              "value": {
+                "zh": "1.432 (8.7 fps)",
+                "en": "1.432 (8.7 fps)"
+              }
+            },
+            {
+              "key": "shortUtter",
+              "label": {
+                "zh": "短句合成",
+                "en": "Short TTS"
+              },
+              "value": "7.50 GiB"
+            },
+            {
+              "key": "maxSpec",
+              "label": {
+                "zh": "最高规格",
+                "en": "Max Spec"
+              },
+              "value": "24kHz · 12.5Hz"
+            }
+          ],
+          "quant": "BF16 + TF32 Codec"
+        }
+      },
+      "parameterSize": "3.8B",
+      "capabilities": [
+        {
+          "id": "creativeEdit",
+          "zh": "编辑 / 克隆",
+          "en": "Edit & Clone"
+        }
+      ],
+      "description": "X5：首音延迟 150.7 ms · 实时倍率 0.828 (15.1 fps) · 4并发 4用例 0.891 RT · 最高规格 24kHz · 12.5Hz · BF16 原权重（零量化）\nX3：首音延迟 286.6 ms · 实时倍率 1.432 (8.7 fps) · 短句合成 7.50 GiB · 最高规格 24kHz · 12.5Hz · BF16 + TF32 Codec",
+      "descriptionEn": "X5: TTFA 150.7 ms · Real-Time 0.828 (15.1 fps) · 4-Way 4-case 0.891 RT · Max Spec 24kHz · 12.5Hz · BF16 原权重（零量化）\nX3: TTFA 286.6 ms · Real-Time 1.432 (8.7 fps) · Short TTS 7.50 GiB · Max Spec 24kHz · 12.5Hz · BF16 + TF32 Codec",
+      "precision": {
+        "thor": "BF16 原权重（零量化）",
+        "orin": "BF16 + TF32 Codec",
+        "zh": "BF16 原权重（零量化） / BF16 + TF32 Codec",
+        "en": "BF16 原权重（零量化） / BF16 + TF32 Codec"
+      },
+      "intro": {
+        "summary": {
+          "zh": "支持音色设计、零样本音色克隆、情感语气控制与笑声/叹气等内联副语言事件的中英双语低延迟流式语音合成模型",
+          "en": "Bilingual EN/ZH real-time streaming TTS supporting voice design, voice cloning, voice direction, and inline vocal events."
+        },
+        "overview": {
+          "zh": "Breeze TTS 2（BreezeBlue）是一款专为实时交互设计的中英双语 24kHz 流式语音合成模型。无需参考音频即可通过自然语言描述生成全新音色（Voice Design），也支持参考音频零样本克隆（Voice Clone）和情感语气控制（Voice Direction），并可直接用 (laugh) / [笑]、(sigh) / [叹气] 等标记触发自然副语言表达。当前版本采用全无损 BF16 原权重（零量化）。",
+          "en": "Breeze TTS 2 by BreezeBlue is a bilingual EN/ZH 24kHz streaming TTS model built for real-time interaction. It supports reference-free Voice Design from natural-language prompts, zero-shot Voice Cloning, Voice Direction for tone and emotion, and inline vocal events such as (laugh)/[笑] and (sigh)/[叹气], running with full lossless BF16 weights."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "实时语音对话与低延迟播报",
+              "en": "Real-Time Voice Assistants"
+            },
+            "detail": {
+              "zh": "X5 上首包音频仅 150.7 ms，稳定超越 12.5 Hz 实时线（RTF 0.828），适合即时交互语音助手。",
+              "en": "150.7 ms TTFA and RTF 0.828 on X5 enable responsive conversational agents."
+            }
+          },
+          {
+            "title": {
+              "zh": "文本定制音色与情绪演绎",
+              "en": "Prompt-Based Voice Design & Emotion"
+            },
+            "detail": {
+              "zh": "无需录制干声即可用自然语言描述定制年轻/成熟、温柔/严肃等声音，并加入笑声与叹气。",
+              "en": "Create custom voices from text descriptions and steer tone with inline vocal events."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/breeze-tts-2-cover-BIFEdSCN.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 10.5,
+          "diskGiB": 19.68,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 10.5,
+          "diskGiB": 19.68,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-26 23:17:01",
+      "isNew": true
+    },
+    {
+      "id": "m-e1e9fd2b",
+      "order": 66,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -11571,7 +11745,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 66,
+      "order": 67,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -11746,7 +11920,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 67,
+      "order": 68,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -11930,7 +12104,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 68,
+      "order": 69,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -12113,7 +12287,7 @@
     },
     {
       "id": "m-947e63da",
-      "order": 69,
+      "order": 70,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "tts",
@@ -12290,7 +12464,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 70,
+      "order": 71,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "tts",
@@ -12467,7 +12641,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 71,
+      "order": 72,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -12648,7 +12822,7 @@
     },
     {
       "id": "m-3e80f6e2",
-      "order": 72,
+      "order": 73,
       "title": "ACE Music V1 Flash",
       "titleEn": "ACE Music V1 Flash",
       "category": "music",
@@ -12825,7 +12999,7 @@
     },
     {
       "id": "m-7ff856b7",
-      "order": 73,
+      "order": 74,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -13014,7 +13188,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 74,
+      "order": 75,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -13195,7 +13369,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 75,
+      "order": 76,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -13376,7 +13550,7 @@
     },
     {
       "id": "m-c7648048",
-      "order": 76,
+      "order": 77,
       "title": "PaddleOCR-VL 1.8",
       "titleEn": "PaddleOCR-VL 1.8",
       "category": "ocr",
@@ -13567,7 +13741,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 77,
+      "order": 78,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -13756,7 +13930,7 @@
     },
     {
       "id": "m-dcf6148f",
-      "order": 78,
+      "order": 79,
       "title": "YOLO26",
       "titleEn": "YOLO26",
       "category": "vision",
@@ -13939,7 +14113,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 79,
+      "order": 80,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -14118,7 +14292,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 80,
+      "order": 81,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -14291,7 +14465,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 81,
+      "order": 82,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -14474,7 +14648,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 82,
+      "order": 83,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -14663,7 +14837,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 83,
+      "order": 84,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -14842,7 +15016,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 84,
+      "order": 85,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -15029,7 +15203,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 85,
+      "order": 86,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -15209,7 +15383,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 86,
+      "order": 87,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -15386,7 +15560,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 87,
+      "order": 88,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -15569,6 +15743,21 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-26 23:17:01",
+      "appVersion": "2.3.562",
+      "prevAppVersion": "2.3.561",
+      "totalVisible": 88,
+      "added": [
+        {
+          "title": "Breeze TTS 2",
+          "titleEn": "Breeze TTS 2",
+          "categoryZh": "语音合成"
+        }
+      ],
+      "updated": [],
+      "removed": []
+    },
     {
       "ts": "2026-12-26 19:00:02",
       "appVersion": "2.3.561",
@@ -17616,15 +17805,6 @@
           "categoryZh": "大语言模型"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-07 19:21:01",
-      "appVersion": "2.3.477",
-      "prevAppVersion": "2.3.474",
-      "totalVisible": 72,
-      "added": [],
-      "updated": [],
       "removed": []
     }
   ]
