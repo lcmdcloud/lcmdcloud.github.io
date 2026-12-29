@@ -3,10 +3,10 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.574",
-  "appUpdatedAt": "2026-12-29 15:25:26",
-  "syncedAt": "2026-12-29 15:26:14",
-  "syncedTs": 1798529174,
+  "appVersion": "2.3.575",
+  "appUpdatedAt": "2026-12-29 16:24:56",
+  "syncedAt": "2026-12-29 16:25:11",
+  "syncedTs": 1798532711,
   "stats": {
     "visibleCount": 88,
     "totalCount": 88,
@@ -15856,6 +15856,15 @@
   ],
   "changelog": [
     {
+      "ts": "2026-12-29 16:25:01",
+      "appVersion": "2.3.575",
+      "prevAppVersion": "2.3.574",
+      "totalVisible": 88,
+      "added": [],
+      "updated": [],
+      "removed": []
+    },
+    {
       "ts": "2026-12-29 15:26:01",
       "appVersion": "2.3.574",
       "prevAppVersion": "2.3.570",
@@ -17922,47 +17931,6 @@
       "totalVisible": 77,
       "added": [],
       "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-09 03:01:01",
-      "appVersion": "2.3.486",
-      "prevAppVersion": "2.3.483",
-      "totalVisible": 77,
-      "added": [
-        {
-          "title": "Fun-ASR-Nano-2512",
-          "titleEn": "Fun-ASR-Nano-2512",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Paraformer-zh",
-          "titleEn": "Paraformer-zh",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Wav2Vec2-XLSR-53 IPA",
-          "titleEn": "Wav2Vec2-XLSR-53 IPA",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Fun-CosyVoice3-0.5B",
-          "titleEn": "Fun-CosyVoice3-0.5B",
-          "categoryZh": "语音合成"
-        }
-      ],
-      "updated": [
-        {
-          "title": "SenseVoiceSmall Q4_K",
-          "titleEn": "SenseVoiceSmall Q4_K",
-          "categoryZh": "语音识别"
-        },
-        {
-          "title": "Cohere Transcribe 2",
-          "titleEn": "Cohere Transcribe 2",
-          "categoryZh": "语音识别"
-        }
-      ],
       "removed": []
     }
   ]
