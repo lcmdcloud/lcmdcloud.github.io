@@ -3,16 +3,16 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.570",
-  "appUpdatedAt": "2026-12-28 19:59:51",
-  "syncedAt": "2026-12-28 20:59:11",
-  "syncedTs": 1798462751,
+  "appVersion": "2.3.574",
+  "appUpdatedAt": "2026-12-29 15:25:26",
+  "syncedAt": "2026-12-29 15:26:14",
+  "syncedTs": 1798529174,
   "stats": {
-    "visibleCount": 87,
-    "totalCount": 87,
+    "visibleCount": 88,
+    "totalCount": 88,
     "categoryCount": 26,
-    "thorCount": 87,
-    "orinCount": 74,
+    "thorCount": 88,
+    "orinCount": 75,
     "multiNodeCount": 11
   },
   "categories": [
@@ -154,7 +154,7 @@
       "zh": "多模态决策",
       "en": "Multimodal Decisions",
       "shortEn": "Decision",
-      "visibleCount": 1
+      "visibleCount": 2
     },
     {
       "key": "embedding",
@@ -11691,7 +11691,7 @@
                 "zh": "首音延迟",
                 "en": "TTFA"
               },
-              "value": "150.7 ms"
+              "value": "57.0 ms"
             },
             {
               "key": "rtf",
@@ -11700,8 +11700,8 @@
                 "en": "Real-Time"
               },
               "value": {
-                "zh": "0.828 (15.1 fps)",
-                "en": "0.828 (15.1 fps)"
+                "zh": "0.306 (3.27× 实时)",
+                "en": "0.306 (3.27× RT)"
               }
             },
             {
@@ -11711,8 +11711,8 @@
                 "en": "4-Way"
               },
               "value": {
-                "zh": "4用例 0.891 RT",
-                "en": "4-case 0.891 RT"
+                "zh": "10.13× 实时",
+                "en": "10.13× RT"
               }
             },
             {
@@ -11724,7 +11724,7 @@
               "value": "24kHz · 12.5Hz"
             }
           ],
-          "quant": "BF16 原权重（零量化）"
+          "quant": "NVFP4 + FP8"
         },
         "x3": {
           "metrics": [
@@ -11734,7 +11734,7 @@
                 "zh": "首音延迟",
                 "en": "TTFA"
               },
-              "value": "286.6 ms"
+              "value": "101.0 ms"
             },
             {
               "key": "rtf",
@@ -11743,17 +11743,17 @@
                 "en": "Real-Time"
               },
               "value": {
-                "zh": "1.432 (8.7 fps)",
-                "en": "1.432 (8.7 fps)"
+                "zh": "0.546 (1.83× 实时)",
+                "en": "0.546 (1.83× RT)"
               }
             },
             {
-              "key": "shortUtter",
+              "key": "speedup",
               "label": {
-                "zh": "短句合成",
-                "en": "Short TTS"
+                "zh": "加速比",
+                "en": "Speedup"
               },
-              "value": "7.50 GiB"
+              "value": "2.6×"
             },
             {
               "key": "maxSpec",
@@ -11764,7 +11764,7 @@
               "value": "24kHz · 12.5Hz"
             }
           ],
-          "quant": "BF16 + TF32 Codec"
+          "quant": "NVFP4 + FP8"
         }
       },
       "parameterSize": "3.8B",
@@ -11775,13 +11775,13 @@
           "en": "Edit & Clone"
         }
       ],
-      "description": "X5：首音延迟 150.7 ms · 实时倍率 0.828 (15.1 fps) · 4并发 4用例 0.891 RT · 最高规格 24kHz · 12.5Hz · BF16 原权重（零量化）\nX3：首音延迟 286.6 ms · 实时倍率 1.432 (8.7 fps) · 短句合成 7.50 GiB · 最高规格 24kHz · 12.5Hz · BF16 + TF32 Codec",
-      "descriptionEn": "X5: TTFA 150.7 ms · Real-Time 0.828 (15.1 fps) · 4-Way 4-case 0.891 RT · Max Spec 24kHz · 12.5Hz · BF16 原权重（零量化）\nX3: TTFA 286.6 ms · Real-Time 1.432 (8.7 fps) · Short TTS 7.50 GiB · Max Spec 24kHz · 12.5Hz · BF16 + TF32 Codec",
+      "description": "X5：首音延迟 57.0 ms · 实时倍率 0.306 (3.27× 实时) · 4并发 10.13× 实时 · 最高规格 24kHz · 12.5Hz · NVFP4 + FP8\nX3：首音延迟 101.0 ms · 实时倍率 0.546 (1.83× 实时) · 加速比 2.6× · 最高规格 24kHz · 12.5Hz · NVFP4 + FP8",
+      "descriptionEn": "X5: TTFA 57.0 ms · Real-Time 0.306 (3.27× RT) · 4-Way 10.13× RT · Max Spec 24kHz · 12.5Hz · NVFP4 + FP8\nX3: TTFA 101.0 ms · Real-Time 0.546 (1.83× RT) · Speedup 2.6× · Max Spec 24kHz · 12.5Hz · NVFP4 + FP8",
       "precision": {
-        "thor": "BF16 原权重（零量化）",
-        "orin": "BF16 + TF32 Codec",
-        "zh": "BF16 原权重（零量化） / BF16 + TF32 Codec",
-        "en": "BF16 原权重（零量化） / BF16 + TF32 Codec"
+        "thor": "NVFP4 + FP8",
+        "orin": "NVFP4 + FP8",
+        "zh": "NVFP4 + FP8",
+        "en": "NVFP4 + FP8"
       },
       "intro": {
         "summary": {
@@ -11789,18 +11789,18 @@
           "en": "Bilingual EN/ZH real-time streaming TTS supporting voice design, voice cloning, voice direction, and inline vocal events."
         },
         "overview": {
-          "zh": "Breeze TTS 2（BreezeBlue）是一款专为实时交互设计的中英双语 24kHz 流式语音合成模型。无需参考音频即可通过自然语言描述生成全新音色（Voice Design），也支持参考音频零样本克隆（Voice Clone）和情感语气控制（Voice Direction），并可直接用 (laugh) / [笑]、(sigh) / [叹气] 等标记触发自然副语言表达。当前版本采用全无损 BF16 原权重（零量化）。",
-          "en": "Breeze TTS 2 by BreezeBlue is a bilingual EN/ZH 24kHz streaming TTS model built for real-time interaction. It supports reference-free Voice Design from natural-language prompts, zero-shot Voice Cloning, Voice Direction for tone and emotion, and inline vocal events such as (laugh)/[笑] and (sigh)/[叹气], running with full lossless BF16 weights."
+          "zh": "Breeze TTS 2（BreezeBlue）是一款专为实时交互设计的中英双语 24kHz 流式语音合成模型。无需参考音频即可通过自然语言描述生成全新音色（Voice Design），也支持参考音频零样本克隆（Voice Clone）和情感语气控制（Voice Direction），并可直接用 (laugh) / [笑]、(sigh) / [叹气] 等标记触发自然副语言表达。v0.2.0 升级为纯 C++20/CUDA 轻量原生引擎（NVFP4 + FP8 混合精度），统一内存预算降至 5.66 GiB，经 156 条全精度 ASR 客观评测验证英文 WER 0.00%、中文 CER 0.92%（零截断与失控）。",
+          "en": "Breeze TTS 2 by BreezeBlue is a bilingual EN/ZH 24kHz streaming TTS model built for real-time interaction. It supports reference-free Voice Design from natural-language prompts, zero-shot Voice Cloning, Voice Direction for tone and emotion, and inline vocal events such as (laugh) and (sigh). Version 0.2.0 runs on a slim pure C++20/CUDA native engine (NVFP4 + FP8) with a 5.66 GiB unified-memory budget and ASR-verified speech quality (0.00% EN WER, 0.92% ZH CER across 156 utterances)."
         },
         "scenarios": [
           {
             "title": {
-              "zh": "实时语音对话与低延迟播报",
-              "en": "Real-Time Voice Assistants"
+              "zh": "超低延迟实时语音对话与多路并发播报",
+              "en": "Ultra-Low-Latency Assistants & Concurrent Streaming"
             },
             "detail": {
-              "zh": "X5 上首包音频仅 150.7 ms，稳定超越 12.5 Hz 实时线（RTF 0.828），适合即时交互语音助手。",
-              "en": "150.7 ms TTFA and RTF 0.828 on X5 enable responsive conversational agents."
+              "zh": "X5 上首包音频仅 57 ms、长文达 3.27× 实时、4 路并发达 10.13× 实时；X3（JP6/JP7）首包 101 ms 并稳定超越 1.8× 实时，适合即时交互语音助手与多路服务。",
+              "en": "57 ms TTFA, 3.27× real-time single-stream, and 10.13× RT at 4-way concurrency on X5 (101 ms TTFA / 1.83× RT on X3 JP6 & JP7)."
             }
           },
           {
@@ -11809,8 +11809,18 @@
               "en": "Prompt-Based Voice Design & Emotion"
             },
             "detail": {
-              "zh": "无需录制干声即可用自然语言描述定制年轻/成熟、温柔/严肃等声音，并加入笑声与叹气。",
-              "en": "Create custom voices from text descriptions and steer tone with inline vocal events."
+              "zh": "无需录制干声即可用自然语言描述定制年轻/成熟、温柔/严肃等声音，并加入笑声与叹气等副语言表达。",
+              "en": "Create custom voices from natural-language prompts and steer tone with inline vocal events."
+            }
+          },
+          {
+            "title": {
+              "zh": "零样本音色克隆与 OpenAI TTS 兼容接入",
+              "en": "Zero-Shot Cloning & OpenAI-Compatible API"
+            },
+            "detail": {
+              "zh": "上传几秒参考音频即可零样本克隆音色并叠加情感指导，同时兼容标准 OpenAI /v1/audio/speech 接口与流式输出。",
+              "en": "Clone any speaker from a short reference clip with optional emotion direction over a standard OpenAI /v1/audio/speech streaming endpoint."
             }
           }
         ]
@@ -11822,16 +11832,16 @@
       "hardware": [
         {
           "device": "thor",
-          "memoryGiB": 10.5,
-          "diskGiB": 19.68,
+          "memoryGiB": 5.7,
+          "diskGiB": 7.8,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
         },
         {
           "device": "orin",
-          "memoryGiB": 10.5,
-          "diskGiB": 19.68,
+          "memoryGiB": 5.7,
+          "diskGiB": 7.8,
           "diskLowerBound": true,
           "perDevice": false,
           "cpuOnly": false
@@ -14214,8 +14224,187 @@
       "isNew": false
     },
     {
-      "id": "m-46818159",
+      "id": "m-82fd1ada",
       "order": 80,
+      "title": "H2O-Lightning-4B",
+      "titleEn": "H2O-Lightning-4B",
+      "category": "decision",
+      "categoryZh": "多模态决策",
+      "categoryEn": "Multimodal Decisions",
+      "categoryShortEn": "Decision",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "10,674 tok/s"
+            },
+            {
+              "key": "conc8",
+              "label": {
+                "zh": "8并发",
+                "en": "8-Way"
+              },
+              "value": "11,719 tok/s"
+            },
+            {
+              "key": "imageLat",
+              "label": {
+                "zh": "图像延迟",
+                "en": "Image"
+              },
+              "value": "79 / 246 ms"
+            },
+            {
+              "key": "videoLat",
+              "label": {
+                "zh": "视频延迟",
+                "en": "Video"
+              },
+              "value": "87 / 129 ms"
+            }
+          ],
+          "quant": "BF16",
+          "context": "16K–128K",
+          "ttftMs": 95.94
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "3,580 tok/s"
+            },
+            {
+              "key": "conc8",
+              "label": {
+                "zh": "8并发",
+                "en": "8-Way"
+              },
+              "value": "3,760 tok/s"
+            },
+            {
+              "key": "imageLat",
+              "label": {
+                "zh": "图像延迟",
+                "en": "Image"
+              },
+              "value": "129 / 774 ms"
+            },
+            {
+              "key": "videoLat",
+              "label": {
+                "zh": "视频延迟",
+                "en": "Video"
+              },
+              "value": "213 / 401 ms"
+            }
+          ],
+          "quant": "BF16",
+          "context": "16K–128K",
+          "ttftMs": 286.04
+        }
+      },
+      "parameterSize": "4B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        }
+      ],
+      "description": "X5：Prefill 10,674 tok/s · 8并发 11,719 tok/s · 图像延迟 79 / 246 ms · 视频延迟 87 / 129 ms · 16K–128K 上下文 · BF16\nX3：Prefill 3,580 tok/s · 8并发 3,760 tok/s · 图像延迟 129 / 774 ms · 视频延迟 213 / 401 ms · 16K–128K 上下文 · BF16",
+      "descriptionEn": "X5: Prefill 10,674 tok/s · 8-Way 11,719 tok/s · Image 79 / 246 ms · Video 87 / 129 ms · 16K–128K context · BF16\nX3: Prefill 3,580 tok/s · 8-Way 3,760 tok/s · Image 129 / 774 ms · Video 213 / 401 ms · 16K–128K context · BF16",
+      "precision": {
+        "thor": "BF16",
+        "orin": "BF16",
+        "zh": "BF16",
+        "en": "BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "纯 Rust + CUDA 自研推理引擎的 4B 极速决策与判别模型，无损 BF16 + FP32 累加，支持双向决策与可选 causal 前缀缓存",
+          "en": "Pure Rust + CUDA 4B high-speed decision engine with lossless BF16 weights, FP32 SSM accumulation, bidirectional default mode, and opt-in causal prefix caching."
+        },
+        "overview": {
+          "zh": "H2O-Lightning-4B 采用纯 Rust + CUDA 原生推理引擎（Thor sm_110a / Orin sm_87，零 Python 运行时），完整保留 BF16 权重精度与 FP32 SSM 累加。默认使用 bidirectional 注意力对齐校准头精度，同时支持按请求传入 attention_mode: causal 开启无损前缀缓存（KV + GDN SSM + Conv1D tail）加速同文档多问。",
+          "en": "H2O-Lightning-4B runs on a pure Rust + CUDA native engine (Thor sm_110a / Orin sm_87, zero Python runtime) with lossless BF16 weights and FP32 SSM accumulation. It defaults to bidirectional attention matching the CalHead calibrator and supports opt-in causal prefix caching (KV + GDN SSM + Conv1D tail) for multi-question document scoring."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "海量候选段落高吞吐初筛与打分",
+              "en": "High-Throughput Candidate Filtering & Scoring"
+            },
+            "detail": {
+              "zh": "支持动态微批（10ms 窗口 / 8192 tokens），Thor 8 路并发吞吐达 11,719 tok/s，快速完成大规模候选文本重排与判断。",
+              "en": "Dynamic micro-batching (10ms window / 8192 tokens) reaches 11,719 tok/s at batch 8 on Thor for rapid large-scale ranking and filtering."
+            }
+          },
+          {
+            "title": {
+              "zh": "同文档连续多问极速审阅（causal 前缀缓存）",
+              "en": "Multi-Question Document Review (Causal Prefix Cache)"
+            },
+            "detail": {
+              "zh": "按请求开启 attention_mode: causal 后自动复用文档 KV 与 GDN SSM 状态，重复前缀提速约 2.7×–3.6×。",
+              "en": "Opting into attention_mode: causal reuses document KV and GDN SSM states automatically, speeding up repeated-prefix questions by ~2.7x–3.6x."
+            }
+          },
+          {
+            "title": {
+              "zh": "重复问题毫秒级内存缓存直返",
+              "en": "Sub-Millisecond Lossless LRU Decision Cache"
+            },
+            "detail": {
+              "zh": "内置无损 LRU 决策结果缓存（默认 4096 条），相同输入与选项命中后 <1ms 返回。",
+              "en": "Built-in lossless LRU result cache (4096 entries by default) serves identical queries in under 1ms."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/h2o-lightning-4b-DqhZug2b.png",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 16,
+          "diskGiB": 9.8,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 16,
+          "diskGiB": 9.8,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-29 15:26:01",
+      "isNew": true
+    },
+    {
+      "id": "m-46818159",
+      "order": 81,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -14388,7 +14577,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 81,
+      "order": 82,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -14571,7 +14760,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 82,
+      "order": 83,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -14760,7 +14949,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 83,
+      "order": 84,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -14939,7 +15128,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 84,
+      "order": 85,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -15126,7 +15315,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 85,
+      "order": 86,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -15306,7 +15495,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 86,
+      "order": 87,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -15483,7 +15672,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 87,
+      "order": 88,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -15666,6 +15855,27 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-29 15:26:01",
+      "appVersion": "2.3.574",
+      "prevAppVersion": "2.3.570",
+      "totalVisible": 88,
+      "added": [
+        {
+          "title": "H2O-Lightning-4B",
+          "titleEn": "H2O-Lightning-4B",
+          "categoryZh": "多模态决策"
+        }
+      ],
+      "updated": [
+        {
+          "title": "Breeze TTS 2",
+          "titleEn": "Breeze TTS 2",
+          "categoryZh": "语音合成"
+        }
+      ],
+      "removed": []
+    },
     {
       "ts": "2026-12-28 20:04:01",
       "appVersion": "2.3.570",
@@ -17751,21 +17961,6 @@
           "title": "Cohere Transcribe 2",
           "titleEn": "Cohere Transcribe 2",
           "categoryZh": "语音识别"
-        }
-      ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-08 17:17:01",
-      "appVersion": "2.3.483",
-      "prevAppVersion": "2.3.482",
-      "totalVisible": 73,
-      "added": [],
-      "updated": [
-        {
-          "title": "DeepSeek V4.1 Flash 1017 未审查版 TP4",
-          "titleEn": "DeepSeek V4.1 Flash 1017 Uncensored TP4",
-          "categoryZh": "大语言模型"
         }
       ],
       "removed": []
