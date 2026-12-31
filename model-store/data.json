@@ -3,16 +3,16 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.577",
-  "appUpdatedAt": "2026-12-31 16:43:17",
-  "syncedAt": "2026-12-31 16:44:15",
-  "syncedTs": 1798706655,
+  "appVersion": "2.3.579",
+  "appUpdatedAt": "2026-12-31 21:20:05",
+  "syncedAt": "2026-12-31 21:21:12",
+  "syncedTs": 1798723272,
   "stats": {
-    "visibleCount": 95,
-    "totalCount": 95,
+    "visibleCount": 96,
+    "totalCount": 96,
     "categoryCount": 26,
-    "thorCount": 95,
-    "orinCount": 82,
+    "thorCount": 96,
+    "orinCount": 83,
     "multiNodeCount": 11
   },
   "categories": [
@@ -140,7 +140,7 @@
       "zh": "文字识别",
       "en": "Text Recognition (OCR)",
       "shortEn": "OCR",
-      "visibleCount": 4
+      "visibleCount": 5
     },
     {
       "key": "vision",
@@ -13693,8 +13693,189 @@
       "isNew": false
     },
     {
-      "id": "m-08da84f7",
+      "id": "m-fb741239",
       "order": 77,
+      "title": "MinerU 4.5",
+      "titleEn": "MinerU 4.5",
+      "category": "ocr",
+      "categoryZh": "文字识别",
+      "categoryEn": "Text Recognition (OCR)",
+      "categoryShortEn": "OCR",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "singlePage",
+              "label": {
+                "zh": "单页解析",
+                "en": "Single Page"
+              },
+              "value": "71.47 ms"
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": {
+                "zh": "13.99 页/s",
+                "en": "13.99 pg/s"
+              }
+            },
+            {
+              "key": "lmSpeed",
+              "label": {
+                "zh": "LM 解码",
+                "en": "LM Decode"
+              },
+              "value": "238.2 tok/s"
+            },
+            {
+              "key": "speedup",
+              "label": {
+                "zh": "加速比",
+                "en": "Speedup"
+              },
+              "value": "1.97×"
+            }
+          ],
+          "quant": "FP32 / FP16 / BF16"
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "singlePage",
+              "label": {
+                "zh": "单页解析",
+                "en": "Single Page"
+              },
+              "value": "97.92 ms"
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": {
+                "zh": "10.21 页/s",
+                "en": "10.21 pg/s"
+              }
+            },
+            {
+              "key": "lmSpeed",
+              "label": {
+                "zh": "LM 解码",
+                "en": "LM Decode"
+              },
+              "value": "151.0 tok/s"
+            },
+            {
+              "key": "speedup",
+              "label": {
+                "zh": "加速比",
+                "en": "Speedup"
+              },
+              "value": "2.00×"
+            }
+          ],
+          "quant": "FP32 / FP16 / BF16"
+        }
+      },
+      "parameterSize": "411 MB / +1.2B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        }
+      ],
+      "description": "X5：单页解析 71.47 ms · 并发吞吐 13.99 页/s · LM 解码 238.2 tok/s · 加速比 1.97× · FP32 / FP16 / BF16\nX3：单页解析 97.92 ms · 并发吞吐 10.21 页/s · LM 解码 151.0 tok/s · 加速比 2.00× · FP32 / FP16 / BF16",
+      "descriptionEn": "X5: Single Page 71.47 ms · Throughput 13.99 pg/s · LM Decode 238.2 tok/s · Speedup 1.97× · FP32 / FP16 / BF16\nX3: Single Page 97.92 ms · Throughput 10.21 pg/s · LM Decode 151.0 tok/s · Speedup 2.00× · FP32 / FP16 / BF16",
+      "precision": {
+        "thor": "FP32 / FP16 / BF16",
+        "orin": "FP32 / FP16 / BF16",
+        "zh": "FP32 / FP16 / BF16",
+        "en": "FP32 / FP16 / BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "纯 Rust + CUDA 自研推理引擎的极速零损文档解析模型，支持 Basic / Standard 双档按需部署",
+          "en": "Pure Rust + CUDA zero-loss document parsing engine with per-tier on-demand Basic / Standard deployment."
+        },
+        "overview": {
+          "zh": "MinerU 4.5 采用完全自研的纯 Rust + CUDA（零 Python）推理引擎，提供双档按需下载：Basic 档（411 MB 小模型组合，严格 FP32 零损）完整流程（版面+检测+识别）实现 Thor 71.47ms/页（13.99 页/s，20.38x）、Orin 97.92ms/页（10.21 页/s，30.13x），其中纯 OCR 检测+识别仅 12.76 / 22.68 ms；Standard 档按需叠加 MinerU2.5-Pro-2605-1.2B VLM（BF16 + FP32 累加零损），实测解码吞吐达 Thor 238.2 tok/s、Orin 151.0 tok/s，并配备独立模型双源下载。",
+          "en": "MinerU 4.5 runs on a pure Rust + CUDA (zero-Python) inference engine with per-tier on-demand downloads: Basic (411 MB compact models, strict FP32 zero-loss) full pipeline (layout + det + rec) delivers 71.47 ms/page on Thor (13.99 pg/s, 20.38x) and 97.92 ms/page on Orin (10.21 pg/s, 30.13x), with pure OCR det+rec at 12.76 / 22.68 ms; Standard optionally adds MinerU2.5-Pro-2605-1.2B (strict zero-loss BF16 + FP32 accum) reaching 238.2 tok/s on Thor and 151.0 tok/s on Orin."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "海量 PDF / 扫描件毫秒级高速解析（Basic 档）",
+              "en": "Ultra-Fast Bulk PDF & Scan Parsing (Basic)"
+            },
+            "detail": {
+              "zh": "仅需 411 MB 小模型与约 500 MB 运行镜像，极速完成版面分析、OCR 检测识别、公式与印章识别。",
+              "en": "411 MB compact model suite with a ~500 MB distroless image for layout, OCR, formula, and seal recognition."
+            }
+          },
+          {
+            "title": {
+              "zh": "复杂论文、跨页表格与公式高精度转 Markdown（Standard 档）",
+              "en": "High-Accuracy Complex Layout & Formulas (Standard)"
+            },
+            "detail": {
+              "zh": "按需叠加 MinerU2.5-Pro-2605-1.2B 自研引擎，BF16 + FP32 累加零损，冷启动小于 1 秒。",
+              "en": "Optionally adds MinerU2.5-Pro-2605-1.2B on the native engine with strict zero-loss BF16 + FP32 accum and sub-1s cold start."
+            }
+          },
+          {
+            "title": {
+              "zh": "极简低内存、零 Python 依赖边缘部署",
+              "en": "Zero-Python, Low-Memory Edge Deployment"
+            },
+            "detail": {
+              "zh": "FROM scratch 极简容器镜像，无 Python / PyTorch 运行时开销，适合高并发与多服务共存的边缘设备。",
+              "en": "Distroless FROM scratch container with no Python/PyTorch overhead, ideal for multi-model edge boxes."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/mineru45-BICqGMAC.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 6,
+          "diskGiB": 0.9,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 6,
+          "diskGiB": 0.9,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 21:21:01",
+      "isNew": true
+    },
+    {
+      "id": "m-08da84f7",
+      "order": 78,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -13875,7 +14056,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 78,
+      "order": 79,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -14056,7 +14237,7 @@
     },
     {
       "id": "m-c7648048",
-      "order": 79,
+      "order": 80,
       "title": "PaddleOCR-VL 1.8",
       "titleEn": "PaddleOCR-VL 1.8",
       "category": "ocr",
@@ -14247,7 +14428,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 80,
+      "order": 81,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -14436,7 +14617,7 @@
     },
     {
       "id": "m-dcf6148f",
-      "order": 81,
+      "order": 82,
       "title": "YOLO26",
       "titleEn": "YOLO26",
       "category": "vision",
@@ -14619,7 +14800,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 82,
+      "order": 83,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -14798,7 +14979,7 @@
     },
     {
       "id": "m-82fd1ada",
-      "order": 83,
+      "order": 84,
       "title": "H2O-Lightning-4B",
       "titleEn": "H2O-Lightning-4B",
       "category": "decision",
@@ -14977,7 +15158,7 @@
     },
     {
       "id": "m-95ab2309",
-      "order": 84,
+      "order": 85,
       "title": "Liquid AI d1 2B",
       "titleEn": "Liquid AI d1 2B",
       "category": "decision",
@@ -15156,7 +15337,7 @@
     },
     {
       "id": "m-098b788a",
-      "order": 85,
+      "order": 86,
       "title": "Nemotron-3.5 Embed 8B",
       "titleEn": "Nemotron-3.5 Embed 8B",
       "category": "embedding",
@@ -15341,7 +15522,7 @@
     },
     {
       "id": "m-46818159",
-      "order": 86,
+      "order": 87,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -15514,7 +15695,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 87,
+      "order": 88,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -15697,7 +15878,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 88,
+      "order": 89,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -15886,7 +16067,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 89,
+      "order": 90,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -16065,7 +16246,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 90,
+      "order": 91,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -16252,7 +16433,7 @@
     },
     {
       "id": "m-d1f249a1",
-      "order": 91,
+      "order": 92,
       "title": "Nemotron-3.5 Rerank 8B",
       "titleEn": "Nemotron-3.5 Rerank 8B",
       "category": "reranking",
@@ -16437,7 +16618,7 @@
     },
     {
       "id": "m-c58e52f9",
-      "order": 92,
+      "order": 93,
       "title": "Qwen3 Reranker 8B",
       "titleEn": "Qwen3 Reranker 8B",
       "category": "reranking",
@@ -16622,7 +16803,7 @@
     },
     {
       "id": "m-c52d76b0",
-      "order": 93,
+      "order": 94,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -16802,7 +16983,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 94,
+      "order": 95,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -16979,7 +17160,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 95,
+      "order": 96,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -17162,6 +17343,21 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-31 21:21:01",
+      "appVersion": "2.3.579",
+      "prevAppVersion": "2.3.577",
+      "totalVisible": 96,
+      "added": [
+        {
+          "title": "MinerU 4.5",
+          "titleEn": "MinerU 4.5",
+          "categoryZh": "文字识别"
+        }
+      ],
+      "updated": [],
+      "removed": []
+    },
     {
       "ts": "2026-12-31 16:44:01",
       "appVersion": "2.3.577",
@@ -19265,15 +19461,6 @@
           "categoryZh": "图像生成"
         }
       ],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-10 17:24:01",
-      "appVersion": "2.3.489",
-      "prevAppVersion": "2.3.488",
-      "totalVisible": 77,
-      "added": [],
-      "updated": [],
       "removed": []
     }
   ]
