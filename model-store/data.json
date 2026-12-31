@@ -3,16 +3,16 @@
   "syncIntervalMinutes": 1,
   "sourceUrl": "https://lcmdcloud.github.io/model-store/",
   "appName": "AI Pod",
-  "appVersion": "2.3.575",
-  "appUpdatedAt": "2026-12-29 16:24:56",
-  "syncedAt": "2026-12-31 10:33:10",
-  "syncedTs": 1798684390,
+  "appVersion": "2.3.577",
+  "appUpdatedAt": "2026-12-31 16:43:17",
+  "syncedAt": "2026-12-31 16:44:15",
+  "syncedTs": 1798706655,
   "stats": {
-    "visibleCount": 88,
-    "totalCount": 88,
+    "visibleCount": 95,
+    "totalCount": 95,
     "categoryCount": 26,
-    "thorCount": 88,
-    "orinCount": 75,
+    "thorCount": 95,
+    "orinCount": 82,
     "multiNodeCount": 11
   },
   "categories": [
@@ -35,7 +35,7 @@
       "zh": "全模态理解",
       "en": "Omni Understanding",
       "shortEn": "Omni Understanding",
-      "visibleCount": 1
+      "visibleCount": 2
     },
     {
       "key": "video",
@@ -84,14 +84,14 @@
       "zh": "实时语音",
       "en": "Realtime Voice",
       "shortEn": "Realtime Voice",
-      "visibleCount": 3
+      "visibleCount": 4
     },
     {
       "key": "asr",
       "zh": "语音识别",
       "en": "Speech Recognition (ASR)",
       "shortEn": "ASR",
-      "visibleCount": 9
+      "visibleCount": 10
     },
     {
       "key": "alignment",
@@ -154,14 +154,14 @@
       "zh": "多模态决策",
       "en": "Multimodal Decisions",
       "shortEn": "Decision",
-      "visibleCount": 2
+      "visibleCount": 3
     },
     {
       "key": "embedding",
       "zh": "文本向量",
       "en": "Text Embeddings",
       "shortEn": "Embedding",
-      "visibleCount": 2
+      "visibleCount": 3
     },
     {
       "key": "imageTextEmbedding",
@@ -182,7 +182,7 @@
       "zh": "检索重排",
       "en": "Retrieval Reranking",
       "shortEn": "Reranking",
-      "visibleCount": 1
+      "visibleCount": 3
     },
     {
       "key": "faceRecognition",
@@ -4525,8 +4525,211 @@
       "isNew": false
     },
     {
-      "id": "m-170abd5a",
+      "id": "m-bdbcf56a",
       "order": 26,
+      "title": "MiniCPM-o 5.5",
+      "titleEn": "MiniCPM-o 5.5",
+      "category": "omni",
+      "categoryZh": "全模态理解",
+      "categoryEn": "Omni Understanding",
+      "categoryShortEn": "Omni Understanding",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "88.4 TPS"
+            },
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "8269 TPS"
+            },
+            {
+              "key": "ttft",
+              "label": {
+                "zh": "TTFT",
+                "en": "TTFT"
+              },
+              "value": "97.8 ms"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
+              "value": "0.168x"
+            }
+          ],
+          "quant": "NVFP4 (pico-minicpmo55)",
+          "context": "256K",
+          "decodeTps": 88.4,
+          "ttftMs": 97.8
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "37.9 TPS"
+            },
+            {
+              "key": "prefill",
+              "label": {
+                "zh": "Prefill",
+                "en": "Prefill"
+              },
+              "value": "640 TPS"
+            },
+            {
+              "key": "maxSpec",
+              "label": {
+                "zh": "最高规格",
+                "en": "Max Spec"
+              },
+              "value": "128K"
+            },
+            {
+              "key": "modality",
+              "label": {
+                "zh": "支持模态",
+                "en": "Modality"
+              },
+              "value": {
+                "zh": "视听语全双工",
+                "en": "Full-Duplex Omni"
+              }
+            }
+          ],
+          "quant": "GGUF Q4_K_M + F16 Omni",
+          "context": "128K",
+          "decodeTps": 37.9
+        }
+      },
+      "parameterSize": "35B-A3B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        },
+        {
+          "id": "thinking",
+          "zh": "思维链",
+          "en": "Reasoning"
+        },
+        {
+          "id": "tools",
+          "zh": "工具调用",
+          "en": "Tool Calling"
+        }
+      ],
+      "description": "X5：单流 88.4 TPS · Prefill 8269 TPS · TTFT 97.8 ms · 实时倍率 0.168x · 256K 上下文 · NVFP4 (pico-minicpmo55)\nX3：单流 37.9 TPS · Prefill 640 TPS · 最高规格 128K · 支持模态 视听语全双工 · 128K 上下文 · GGUF Q4_K_M + F16 Omni",
+      "descriptionEn": "X5: Single 88.4 TPS · Prefill 8269 TPS · TTFT 97.8 ms · Real-Time 0.168x · 256K context · NVFP4 (pico-minicpmo55)\nX3: Single 37.9 TPS · Prefill 640 TPS · Max Spec 128K · Modality Full-Duplex Omni · 128K context · GGUF Q4_K_M + F16 Omni",
+      "precision": {
+        "thor": "NVFP4 (pico-minicpmo55)",
+        "orin": "GGUF Q4_K_M + F16 Omni",
+        "zh": "NVFP4 (pico-minicpmo55) / GGUF Q4_K_M + F16 Omni",
+        "en": "NVFP4 (pico-minicpmo55) / GGUF Q4_K_M + F16 Omni"
+      },
+      "intro": {
+        "summary": {
+          "zh": "面壁智能 OpenBMB 开源的 35B-A3B 原生全双工全模态智能体大模型，支持实时看图看视频、听声说话、边思考边调用工具",
+          "en": "OpenBMB's 35B-A3B native full-duplex omni-modal agent LLM capable of live vision, listening, speaking, reasoning, and tool calling."
+        },
+        "overview": {
+          "zh": "MiniCPM-o 5.5 采用 35B-A3B 稀疏 MoE 混合主干（30 层 Gated DeltaNet 线性注意力 + 10 层全局注意力），原生融合 SigLIP-400M 高清视觉编码器、Whisper-Medium 语音编码器与因果流匹配/HiFT Token2Wav 24kHz 语音合成管线，实现边看、边听、边说、边思考与实时打断的全双工交互。在 X5（AGX Thor）上由自研零 Python 纯 C++/CUDA 原生引擎 pico-minicpmo55（NVFP4 + FP8 KV）驱动，单流解码达 88.4 TPS、4K Prefill 8269 TPS、多模态首字延迟 97.8ms、24kHz 语音端到端 RTF 0.168x、WebSocket 实时打断仅 11.5ms，支持最高 256K 上下文；在 X3（AGX Orin 64GB JP6/JP7）上基于 llama.cpp-omni（GGUF Q4_K_M + F16 全模态）提供 37.9 TPS 单流解码与最高 128K 上下文。完整兼容 OpenAI /v1/chat/completions、WebSocket /v1/realtime 及 Pi Agent 工具链。",
+          "en": "MiniCPM-o 5.5 combines a 35B-A3B sparse MoE hybrid backbone (30 Gated DeltaNet layers + 10 full-attention layers) with native SigLIP-400M vision, Whisper-Medium audio encoding, and a causal Flow/HiFT Token2Wav 24kHz speech synthesis pipeline for live full-duplex sight, listening, speaking, reasoning, and barge-in. On X5 (AGX Thor), the zero-Python pure C++/CUDA native engine pico-minicpmo55 (NVFP4 + FP8 KV) delivers 88.4 TPS single-stream decode, 8269 TPS 4K prefill, 97.8ms multimodal TTFT, 0.168x 24kHz speech E2E RTF, and 11.5ms WebSocket barge-in up to 256K context; on X3 (AGX Orin 64GB JP6/JP7), llama.cpp-omni (GGUF Q4_K_M + F16 omni) runs at 37.9 TPS up to 128K context. Exposes OpenAI /v1/chat/completions, WebSocket /v1/realtime, and Pi Agent tool calling."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "原生全双工实时视听对话",
+              "en": "Native Full-Duplex Vision & Voice Dialogue"
+            },
+            "detail": {
+              "zh": "通过 WebSocket /v1/realtime 同步接入摄像头画面与麦克风语音流，边播报 24kHz 自然人声边监听用户指令，支持 11.5ms 级瞬时打断。",
+              "en": "Stream live camera frames and microphone audio over WebSocket /v1/realtime with 24kHz natural speech output and 11.5ms instant barge-in."
+            }
+          },
+          {
+            "title": {
+              "zh": "边看边听边思考与工具调用",
+              "en": "Live Multimodal Reasoning & Tool Calling"
+            },
+            "detail": {
+              "zh": "在多模态交互中原生执行深度思维链与结构化 OpenAI 工具调用，直接联动检索、智能家居控制或业务工作流，开箱兼容 Pi Agent。",
+              "en": "Combines chain-of-thought reasoning with structured OpenAI function calling during live multimodal turns, ready for Pi Agent and automation workflows."
+            }
+          },
+          {
+            "title": {
+              "zh": "长上下文代码与多模态文档分析",
+              "en": "Long-Context Code & Multimodal Document Analysis"
+            },
+            "detail": {
+              "zh": "X5 最高支持 256K（X3 最高 128K）超长上下文并全部通过大海捞针检索验证，适合代码库问答、图表与截图排错及长会议音视频纪要。",
+              "en": "Scales up to 256K context on X5 (128K on X3) with verified needle recall for repository Q&A, chart/UI debugging, and long meeting summaries."
+            }
+          },
+          {
+            "title": {
+              "zh": "X5 与 X3 双平台开箱部署",
+              "en": "Turnkey Deployment on X5 & X3"
+            },
+            "detail": {
+              "zh": "X5 采用零 Python 纯 C++/CUDA 原生 NVFP4 引擎，X3 完整覆盖 JetPack 6 与 JetPack 7，单包自动识别算力舱硬件并按并发与上下文精准估算内存。",
+              "en": "Pairs the zero-Python pure C++/CUDA NVFP4 engine on X5 with JetPack 6 & 7 support on X3, automatically adapting memory budgets to context and concurrency."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/minicpm-o-5-5-cover-BPam1kdc.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 28,
+          "diskGiB": 25.22,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 28.2,
+          "diskGiB": 23.47,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 16:44:01",
+      "isNew": true
+    },
+    {
+      "id": "m-170abd5a",
+      "order": 27,
       "title": "WeMM-Video",
       "titleEn": "WeMM-Video",
       "category": "omni",
@@ -4721,7 +4924,7 @@
     },
     {
       "id": "m-c5499b25",
-      "order": 27,
+      "order": 28,
       "title": "MiniMax H3 Duo",
       "titleEn": "MiniMax H3 Duo",
       "category": "video",
@@ -4850,7 +5053,7 @@
     },
     {
       "id": "m-5fb6cf06",
-      "order": 28,
+      "order": 29,
       "title": "MiniMax H3",
       "titleEn": "MiniMax H3",
       "category": "video",
@@ -5031,7 +5234,7 @@
     },
     {
       "id": "m-9ae28a8b",
-      "order": 29,
+      "order": 30,
       "title": "MiniMax H3 Sol",
       "titleEn": "MiniMax H3 Sol",
       "category": "video",
@@ -5154,7 +5357,7 @@
     },
     {
       "id": "m-36e90f66",
-      "order": 30,
+      "order": 31,
       "title": "Pika H3 Flex Turbo",
       "titleEn": "Pika H3 Flex Turbo",
       "category": "video",
@@ -5335,7 +5538,7 @@
     },
     {
       "id": "m-1e39be3c",
-      "order": 31,
+      "order": 32,
       "title": "Vidu-S3 Avatar Mini",
       "titleEn": "Vidu-S3 Avatar Mini",
       "category": "video",
@@ -5523,7 +5726,7 @@
     },
     {
       "id": "m-97014364",
-      "order": 32,
+      "order": 33,
       "title": "ComfyUI 2",
       "titleEn": "ComfyUI 2",
       "category": "image",
@@ -5711,7 +5914,7 @@
     },
     {
       "id": "m-0836fc97",
-      "order": 33,
+      "order": 34,
       "title": "Ideogram 4.6 Dev",
       "titleEn": "Ideogram 4.6 Dev",
       "category": "image",
@@ -5892,7 +6095,7 @@
     },
     {
       "id": "m-2d7b0ec4",
-      "order": 34,
+      "order": 35,
       "title": "MiniMax-H3-Image",
       "titleEn": "MiniMax-H3-Image",
       "category": "image",
@@ -6076,7 +6279,7 @@
     },
     {
       "id": "m-500a2f00",
-      "order": 35,
+      "order": 36,
       "title": "Nemotron-Labs-Image-30B-A3B",
       "titleEn": "Nemotron-Labs-Image-30B-A3B",
       "category": "image",
@@ -6247,7 +6450,7 @@
     },
     {
       "id": "m-8a5de8a1",
-      "order": 36,
+      "order": 37,
       "title": "Qwen Image 2.1 Turbo",
       "titleEn": "Qwen Image 2.1 Turbo",
       "category": "image",
@@ -6428,7 +6631,7 @@
     },
     {
       "id": "m-2435fce1",
-      "order": 37,
+      "order": 38,
       "title": "Qwen Image 2.1 Heretic",
       "titleEn": "Qwen Image 2.1 Heretic",
       "category": "image",
@@ -6609,7 +6812,7 @@
     },
     {
       "id": "m-97b09777",
-      "order": 38,
+      "order": 39,
       "title": "ERNIE Unlimited SVG",
       "titleEn": "ERNIE Unlimited SVG",
       "category": "image",
@@ -6790,7 +6993,7 @@
     },
     {
       "id": "m-131bc0c0",
-      "order": 39,
+      "order": 40,
       "title": "BEN3",
       "titleEn": "BEN3",
       "category": "imageProcessing",
@@ -6968,7 +7171,7 @@
     },
     {
       "id": "m-40873021",
-      "order": 40,
+      "order": 41,
       "title": "Kandinsky ImageSR 2.0",
       "titleEn": "Kandinsky ImageSR 2.0",
       "category": "imageProcessing",
@@ -7149,7 +7352,7 @@
     },
     {
       "id": "m-663b5922",
-      "order": 41,
+      "order": 42,
       "title": "Dust Research v1 9B",
       "titleEn": "Dust Research v1 9B",
       "category": "3d",
@@ -7329,7 +7532,7 @@
     },
     {
       "id": "m-49c81f81",
-      "order": 42,
+      "order": 43,
       "title": "Apple FLiTo 3D",
       "titleEn": "Apple FLiTo 3D",
       "category": "3d",
@@ -7531,7 +7734,7 @@
     },
     {
       "id": "m-f5f634ea",
-      "order": 43,
+      "order": 44,
       "title": "Firefox Translations 机器翻译",
       "titleEn": "Firefox Translations Neural MT",
       "category": "translation",
@@ -7714,7 +7917,7 @@
     },
     {
       "id": "m-db2e8f17",
-      "order": 44,
+      "order": 45,
       "title": "Confucius4-T3PO",
       "titleEn": "Confucius4-T3PO",
       "category": "translation",
@@ -7895,7 +8098,7 @@
     },
     {
       "id": "m-8b3eb687",
-      "order": 45,
+      "order": 46,
       "title": "Hy-MT3 翻译",
       "titleEn": "Hy-MT3 Translation",
       "category": "translation",
@@ -8068,7 +8271,7 @@
     },
     {
       "id": "m-602eccf0",
-      "order": 46,
+      "order": 47,
       "title": "Index Translate 翻译",
       "titleEn": "Index Translate",
       "category": "translation",
@@ -8239,7 +8442,7 @@
     },
     {
       "id": "m-4bad2023",
-      "order": 47,
+      "order": 48,
       "title": "Hy-SimulMT 语音翻译",
       "titleEn": "Hy-SimulMT Speech Translation",
       "category": "speechTranslation",
@@ -8426,7 +8629,7 @@
     },
     {
       "id": "m-604adfc9",
-      "order": 48,
+      "order": 49,
       "title": "Fish Audio Realtime1 Mini Thinker",
       "titleEn": "Fish Audio Realtime1 Mini Thinker",
       "category": "realtimeVoice",
@@ -8621,8 +8824,189 @@
       "isNew": false
     },
     {
+      "id": "m-f93c3e41",
+      "order": 50,
+      "title": "LLaDA 3.0 Live",
+      "titleEn": "LLaDA 3.0 Live",
+      "category": "realtimeVoice",
+      "categoryZh": "实时语音",
+      "categoryEn": "Realtime Voice",
+      "categoryShortEn": "Realtime Voice",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "138.1 TPS"
+            },
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "43.9 ms"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
+              "value": "RTF 0.131"
+            },
+            {
+              "key": "conc8",
+              "label": {
+                "zh": "8并发",
+                "en": "8-Way"
+              },
+              "value": "308 ms"
+            }
+          ],
+          "quant": "NVFP4 + FP8 (pico)",
+          "context": "64K",
+          "decodeTps": 138.1,
+          "ttftMs": 43.9
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "single",
+              "label": {
+                "zh": "单流",
+                "en": "Single"
+              },
+              "value": "82.0 TPS"
+            },
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "74.8 ms"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
+              "value": "RTF 0.205"
+            },
+            {
+              "key": "conc4",
+              "label": {
+                "zh": "4并发",
+                "en": "4-Way"
+              },
+              "value": "260 ms"
+            }
+          ],
+          "quant": "NVFP4 + FP8 (pico)",
+          "context": "32K",
+          "decodeTps": 82,
+          "ttftMs": 74.8
+        }
+      },
+      "parameterSize": "7.9B-A1.3B",
+      "capabilities": [
+        {
+          "id": "tools",
+          "zh": "工具调用",
+          "en": "Tool Calling"
+        }
+      ],
+      "description": "X5：单流 138.1 TPS · 单次延迟 43.9 ms · 实时倍率 RTF 0.131 · 8并发 308 ms · 64K 上下文 · NVFP4 + FP8 (pico)\nX3：单流 82.0 TPS · 单次延迟 74.8 ms · 实时倍率 RTF 0.205 · 4并发 260 ms · 32K 上下文 · NVFP4 + FP8 (pico)",
+      "descriptionEn": "X5: Single 138.1 TPS · Latency 43.9 ms · Real-Time RTF 0.131 · 8-Way 308 ms · 64K context · NVFP4 + FP8 (pico)\nX3: Single 82.0 TPS · Latency 74.8 ms · Real-Time RTF 0.205 · 4-Way 260 ms · 32K context · NVFP4 + FP8 (pico)",
+      "precision": {
+        "thor": "NVFP4 + FP8 (pico)",
+        "orin": "NVFP4 + FP8 (pico)",
+        "zh": "NVFP4 + FP8 (pico)",
+        "en": "NVFP4 + FP8 (pico)"
+      },
+      "intro": {
+        "summary": {
+          "zh": "蚂蚁 Inclusion AI 开源全双工实时语音大模型，自研零 Python 纯 CUDA 引擎实现边听边说、毫秒级打断与最高 8 路实时并发",
+          "en": "Open-source full-duplex speech-to-speech model by Inclusion AI on a zero-Python pure-CUDA engine with simultaneous listening/speaking, instant barge-in, and up to 8-way concurrency."
+        },
+        "overview": {
+          "zh": "LLaDA 3.0 Live 采用 AuT 音频编码器 + 7.9B-A1.3B 混合注意力 MoE Thinker（18 层 O(1) KDA + 6 层 MLA）+ 28 层 Talker / 19 层时序 MTP + 24kHz 流式 Code2Wav 全栈架构，基于自研单进程 C++20/CUDA 引擎（pico-llada3-live，零 Python / PyTorch 依赖，常驻显存仅 9.06 GiB）。严守 NVFP4 + FP8 零损精度门禁：X5 上 Thinker 解码 138.1 TPS、400ms 全双工步进均值仅 43.9ms（4.8× 官方 PyTorch）、Talker+Code2Wav 合成 RTF 0.131、支持 8 路实时并发（308ms < 400ms，0 迟到）与 0.001ms 级即时打断；X3 原生 sm_87 引擎双系统兼容 JetPack 6 & 7，解码 82.0 TPS、双工步进 74.8ms、4 路并发 260ms 零迟到，并原生提供 /v1/realtime WebSocket 与任务委派接口。",
+          "en": "LLaDA 3.0 Live integrates an AuT audio encoder, a 7.9B-A1.3B hybrid KDA/MLA MoE Thinker, a 28-layer Talker with 19-layer Temporal MTP, and a 24kHz streaming Code2Wav vocoder inside a single-process C++20/CUDA engine (pico-llada3-live, zero Python or PyTorch overhead, 9.06 GiB resident GPU weights). Verified against strict zero-loss NVFP4+FP8 parity gates, it achieves 138.1 TPS decode, 43.9ms average 400ms duplex cadence (4.80x official PyTorch), 0.131 Talker+Code2Wav RTF, 8-way real-time concurrency (308ms, 0 late steps), and 0.001ms barge-in on X5, plus 82.0 TPS and 74.8ms duplex cadence across JetPack 6 & 7 on X3 over /v1/realtime WebSocket and OpenAI-compatible HTTP APIs."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "低延迟边听边说与自然打断语音助手",
+              "en": "Low-Latency Full-Duplex Assistant with Instant Barge-In"
+            },
+            "detail": {
+              "zh": "400ms 持续聆听的同时实时输出 24kHz 富有表现力的语音，精准区分“嗯、好的”等简短附和与真正打断，毫秒级中止旧播报并即时响应新指令。",
+              "en": "Listen continuously on 400ms audio chunks while streaming expressive 24kHz speech, distinguishing brief backchannels from true interruptions with sub-millisecond cancellation."
+            }
+          },
+          {
+            "title": {
+              "zh": "实时语音对话中的后台工具与 Agent 委派",
+              "en": "Live Voice Conversation with Async Task Delegation"
+            },
+            "detail": {
+              "zh": "对话过程中无需卡顿等待即可通过结构化任务委派触发天气查询、日程安排或外部大模型/工具调用，并在结果返回后自然续播汇报。",
+              "en": "Delegate weather lookups, web search, or external tool calls mid-conversation without blocking speech flow, seamlessly weaving returned tool outputs into spoken replies."
+            }
+          },
+          {
+            "title": {
+              "zh": "多路并发企业客服与边缘全双工语音网关",
+              "en": "Multi-Session Private Voice Gateway at the Edge"
+            },
+            "detail": {
+              "zh": "单卡 9.06 GiB 显存即可在 X5 稳定承载 8 路并发、在 X3 稳定承载多路实时会话，适合私有化语音客服、智能座舱与家庭终端语音中枢。",
+              "en": "With just 9.06 GiB resident weights, serve up to 8 concurrent full-duplex streams on X5 or multi-session real-time voice on X3 for private customer service and smart terminals."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/llada3-live-cover-DgWktv63.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 18,
+          "diskGiB": 9.9,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 16,
+          "diskGiB": 9.9,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 16:44:01",
+      "isNew": true
+    },
+    {
       "id": "m-947e63da",
-      "order": 49,
+      "order": 51,
       "title": "Sophon-Realtime 32B",
       "titleEn": "Sophon-Realtime 32B",
       "category": "realtimeVoice",
@@ -8799,7 +9183,7 @@
     },
     {
       "id": "m-bdfa83ac",
-      "order": 50,
+      "order": 52,
       "title": "Sophon-Realtime 4B Flash",
       "titleEn": "Sophon-Realtime 4B Flash",
       "category": "realtimeVoice",
@@ -8976,7 +9360,7 @@
     },
     {
       "id": "m-009832f2",
-      "order": 51,
+      "order": 53,
       "title": "SenseVoiceSmall Q4_K",
       "titleEn": "SenseVoiceSmall Q4_K",
       "category": "asr",
@@ -9152,8 +9536,197 @@
       "isNew": false
     },
     {
+      "id": "m-3b20c319",
+      "order": 54,
+      "title": "TinyASR",
+      "titleEn": "TinyASR",
+      "category": "asr",
+      "categoryZh": "语音识别",
+      "categoryEn": "Speech Recognition (ASR)",
+      "categoryShortEn": "ASR",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "shortAudio",
+              "label": {
+                "zh": "短音频",
+                "en": "Short Audio"
+              },
+              "value": "25.9 ms"
+            },
+            {
+              "key": "longAudio",
+              "label": {
+                "zh": "长音频",
+                "en": "Long Audio"
+              },
+              "value": "16.9s · 160ms"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
+              "value": {
+                "zh": "142× 实时",
+                "en": "142x RT"
+              }
+            },
+            {
+              "key": "conc8",
+              "label": {
+                "zh": "8并发",
+                "en": "8-Way"
+              },
+              "value": {
+                "zh": "586× 实时",
+                "en": "586x RT"
+              }
+            }
+          ],
+          "quant": {
+            "zh": "无损 BF16 / 0 显存 CPU",
+            "en": "Lossless BF16 / 0-VRAM CPU"
+          },
+          "ttftMs": 40.5
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "shortAudio",
+              "label": {
+                "zh": "短音频",
+                "en": "Short Audio"
+              },
+              "value": "37.1 ms"
+            },
+            {
+              "key": "longAudio",
+              "label": {
+                "zh": "长音频",
+                "en": "Long Audio"
+              },
+              "value": "16.0s · 154ms"
+            },
+            {
+              "key": "rtf",
+              "label": {
+                "zh": "实时倍率",
+                "en": "Real-Time"
+              },
+              "value": {
+                "zh": "104× 实时",
+                "en": "104x RT"
+              }
+            },
+            {
+              "key": "conc4",
+              "label": {
+                "zh": "4并发",
+                "en": "4-Way"
+              },
+              "value": {
+                "zh": "220× 实时",
+                "en": "220x RT"
+              }
+            }
+          ],
+          "quant": {
+            "zh": "无损 FP16 / 0 显存 CPU",
+            "en": "Lossless FP16 / 0-VRAM CPU"
+          },
+          "ttftMs": 64.6
+        }
+      },
+      "parameterSize": "63M–75M",
+      "capabilities": [],
+      "description": "X5：短音频 25.9 ms · 长音频 16.9s · 160ms · 实时倍率 142× 实时 · 8并发 586× 实时 · 无损 BF16 / 0 显存 CPU\nX3：短音频 37.1 ms · 长音频 16.0s · 154ms · 实时倍率 104× 实时 · 4并发 220× 实时 · 无损 FP16 / 0 显存 CPU",
+      "descriptionEn": "X5: Short Audio 25.9 ms · Long Audio 16.9s · 160ms · Real-Time 142x RT · 8-Way 586x RT · Lossless BF16 / 0-VRAM CPU\nX3: Short Audio 37.1 ms · Long Audio 16.0s · 154ms · Real-Time 104x RT · 4-Way 220x RT · Lossless FP16 / 0-VRAM CPU",
+      "precision": {
+        "thor": "无损 BF16 / 0 显存 CPU",
+        "orin": "无损 FP16 / 0 显存 CPU",
+        "zh": "无损 BF16 / 0 显存 CPU / 无损 FP16 / 0 显存 CPU",
+        "en": "Lossless BF16 / 0-VRAM CPU / Lossless FP16 / 0-VRAM CPU"
+      },
+      "intro": {
+        "summary": {
+          "zh": "Telegram 开源超轻量 75 语种流式语音识别模型，Rust + TensorRT 混合引擎实现 40ms 级实时转写，并支持纯 CPU 零显存部署",
+          "en": "Telegram's open-source 75-language streaming ASR model on a Rust + TensorRT hybrid engine delivering ~40ms real-time transcription with optional zero-VRAM CPU mode."
+        },
+        "overview": {
+          "zh": "TinyASR 基于 Zipformer/Zapformer RNN-T 架构，单个语言包仅约 63M–75M 参数，38 个语言包覆盖中文、英文、粤语、日韩俄及欧美东南亚等 75 种语言。AI Pod 采用 Rust + TensorRT 10.x CUDA Graph 无损混合引擎（无额外降精度量化）：X5 上中英短音频仅 25.9/26.5ms、16.9s 长音频 160/113ms（106×/142× 实时）、8 并发最高 586× 实时、WebSocket 首字延迟 40.5ms；X3 全面兼容 JetPack 6 & 7，短音频 37.1–40.7ms、长音频最高 104× 实时、4 并发 220× 实时；同时支持一键切换纯 CPU 零显存模式（仅占 ~129–146 MiB 内存，仍达 40×–73× 实时），完整兼容 OpenAI /v1/audio/transcriptions（WAV/MP3/FLAC/OGG/M4A 与 JSON/SRT/VTT/SSE）及 /v1/audio/stream 实时 WebSocket 接口。",
+          "en": "TinyASR is built on a compact Zipformer/Zapformer RNN-T architecture (~63M-75M parameters per pack, 38 packs covering 75 languages including Chinese, English, Cantonese, Japanese, Korean, Russian, and European/Asian languages). Running on a lossless Rust + TensorRT 10.x CUDA Graph hybrid engine with zero extra quantization, it reaches 25.9/26.5ms short-audio latency, 160/113ms on 16.9s long audio (106x/142x RT), up to 586x aggregate 8-way concurrency, and 40.5ms WebSocket first-text latency on X5, plus 37.1-40.7ms short audio and up to 104x RT (220x 4-way) across JetPack 6 & 7 on X3. An optional zero-VRAM pure CPU mode runs in ~129-146 MiB RAM at 40x-73x RT, with full OpenAI /v1/audio/transcriptions (WAV/MP3/FLAC/OGG/M4A, JSON/SRT/VTT/SSE) and /v1/audio/stream WebSocket support."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "毫秒级 WebSocket 流式转写与实时字幕",
+              "en": "Low-Latency WebSocket Streaming & Live Captions"
+            },
+            "detail": {
+              "zh": "通过 /v1/audio/stream 边说边出字，X5 首字延迟低至 40.5ms，轻松构建低延迟会议同传字幕、语音助手与实时客服听写。",
+              "en": "Stream PCM audio over /v1/audio/stream with ~40.5ms first-text latency on X5 for live captions, voice assistants, and real-time dictation."
+            }
+          },
+          {
+            "title": {
+              "zh": "75 语种多格式音视频高并发批量转写",
+              "en": "75-Language Multi-Format Batch Transcription"
+            },
+            "detail": {
+              "zh": "按需加载核心 16 语种或全量 75 语种包，原生解析 WAV/MP3/FLAC/OGG/M4A 并直出词级时间戳与 SRT/VTT 字幕，8 并发高达 586× 实时。",
+              "en": "Load core 16 or all 75 languages on demand, decode WAV/MP3/FLAC/OGG/M4A natively, and export word timestamps or SRT/VTT subtitles at up to 586x 8-way throughput."
+            }
+          },
+          {
+            "title": {
+              "zh": "与大模型零显存共存的纯 CPU 语音入口",
+              "en": "Zero-VRAM CPU Speech Front-End Alongside Large LLMs"
+            },
+            "detail": {
+              "zh": "开启纯 CPU 模式仅消耗约 129 MiB 内存、零 GPU 显存占用即可达到 63×–73× 实时转写，把全部显存留给大型对话与多模态模型。",
+              "en": "Switch to pure CPU mode (~129 MiB RAM, 0 VRAM) while maintaining 63x-73x real-time transcription on X5, keeping 100% of GPU memory free for large LLMs."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/tinyasr-cover-BrMjMCjt.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 2.1,
+          "diskGiB": 0.72,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 4.4,
+          "diskGiB": 1.15,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 16:44:01",
+      "isNew": true
+    },
+    {
       "id": "m-433aa524",
-      "order": 52,
+      "order": 55,
       "title": "Nemotron 3.5 Transcribe",
       "titleEn": "Nemotron 3.5 Transcribe",
       "category": "asr",
@@ -9334,7 +9907,7 @@
     },
     {
       "id": "m-71857922",
-      "order": 53,
+      "order": 56,
       "title": "Qwen3-ASR",
       "titleEn": "Qwen3-ASR",
       "category": "asr",
@@ -9511,7 +10084,7 @@
     },
     {
       "id": "m-f7c51325",
-      "order": 54,
+      "order": 57,
       "title": "Whisper Large V3 Turbo",
       "titleEn": "Whisper Large V3 Turbo",
       "category": "asr",
@@ -9697,7 +10270,7 @@
     },
     {
       "id": "m-f26e156b",
-      "order": 55,
+      "order": 58,
       "title": "Cohere Transcribe 2",
       "titleEn": "Cohere Transcribe 2",
       "category": "asr",
@@ -9868,7 +10441,7 @@
     },
     {
       "id": "m-e80a0380",
-      "order": 56,
+      "order": 59,
       "title": "Confucius4-R2T2",
       "titleEn": "Confucius4-R2T2",
       "category": "asr",
@@ -10046,7 +10619,7 @@
     },
     {
       "id": "m-d8581589",
-      "order": 57,
+      "order": 60,
       "title": "Fun-ASR-Nano-2512",
       "titleEn": "Fun-ASR-Nano-2512",
       "category": "asr",
@@ -10229,7 +10802,7 @@
     },
     {
       "id": "m-1c3ddada",
-      "order": 58,
+      "order": 61,
       "title": "Paraformer-zh",
       "titleEn": "Paraformer-zh",
       "category": "asr",
@@ -10412,7 +10985,7 @@
     },
     {
       "id": "m-c1a8e752",
-      "order": 59,
+      "order": 62,
       "title": "Wav2Vec2-XLSR-53 IPA",
       "titleEn": "Wav2Vec2-XLSR-53 IPA",
       "category": "asr",
@@ -10595,7 +11168,7 @@
     },
     {
       "id": "m-53a3b60d",
-      "order": 60,
+      "order": 63,
       "title": "Qwen3 ForcedAligner",
       "titleEn": "Qwen3 ForcedAligner",
       "category": "alignment",
@@ -10775,7 +11348,7 @@
     },
     {
       "id": "m-23f10645",
-      "order": 61,
+      "order": 64,
       "title": "Demucs",
       "titleEn": "Demucs",
       "category": "separation",
@@ -10956,7 +11529,7 @@
     },
     {
       "id": "m-59398dfc",
-      "order": 62,
+      "order": 65,
       "title": "Pyannote Segmentation 3.0",
       "titleEn": "Pyannote Segmentation 3.0",
       "category": "diarization",
@@ -11127,7 +11700,7 @@
     },
     {
       "id": "m-4724886a",
-      "order": 63,
+      "order": 66,
       "title": "CAM++",
       "titleEn": "CAM++",
       "category": "diarization",
@@ -11307,7 +11880,7 @@
     },
     {
       "id": "m-41c89cc5",
-      "order": 64,
+      "order": 67,
       "title": "Nemotron 3 Diarization",
       "titleEn": "Nemotron 3 Diarization",
       "category": "diarization",
@@ -11484,7 +12057,7 @@
     },
     {
       "id": "m-2e3e4d4a",
-      "order": 65,
+      "order": 68,
       "title": "Fun-CosyVoice3-0.5B",
       "titleEn": "Fun-CosyVoice3-0.5B",
       "category": "tts",
@@ -11668,7 +12241,7 @@
     },
     {
       "id": "m-be0d2e80",
-      "order": 66,
+      "order": 69,
       "title": "Breeze TTS 2",
       "titleEn": "Breeze TTS 2",
       "category": "tts",
@@ -11852,7 +12425,7 @@
     },
     {
       "id": "m-e1e9fd2b",
-      "order": 67,
+      "order": 70,
       "title": "Kokoro-82M v1.1-zh",
       "titleEn": "Kokoro-82M v1.1-zh",
       "category": "tts",
@@ -12035,7 +12608,7 @@
     },
     {
       "id": "m-75300309",
-      "order": 68,
+      "order": 71,
       "title": "AuK",
       "titleEn": "AuK",
       "category": "tts",
@@ -12210,7 +12783,7 @@
     },
     {
       "id": "m-fa8737b7",
-      "order": 69,
+      "order": 72,
       "title": "IndexTTS 2.5",
       "titleEn": "IndexTTS 2.5",
       "category": "tts",
@@ -12391,7 +12964,7 @@
     },
     {
       "id": "m-2400e66f",
-      "order": 70,
+      "order": 73,
       "title": "Qwen3-TTS 0.6B",
       "titleEn": "Qwen3-TTS 0.6B",
       "category": "tts",
@@ -12574,7 +13147,7 @@
     },
     {
       "id": "m-337fa519",
-      "order": 71,
+      "order": 74,
       "title": "ACE-Step 1.5 XL-Turbo",
       "titleEn": "ACE-Step 1.5 XL-Turbo",
       "category": "music",
@@ -12755,7 +13328,7 @@
     },
     {
       "id": "m-3e80f6e2",
-      "order": 72,
+      "order": 75,
       "title": "ACE Music V1 Flash",
       "titleEn": "ACE Music V1 Flash",
       "category": "music",
@@ -12932,7 +13505,7 @@
     },
     {
       "id": "m-7ff856b7",
-      "order": 73,
+      "order": 76,
       "title": "PP-DocLayoutV3",
       "titleEn": "PP-DocLayoutV3",
       "category": "layout",
@@ -13121,7 +13694,7 @@
     },
     {
       "id": "m-08da84f7",
-      "order": 74,
+      "order": 77,
       "title": "MinerU2.5",
       "titleEn": "MinerU2.5",
       "category": "ocr",
@@ -13302,7 +13875,7 @@
     },
     {
       "id": "m-95fe7e1f",
-      "order": 75,
+      "order": 78,
       "title": "Unlimited-OCR-2",
       "titleEn": "Unlimited-OCR-2",
       "category": "ocr",
@@ -13483,7 +14056,7 @@
     },
     {
       "id": "m-c7648048",
-      "order": 76,
+      "order": 79,
       "title": "PaddleOCR-VL 1.8",
       "titleEn": "PaddleOCR-VL 1.8",
       "category": "ocr",
@@ -13674,7 +14247,7 @@
     },
     {
       "id": "m-15b19fe3",
-      "order": 77,
+      "order": 80,
       "title": "PP-OCRv6",
       "titleEn": "PP-OCRv6",
       "category": "ocr",
@@ -13863,7 +14436,7 @@
     },
     {
       "id": "m-dcf6148f",
-      "order": 78,
+      "order": 81,
       "title": "YOLO26",
       "titleEn": "YOLO26",
       "category": "vision",
@@ -14046,7 +14619,7 @@
     },
     {
       "id": "m-76dcf06f",
-      "order": 79,
+      "order": 82,
       "title": "Decision 3.0",
       "titleEn": "Decision 3.0",
       "category": "decision",
@@ -14225,7 +14798,7 @@
     },
     {
       "id": "m-82fd1ada",
-      "order": 80,
+      "order": 83,
       "title": "H2O-Lightning-4B",
       "titleEn": "H2O-Lightning-4B",
       "category": "decision",
@@ -14403,8 +14976,372 @@
       "isNew": true
     },
     {
+      "id": "m-95ab2309",
+      "order": 84,
+      "title": "Liquid AI d1 2B",
+      "titleEn": "Liquid AI d1 2B",
+      "category": "decision",
+      "categoryZh": "多模态决策",
+      "categoryEn": "Multimodal Decisions",
+      "categoryShortEn": "Decision",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "textLat",
+              "label": {
+                "zh": "文本延迟",
+                "en": "Text"
+              },
+              "value": "15.1 ms"
+            },
+            {
+              "key": "imageLat",
+              "label": {
+                "zh": "图像延迟",
+                "en": "Image"
+              },
+              "value": "86–97 ms"
+            },
+            {
+              "key": "audioLat",
+              "label": {
+                "zh": "音频延迟",
+                "en": "Audio"
+              },
+              "value": "25.6 ms"
+            },
+            {
+              "key": "longText",
+              "label": {
+                "zh": "8K 长文",
+                "en": "8K Text"
+              },
+              "value": "356 ms"
+            }
+          ],
+          "quant": "BF16",
+          "context": "8K–64K",
+          "ttftMs": 15.11
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "textLat",
+              "label": {
+                "zh": "文本延迟",
+                "en": "Text"
+              },
+              "value": "37.5 ms"
+            },
+            {
+              "key": "e2e",
+              "label": {
+                "zh": "端到端",
+                "en": "End-to-End"
+              },
+              "value": "505 ms (4K)"
+            },
+            {
+              "key": "speedup",
+              "label": {
+                "zh": "加速比",
+                "en": "Speedup"
+              },
+              "value": "1.79× (4K)"
+            },
+            {
+              "key": "scales",
+              "label": {
+                "zh": "模型档位",
+                "en": "Scales"
+              },
+              "value": "2.17B / 1.92B"
+            }
+          ],
+          "quant": "BF16",
+          "context": "8K–64K",
+          "ttftMs": 37.51
+        }
+      },
+      "parameterSize": "2.17B / 1.92B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        }
+      ],
+      "description": "X5：文本延迟 15.1 ms · 图像延迟 86–97 ms · 音频延迟 25.6 ms · 8K 长文 356 ms · 8K–64K 上下文 · BF16\nX3：文本延迟 37.5 ms · 端到端 505 ms (4K) · 加速比 1.79× (4K) · 模型档位 2.17B / 1.92B · 8K–64K 上下文 · BF16",
+      "descriptionEn": "X5: Text 15.1 ms · Image 86–97 ms · Audio 25.6 ms · 8K Text 356 ms · 8K–64K context · BF16\nX3: Text 37.5 ms · End-to-End 505 ms (4K) · Speedup 1.79× (4K) · Scales 2.17B / 1.92B · 8K–64K context · BF16",
+      "precision": {
+        "thor": "BF16",
+        "orin": "BF16",
+        "zh": "BF16",
+        "en": "BF16"
+      },
+      "intro": {
+        "summary": {
+          "zh": "单次前向完成多维判定、信息抽取与目标框定位的全模态 System One 决策模型，部署时可自由选择 d1-Omni-2B（2.17B 含音频）或 d1-2B（1.92B）",
+          "en": "Single-forward multimodal System One decision model for classification, span extraction, and bounding-box detection with deploy-time selection between d1-Omni-2B (2.17B with audio) and d1-2B (1.92B)."
+        },
+        "overview": {
+          "zh": "Liquid AI d1 2B 采用自研 C++20/CUDA 原生推理引擎（pico-d1 v0.2.0，无损 BF16，零 PyTorch 依赖），在一次前向传播内并行输出多个二元判断、多选分类、打分、文本/数字/日期抽取及图像目标框坐标。单个安装包统一提供 d1-Omni-2B（文本/图像/视频/音频）与 d1-2B（轻量图文视频）两个版本，切换版本自动复用运行环境；X5 上 4K/8K/16K 长上下文分别仅需 151/356/923ms（最高提速 4.58×），X3 上 4K 仅需 505ms。",
+          "en": "Liquid AI d1 2B runs on the native C++20/CUDA pico-d1 v0.2.0 engine in lossless BF16 with zero PyTorch dependency, evaluating multiple binary checks, choices, scores, text/number/date spans, and bounding boxes in a single forward pass. One package offers deploy-time selection between d1-Omni-2B (text, image, video, audio) and d1-2B (text, image, video) while reusing the runtime image. On X5, 4K/8K/16K forward passes take 151/356/923ms (up to 4.58x faster), and 4K runs in 505ms on X3."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "单次前向多维业务判定与智能路由",
+              "en": "Single-Forward Multi-Question Triage & Routing"
+            },
+            "detail": {
+              "zh": "对工单、合同或长文档在一次前向内同步产出紧急度、类别、评分与风险标签，X5 短文 15.1ms、4K 长文 151ms 完成，支持按需在 d1-Omni-2B 与 d1-2B 间切换复用运行环境。",
+              "en": "Evaluate urgency, categories, scores, and risk flags in parallel in one forward pass (15.1ms short text / 151ms at 4K on X5), switching between d1-Omni-2B and d1-2B without re-importing the runtime."
+            }
+          },
+          {
+            "title": {
+              "zh": "精准字段抽取与 1024px 图像目标框定位",
+              "en": "Exact Span Extraction & 1024px Bounding-Box Localization"
+            },
+            "detail": {
+              "zh": "直接从长合同与票据中抽取原文人名、金额、日期片段，或对 1024px 图像完成毫秒级目标定位（X5 86–97ms），零幻觉且可直接接入下游自动化流程。",
+              "en": "Extract verbatim names, numbers, and dates from documents or localize objects in 1024px images in 86-97ms on X5 with calibrated probabilities for deterministic workflow automation."
+            }
+          },
+          {
+            "title": {
+              "zh": "音视频与图文全模态毫秒级巡检（d1-Omni-2B）",
+              "en": "4-Modal Audio, Video, Image & Text Screening (d1-Omni-2B)"
+            },
+            "detail": {
+              "zh": "选择 d1-Omni-2B 后原生支持 16 帧视频与 10 秒音频直入判定（X5 10s 音频仅 25.6ms、16 帧视频 29.9ms），适合监控告警复核、语音质检与多模态内容审核。",
+              "en": "Deploy d1-Omni-2B for native audio and video triage alongside text and images (25.6ms for 10s audio and 29.9ms for 16-frame video on X5), ideal for camera alert verification and media moderation."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/liquid-d1-2b-cover-DPusjUP1.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 6.7,
+          "diskGiB": 4.84,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 6.7,
+          "diskGiB": 4.84,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 16:44:01",
+      "isNew": true
+    },
+    {
+      "id": "m-098b788a",
+      "order": 85,
+      "title": "Nemotron-3.5 Embed 8B",
+      "titleEn": "Nemotron-3.5 Embed 8B",
+      "category": "embedding",
+      "categoryZh": "文本向量",
+      "categoryEn": "Text Embeddings",
+      "categoryShortEn": "Embedding",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "20.7 ms"
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": "19,302 tok/s"
+            },
+            {
+              "key": "longText",
+              "label": {
+                "zh": "8K 长文",
+                "en": "8K Text"
+              },
+              "value": "867 ms"
+            },
+            {
+              "key": "dims",
+              "label": {
+                "zh": "向量维度",
+                "en": "Dimensions"
+              },
+              "value": {
+                "zh": "384–4096 维",
+                "en": "384–4096D"
+              }
+            }
+          ],
+          "quant": "NVFP4",
+          "context": "32K",
+          "ttftMs": 20.7
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "58.2 ms"
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": "1,957 tok/s"
+            },
+            {
+              "key": "longText",
+              "label": {
+                "zh": "8K 长文",
+                "en": "8K Text"
+              },
+              "value": "5.87 s"
+            },
+            {
+              "key": "dims",
+              "label": {
+                "zh": "向量维度",
+                "en": "Dimensions"
+              },
+              "value": {
+                "zh": "384–4096 维",
+                "en": "384–4096D"
+              }
+            }
+          ],
+          "quant": "NVFP4 (W4A16)",
+          "context": "32K",
+          "ttftMs": 58.2
+        }
+      },
+      "parameterSize": "8B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        }
+      ],
+      "description": "X5：单次延迟 20.7 ms · 并发吞吐 19,302 tok/s · 8K 长文 867 ms · 向量维度 384–4096 维 · 32K 上下文 · NVFP4\nX3：单次延迟 58.2 ms · 并发吞吐 1,957 tok/s · 8K 长文 5.87 s · 向量维度 384–4096 维 · 32K 上下文 · NVFP4 (W4A16)",
+      "descriptionEn": "X5: Latency 20.7 ms · Throughput 19,302 tok/s · 8K Text 867 ms · Dimensions 384–4096D · 32K context · NVFP4\nX3: Latency 58.2 ms · Throughput 1,957 tok/s · 8K Text 5.87 s · Dimensions 384–4096D · 32K context · NVFP4 (W4A16)",
+      "precision": {
+        "thor": "NVFP4",
+        "orin": "NVFP4 (W4A16)",
+        "zh": "NVFP4 / NVFP4 (W4A16)",
+        "en": "NVFP4 / NVFP4 (W4A16)"
+      },
+      "intro": {
+        "summary": {
+          "zh": "NVIDIA 旗舰 8B 图文多模态向量模型，自研零 Python 纯 CUDA 引擎原生加速 NVFP4，支持 384–4096 维 MRL 变维与 32K 长上下文",
+          "en": "NVIDIA flagship 8B multimodal text-and-image embedding model powered by a zero-Python pure-CUDA NVFP4 engine with 384–4096D Matryoshka vectors and 32K context."
+        },
+        "overview": {
+          "zh": "Nemotron-3.5 Embed 8B 基于 Ministral-3 8B 骨干与 Pixtral 视觉编码器，运行在自研纯 C++20/CUDA 引擎（pico-nemotron35-embed，零 Python / PyTorch 依赖，冷启动仅 3.5 秒，16K 显存占用仅 7.3 GiB）。X5 上原生融合 tcgen05 FlashAttention、QKV/GateUp 权重融合与 GPU 视觉特征 LRU 缓存，单条延迟 20.7ms、批量吞吐高达 19,302 tok/s、16K 长文 2.57s（1.78×）、热缓存图像检索 34.9ms（3.78×）；X3 原生 sm_87 W4A16 支持 JetPack 6 & 7，批量吞吐 1,957 tok/s，短批次 MRL 58.2ms。兼容 OpenAI /v1/embeddings 接口与自定义维度截断（384–4096 维）。",
+          "en": "Nemotron-3.5 Embed 8B combines a Ministral-3 8B backbone with a Pixtral vision encoder on a custom zero-Python C++20/CUDA engine (pico-nemotron35-embed, 3.5s cold start, 7.3 GiB VRAM at 16K). On X5, native NVFP4 with tcgen05 FlashAttention, fused QKV/GateUp weights, and GPU vision feature LRU caching reaches 20.7ms latency, 19,302 tok/s batch throughput, 2.57s on 16K context (1.78x), and 34.9ms on cached images (3.78x). On X3, native sm_87 W4A16 supports JetPack 6 and 7 at up to 1,957 tok/s over OpenAI-compatible /v1/embeddings with 384–4096D Matryoshka truncation."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "图文混排文档与 PDF 截图统一检索",
+              "en": "Unified Text, Chart & PDF Page Retrieval"
+            },
+            "detail": {
+              "zh": "将纯文本段落、财报图表、PPT 页面截图与扫描件编码到同一语义向量空间，直接支持以文搜图、以图搜文档与多模态知识库召回。",
+              "en": "Encode text passages, financial charts, slide screenshots, and scanned documents into one shared vector space for cross-modal RAG recall."
+            }
+          },
+          {
+            "title": {
+              "zh": "弹性维度（MRL）向量库降本提速",
+              "en": "Flexible Matryoshka Vector Indexing"
+            },
+            "detail": {
+              "zh": "通过 dimensions 参数按需输出 384 至 4096 维单位归一化向量，在保证高召回精度的同时大幅降低向量数据库内存与检索延迟。",
+              "en": "Select any output dimension from 384 to 4096 via the dimensions parameter to balance recall accuracy, index RAM footprint, and search latency."
+            }
+          },
+          {
+            "title": {
+              "zh": "长技术手册与多语种企业资料入库",
+              "en": "Long Technical Manual & Multilingual Indexing"
+            },
+            "detail": {
+              "zh": "原生支持 4K–32K 超长上下文与多并发批量编码，适合将长篇合同、代码仓库与中英双语知识库高速切片向量化。",
+              "en": "Embed 4K to 32K long documents, contracts, and multilingual code repositories at high batch throughput without splitting away critical context."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/nemotron35-embed-8b-cover-C1-Y-L8R.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 8.3,
+          "diskGiB": 6.15,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 8,
+          "diskGiB": 6.15,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 16:44:01",
+      "isNew": true
+    },
+    {
       "id": "m-46818159",
-      "order": 81,
+      "order": 86,
       "title": "Qwen3-Embedding",
       "titleEn": "Qwen3-Embedding",
       "category": "embedding",
@@ -14577,7 +15514,7 @@
     },
     {
       "id": "m-68d84338",
-      "order": 82,
+      "order": 87,
       "title": "BGE-M3 稠密向量",
       "titleEn": "BGE-M3 Dense Embeddings",
       "category": "embedding",
@@ -14760,7 +15697,7 @@
     },
     {
       "id": "m-4a5f3b44",
-      "order": 83,
+      "order": 88,
       "title": "ZH-CLIP 中文图文向量",
       "titleEn": "ZH-CLIP Chinese Text–Image Embeddings",
       "category": "imageTextEmbedding",
@@ -14949,7 +15886,7 @@
     },
     {
       "id": "m-fe00a7b9",
-      "order": 84,
+      "order": 89,
       "title": "EmbeddingGemma 2",
       "titleEn": "EmbeddingGemma 2",
       "category": "multimodalEmbedding",
@@ -15128,7 +16065,7 @@
     },
     {
       "id": "m-54a5efab",
-      "order": 85,
+      "order": 90,
       "title": "Clipstral",
       "titleEn": "Clipstral",
       "category": "multimodalEmbedding",
@@ -15314,8 +16251,378 @@
       "isNew": false
     },
     {
+      "id": "m-d1f249a1",
+      "order": 91,
+      "title": "Nemotron-3.5 Rerank 8B",
+      "titleEn": "Nemotron-3.5 Rerank 8B",
+      "category": "reranking",
+      "categoryZh": "检索重排",
+      "categoryEn": "Retrieval Reranking",
+      "categoryShortEn": "Reranking",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "22.3 ms"
+            },
+            {
+              "key": "batch",
+              "label": {
+                "zh": "批量耗时",
+                "en": "Batch"
+              },
+              "value": {
+                "zh": "50文档 0.88s",
+                "en": "50-doc 0.88s"
+              }
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": "19,436 tok/s"
+            },
+            {
+              "key": "longText",
+              "label": {
+                "zh": "8K 长文",
+                "en": "8K Text"
+              },
+              "value": "839 ms"
+            }
+          ],
+          "quant": "NVFP4",
+          "context": "32K",
+          "ttftMs": 22.3
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "593 ms"
+            },
+            {
+              "key": "batch",
+              "label": {
+                "zh": "批量耗时",
+                "en": "Batch"
+              },
+              "value": {
+                "zh": "50文档 7.85s",
+                "en": "50-doc 7.85s"
+              }
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": "2,038 tok/s"
+            },
+            {
+              "key": "longText",
+              "label": {
+                "zh": "8K 长文",
+                "en": "8K Text"
+              },
+              "value": "5.71 s"
+            }
+          ],
+          "quant": "NVFP4 (W4A16)",
+          "context": "32K",
+          "ttftMs": 593
+        }
+      },
+      "parameterSize": "8B",
+      "capabilities": [
+        {
+          "id": "vision",
+          "zh": "多模态视觉",
+          "en": "Vision"
+        }
+      ],
+      "description": "X5：单次延迟 22.3 ms · 批量耗时 50文档 0.88s · 并发吞吐 19,436 tok/s · 8K 长文 839 ms · 32K 上下文 · NVFP4\nX3：单次延迟 593 ms · 批量耗时 50文档 7.85s · 并发吞吐 2,038 tok/s · 8K 长文 5.71 s · 32K 上下文 · NVFP4 (W4A16)",
+      "descriptionEn": "X5: Latency 22.3 ms · Batch 50-doc 0.88s · Throughput 19,436 tok/s · 8K Text 839 ms · 32K context · NVFP4\nX3: Latency 593 ms · Batch 50-doc 7.85s · Throughput 2,038 tok/s · 8K Text 5.71 s · 32K context · NVFP4 (W4A16)",
+      "precision": {
+        "thor": "NVFP4",
+        "orin": "NVFP4 (W4A16)",
+        "zh": "NVFP4 / NVFP4 (W4A16)",
+        "en": "NVFP4 / NVFP4 (W4A16)"
+      },
+      "intro": {
+        "summary": {
+          "zh": "NVIDIA 旗舰 8B 图文多模态跨编码精排模型，自研零 Python 纯 CUDA 引擎原生加速 NVFP4，50 文档重排仅需 0.88 秒",
+          "en": "NVIDIA flagship 8B multimodal cross-encoder reranker powered by a zero-Python pure-CUDA NVFP4 engine, scoring 50 candidate documents in 0.88s on X5."
+        },
+        "overview": {
+          "zh": "Nemotron-3.5 Rerank 8B 采用 Ministral-3 8B + Pixtral 多模态跨编码器架构，运行在自研纯 C++20/CUDA 引擎（pico-nemotron35-rerank，零 Python / PyTorch 依赖，16K 显存占用仅 7.3 GiB）。X5 上通过原生 NVFP4、tcgen05 FlashAttention 与 GPU 视觉特征 LRU 缓存，实现 3 文档精排 22.3ms、4×256 延迟 52.7ms（19,436 tok/s）、50 文档 RAG 精排 0.88s（18,275 tok/s）、16K 长文 2.52s（1.81×）及热缓存图文精排 82.9ms（4.0×）；X3 原生 sm_87 W4A16 支持 JetPack 6 & 7，50 文档重排最高 2,038 tok/s，直接提供 /v1/rerank 与 /v1/score 标准多模态接口。",
+          "en": "Nemotron-3.5 Rerank 8B pairs a Ministral-3 8B cross-encoder with a Pixtral vision tower on a zero-Python C++20/CUDA engine (pico-nemotron35-rerank, 7.3 GiB VRAM at 16K). On X5, native NVFP4 with tcgen05 FlashAttention and GPU vision feature LRU caching delivers 22.3ms 3-doc reranking, 52.7ms on 4x256 (19,436 tok/s), 0.88s on 50-doc RAG reranking (18,275 tok/s), 2.52s on 16K context (1.81x), and 82.9ms on cached multimodal pairs (4.0x). On X3, native sm_87 W4A16 supports JetPack 6 and 7 at up to 2,038 tok/s over /v1/rerank and /v1/score APIs."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "与 Nemotron-3.5 Embed 8B 组成旗舰多模态 RAG 双塔精排",
+              "en": "Flagship Multimodal RAG Pipeline with Embed 8B"
+            },
+            "detail": {
+              "zh": "先由向量检索快速召回 Top-50 候选文本与图文页，再通过跨编码器深度交叉打分精准筛出 Top-5，显著提升复杂图表与长文问答准确率。",
+              "en": "Recall top-50 text and visual document candidates via vector search, then cross-attend query and evidence to surface the top-5 passages with high precision."
+            }
+          },
+          {
+            "title": {
+              "zh": "含图报表、PPT 与商品图册的相关性精准重排",
+              "en": "Visual Document, Slide & Catalog Reranking"
+            },
+            "detail": {
+              "zh": "同时理解用户查询与候选文档中的图片、表格截图及文字说明，配合 GPU 视觉特征缓存让同批候选图二次重排提速 4 倍。",
+              "en": "Score candidate slides, tables, and product sheets combining vision and text, with GPU vision LRU caching accelerating repeated image scoring by 4x."
+            }
+          },
+          {
+            "title": {
+              "zh": "超长条款、技术文档与搜索结果二阶段精排",
+              "en": "Long-Context Legal, Technical & Search Reranking"
+            },
+            "detail": {
+              "zh": "原生支持 4K–32K 上下文长度，可通过标准 /v1/rerank 与 /v1/score 接口无缝接入企业知识库、Agent 记忆系统与混合检索引擎。",
+              "en": "Handle 4K to 32K query-document pairs natively over standard /v1/rerank and /v1/score APIs for enterprise search, RAG, and agent memory systems."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/nemotron35-rerank-8b-cover-MM6yZQ6i.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 8.3,
+          "diskGiB": 6.14,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 8,
+          "diskGiB": 6.14,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 16:44:01",
+      "isNew": true
+    },
+    {
+      "id": "m-c58e52f9",
+      "order": 92,
+      "title": "Qwen3 Reranker 8B",
+      "titleEn": "Qwen3 Reranker 8B",
+      "category": "reranking",
+      "categoryZh": "检索重排",
+      "categoryEn": "Retrieval Reranking",
+      "categoryShortEn": "Reranking",
+      "meta": "X5 / X3",
+      "deviceCount": 1,
+      "devices": [
+        "thor",
+        "orin"
+      ],
+      "isMultiNode": false,
+      "benchmarks": {
+        "x5": {
+          "metrics": [
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "62.4 ms"
+            },
+            {
+              "key": "batch",
+              "label": {
+                "zh": "批量耗时",
+                "en": "Batch"
+              },
+              "value": {
+                "zh": "32文档 1.54s",
+                "en": "32-doc 1.54s"
+              }
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": "30,359 tok/s"
+            },
+            {
+              "key": "speedup",
+              "label": {
+                "zh": "加速比",
+                "en": "Speedup"
+              },
+              "value": "9.07×"
+            }
+          ],
+          "quant": {
+            "zh": "FP8 Safe (无损)",
+            "en": "FP8 Safe (Lossless)"
+          },
+          "context": "32K",
+          "ttftMs": 62.4
+        },
+        "x3": {
+          "metrics": [
+            {
+              "key": "latency",
+              "label": {
+                "zh": "单次延迟",
+                "en": "Latency"
+              },
+              "value": "496.9 ms"
+            },
+            {
+              "key": "batch",
+              "label": {
+                "zh": "批量耗时",
+                "en": "Batch"
+              },
+              "value": {
+                "zh": "32文档 6.38s",
+                "en": "32-doc 6.38s"
+              }
+            },
+            {
+              "key": "throughput",
+              "label": {
+                "zh": "并发吞吐",
+                "en": "Throughput"
+              },
+              "value": "4,312 tok/s"
+            },
+            {
+              "key": "speedup",
+              "label": {
+                "zh": "加速比",
+                "en": "Speedup"
+              },
+              "value": "2.71×"
+            }
+          ],
+          "quant": {
+            "zh": "W8A16 INT8 (无损)",
+            "en": "W8A16 INT8 (Lossless)"
+          },
+          "context": "32K",
+          "ttftMs": 496.9
+        }
+      },
+      "parameterSize": "8B",
+      "capabilities": [],
+      "description": "X5：单次延迟 62.4 ms · 批量耗时 32文档 1.54s · 并发吞吐 30,359 tok/s · 加速比 9.07× · 32K 上下文 · FP8 Safe (无损)\nX3：单次延迟 496.9 ms · 批量耗时 32文档 6.38s · 并发吞吐 4,312 tok/s · 加速比 2.71× · 32K 上下文 · W8A16 INT8 (无损)",
+      "descriptionEn": "X5: Latency 62.4 ms · Batch 32-doc 1.54s · Throughput 30,359 tok/s · Speedup 9.07× · 32K context · FP8 Safe (Lossless)\nX3: Latency 496.9 ms · Batch 32-doc 6.38s · Throughput 4,312 tok/s · Speedup 2.71× · 32K context · W8A16 INT8 (Lossless)",
+      "precision": {
+        "thor": "FP8 Safe (无损)",
+        "orin": "W8A16 INT8 (无损)",
+        "zh": "FP8 Safe (无损) / W8A16 INT8 (无损)",
+        "en": "FP8 Safe (Lossless) / W8A16 INT8 (Lossless)"
+      },
+      "intro": {
+        "summary": {
+          "zh": "旗舰级 8B 多语言与代码检索精排模型，自研共享前缀直驱 CUDA 引擎无损加速最高 9 倍，原生支持 32K 长上下文",
+          "en": "Flagship 8B multilingual and code cross-encoder reranker accelerated up to 9.07x by a lossless shared-prefix direct CUDA engine with native 32K context."
+        },
+        "overview": {
+          "zh": "Qwen3 Reranker 8B 基于自研 C++20/CUDA 共享前缀直驱引擎（pico-qwen3-reranker，零 Python / PyTorch 依赖）：针对 RAG 多文档精排将公共系统提示词与查询前缀一次性计算并缓存 KV，候选文档仅对正文增量前向并通过两阶段 Cascade FlashAttention 拼接注意力。严格通过 528 对中英与代码排序 5 项无损门禁（Top-1 100%、Spearman ρ >= 0.9988）；X5（FP8 Safe）32 文档长查询重排仅需 0.91s（30,359 tok/s，9.07× HF / 5.03× vLLM），32K 长文 6.35s（1.75× vLLM），X3（W8A16 INT8）支持 JetPack 6 & 7，单次最高 4,312 tok/s（2.71× vLLM），直接兼容 /v1/rerank 与 /v1/score 标准接口。",
+          "en": "Qwen3 Reranker 8B runs on the native C++20/CUDA shared-prefix direct engine (pico-qwen3-reranker, zero Python or PyTorch overhead). Shared system and query prefixes are prefilled once into GPU KV cache and reused across all candidate documents via two-stage Cascade FlashAttention. Verified lossless across 528 multilingual and code ranking pairs (100% Top-1 match, Spearman rho >= 0.9988), it reaches 30,359 tok/s on X5 (FP8 Safe, 9.07x HF / 5.03x vLLM, 32K long-doc in 6.35s / 1.75x vLLM) and 4,312 tok/s on X3 (W8A16 INT8, 2.71x vLLM on JetPack 6 & 7) over /v1/rerank and /v1/score endpoints."
+        },
+        "scenarios": [
+          {
+            "title": {
+              "zh": "企业级 RAG 知识库多文档高精重排",
+              "en": "High-Precision Multi-Document RAG Reranking"
+            },
+            "detail": {
+              "zh": "对向量检索或混合召回的 8–32 篇长文档批量精准精排，共享查询前缀免重复计算，显著压低大模型幻觉并减少上下文 Token 消耗。",
+              "en": "Rerank 8 to 32 retrieved knowledge chunks in one shared-prefix pass to surface exact evidence, cut hallucinations, and save downstream LLM context tokens."
+            }
+          },
+          {
+            "title": {
+              "zh": "长查询、技术文档与跨语种代码库精准精排",
+              "en": "Long-Query, Technical & Multilingual Code Reranking"
+            },
+            "detail": {
+              "zh": "原生支持 4K–32K 单条超长上下文与自定义指令（instruction），擅长复杂多轮提问、API 文档、法务条款及中英混合代码检索排序。",
+              "en": "Handle 4K to 32K context windows and custom task instructions for complex queries, technical manuals, legal clauses, and multilingual code search."
+            }
+          },
+          {
+            "title": {
+              "zh": "传统全文检索（ES / BM25）无缝升级语义排序",
+              "en": "Drop-In Semantic Upgrade for Full-Text Search"
+            },
+            "detail": {
+              "zh": "通过标准 /v1/rerank 与 /v1/score 接口零改造接入现有搜索引擎或知识库系统，为关键词召回结果叠加旗舰 8B 深度语义打分。",
+              "en": "Attach flagship 8B cross-encoder scoring directly onto Elasticsearch, BM25, or hybrid retrieval pipelines via standard /v1/rerank and /v1/score APIs."
+            }
+          }
+        ]
+      },
+      "badge": "",
+      "imageFit": "cover",
+      "image": "./covers/qwen3-reranker-8b-cover-BzCnlOBk.webp",
+      "imageType": "file",
+      "hardware": [
+        {
+          "device": "thor",
+          "memoryGiB": 14.2,
+          "diskGiB": 15.86,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        },
+        {
+          "device": "orin",
+          "memoryGiB": 11.6,
+          "diskGiB": 16.27,
+          "diskLowerBound": true,
+          "perDevice": false,
+          "cpuOnly": false
+        }
+      ],
+      "firstSeenAt": "2026-12-31 16:44:01",
+      "isNew": true
+    },
+    {
       "id": "m-c52d76b0",
-      "order": 86,
+      "order": 93,
       "title": "BGE-Reranker-v2-M3 重排",
       "titleEn": "BGE-Reranker-v2-M3 Reranking",
       "category": "reranking",
@@ -15495,7 +16802,7 @@
     },
     {
       "id": "m-ff1fd81e",
-      "order": 87,
+      "order": 94,
       "title": "buffalo_l 人脸识别",
       "titleEn": "buffalo_l Face Recognition",
       "category": "faceRecognition",
@@ -15672,7 +16979,7 @@
     },
     {
       "id": "m-6f85263f",
-      "order": 88,
+      "order": 95,
       "title": "BLIP 图片描述",
       "titleEn": "BLIP Image Captioning",
       "category": "imageCaptioning",
@@ -15855,6 +17162,51 @@
     }
   ],
   "changelog": [
+    {
+      "ts": "2026-12-31 16:44:01",
+      "appVersion": "2.3.577",
+      "prevAppVersion": "2.3.575",
+      "totalVisible": 95,
+      "added": [
+        {
+          "title": "MiniCPM-o 5.5",
+          "titleEn": "MiniCPM-o 5.5",
+          "categoryZh": "全模态理解"
+        },
+        {
+          "title": "LLaDA 3.0 Live",
+          "titleEn": "LLaDA 3.0 Live",
+          "categoryZh": "实时语音"
+        },
+        {
+          "title": "TinyASR",
+          "titleEn": "TinyASR",
+          "categoryZh": "语音识别"
+        },
+        {
+          "title": "Liquid AI d1 2B",
+          "titleEn": "Liquid AI d1 2B",
+          "categoryZh": "多模态决策"
+        },
+        {
+          "title": "Nemotron-3.5 Embed 8B",
+          "titleEn": "Nemotron-3.5 Embed 8B",
+          "categoryZh": "文本向量"
+        },
+        {
+          "title": "Nemotron-3.5 Rerank 8B",
+          "titleEn": "Nemotron-3.5 Rerank 8B",
+          "categoryZh": "检索重排"
+        },
+        {
+          "title": "Qwen3 Reranker 8B",
+          "titleEn": "Qwen3 Reranker 8B",
+          "categoryZh": "检索重排"
+        }
+      ],
+      "updated": [],
+      "removed": []
+    },
     {
       "ts": "2026-12-29 16:25:01",
       "appVersion": "2.3.575",
@@ -17919,15 +19271,6 @@
       "ts": "2026-12-10 17:24:01",
       "appVersion": "2.3.489",
       "prevAppVersion": "2.3.488",
-      "totalVisible": 77,
-      "added": [],
-      "updated": [],
-      "removed": []
-    },
-    {
-      "ts": "2026-12-10 15:40:01",
-      "appVersion": "2.3.488",
-      "prevAppVersion": "2.3.486",
       "totalVisible": 77,
       "added": [],
       "updated": [],
